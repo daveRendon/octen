@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "LangSmith official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "LangSmith official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "LangSmith Cloud changelog - Docs by LangChain",
+          "url": "https://docs.langchain.com/langsmith/changelog",
+          "highlight": "- LangSmith Chat\u2019s docs tool now searches and reads official LangChain and LangSmith documentation directly from docs.langchain.com, so it no longer depends on a Chat LangChain deployment and returns the source text for LangSmith Chat to answer from. ... Set LANGSMITH_AWS_ROLE_ARNfor AWS,LANGSMITH_AZURE_CLIENT_IDandLANGSMITH_AZURE_TENANT_IDfor Azure, orLANGSMITH_GCP_WORKLOAD_IDENTITY_PROVIDERfor Google Cloud, and trust only the exact agent subject in that cloud. ... Rollouts of LangSmith images to GCP data planes now move every service to the new release tag, and third-party images keep their own tags. ... - Run langsmith setupto install the LangSmith skills and the LangSmith MCP server into Claude Code, Cursor, and Codex on your machine, with no API key written to any agent config. ... - The langsmith_agentresource anddata.langsmith_agentdata source are now available in the LangSmith Terraform provider.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-16T21:28:42Z",
+          "time_last_crawled": "2026-11-17T11:46:56Z",
+          "favicon": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/apple-touch-icon.png"
+        },
+        {
+          "title": "LangSmith CLI - Docs by LangChain",
+          "url": "https://docs.langchain.com/langsmith/langsmith-cli",
+          "highlight": "langsmith docs agents prints a task-oriented command reference for coding agents, generated from the installed version of the CLI. Commands Each command group targets a specific LangSmith resource. Most commands support--limit, --offset, and a shared set of filter flags. List trace-storage destinations ... langchain-langsmith-cli, ships the same prebuilt binary as the other install methods, with one wheel per platform. ... Commands named project, such as project list, work with the trace storage behind each agent environment, not with agents. langsmith auth login requires LangSmith CLI v0.2.30 or later. langsmith profile commands require LangSmith CLI v0.2.26 or later. ... It runs the command after -- once per trace, outside a shell, with the trace\u2019s root inputs as JSON on stdin and LANGSMITH_REPLAY=1",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-07T19:48:52Z",
+          "time_last_crawled": "2026-12-13T13:10:48Z",
+          "favicon": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/apple-touch-icon.png"
+        },
+        {
+          "title": "LangSmith Observability - Docs by LangChain",
+          "url": "https://docs.langchain.com/langsmith/home",
+          "highlight": "To set up a LangSmith instance, visit the Platform setup section to choose between cloud, hybrid, or self-hosted. All options include observability, evaluation, prompt engineering, and deployment. Connect these docs to Claude, VSCode, and more via MCP for real-time answers. ... LangSmith Observability LangSmith Observability provides full visibility into your LLM application: from individual traces to production-wide performance metrics.LangSmith works with many frameworks and providers. Browse available integrations to connect your stack including OpenAI, Anthropic, CrewAI, Vercel AI SDK, Pydantic AI, and more. ... Collect feedback Annotate outputs and gather user feedback using queues or inline annotation. Find and fix failures with Engine Automatically detect recurring issues in your traces, diagnose their root cause, and resolve them with LangSmith Engine.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-06-15T20:03:43Z",
+          "time_last_crawled": "2026-08-02T07:39:21Z",
+          "favicon": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/apple-touch-icon.png"
+        },
+        {
+          "title": "langsmith \u00b7 PyPI",
+          "url": "https://pypi.org/project/langsmith/",
+          "highlight": "print(langsmith.__version__) ``` ## Requirements Python 3.11 or higher. ## Contributing See [the contributing documentation](https://github.com/langchain-ai/langsmith-python/tree/main/./CONTRIBUTING.md). ... remote_url=\"https://github.com/langchain-ai/langsmith-python.git\", ref={\"type\": \"branch\", \"name\": \"main\"}, refresh_interval_seconds=60, ) ], ) with client.sandbox( name=\"git-mount-sandbox\", mount_config=mount_cfg, ... - 0.12.3 \u2014 2026-09-09 - 0.12.2 \u2014 2026-09-05 - \u2026 525 older releases ## Project description # LangSmith Client SDK",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-10T00:00:00Z",
+          "time_last_crawled": "2026-12-11T04:55:54Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - langchain-ai/langsmith-cli: A coding agent-first CLI for interacting with LangSmith. \u00b7 GitHub",
+          "url": "https://github.com/langchain-ai/langsmith-cli",
+          "highlight": "Warning pip install langsmith-cli installs a different, third-party package. The LangSmith CLI's package is langchain-langsmith-cli. Download the latest binary for your platform from GitHub Releases. langsmith self-updateThis updates install script and GitHub Releases installs in place. ... There is no version file to edit: the version is stamped into the binary from the tag via ldflags. The install scripts and langsmith self-update both read the latest GitHub Release. MIT ... langsmith docs agents prints the same reference for the installed binary, langsmith docs agents --index prints only the basics and a list of topics, and langsmith docs agents <topic> prints one section. ... Update with | |---|---| | Homebrew | brew upgrade langchain-ai/tap/langsmith-cli | | Scoop | scoop update langsmith-cli |",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-08T06:23:00Z",
+          "time_last_crawled": "2026-12-08T22:24:23Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "langsmith - npm",
+          "url": "https://www.npmjs.com/package/langsmith",
+          "highlight": "const proxyAgent = new undici.ProxyAgent('http://localhost:8888'); const client = new Langsmith({   fetchOptions: {     dispatcher: proxyAgent,   }, }); Bun[docs]  import Langsmith from 'langsmith'; const client = new Langsmith({   fetchOptions: {     proxy: 'http://localhost:8888',   }, }); Deno[docs]  import Langsmith from 'npm:langsmith'; ... Installation  npm install git+ssh://git@github.com:langchain-ai/langsmith-javascript.git  [!NOTE] Once this package is published to npm, this will become: npm install langsmith Usage  The full API of this library can be found in api.md. import Langsmith from 'langsmith';",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-10T09:15:20Z",
+          "favicon": "https://static-production.npmjs.com/d4d7dce991bc8e2c02b0571ac98d0a38.png"
+        },
+        {
+          "title": "PyPI recent updates for langsmith-cli",
+          "url": "https://pypi.org/rss/project/langsmith-cli/releases.xml",
+          "highlight": "PyPI recent updates for langsmith-cli https://pypi.org/project/langsmith-cli/ Recent updates to the Python Package Index for langsmith-clien0.12.1 https://pypi.org/project/langsmith-cli/0.12.1/ Context-efficient CLI for LangSmith. ... https://pypi.org/project/langsmith-cli/0.11.1/ Context-efficient CLI for LangSmith. Built for humans and agents.Sat, 22 Aug 2026 09:53:47 GMT0.11.0 https://pypi.org/project/langsmith-cli/0.11.0/ Context-efficient CLI for LangSmith. ... https://pypi.org/project/langsmith-cli/0.10.2/ Context-efficient CLI for LangSmith.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-09-28T00:00:00Z",
+          "time_last_crawled": "2026-12-03T17:43:10Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - langchain-ai/langsmith-sdk: This repo was archived on Oct 16, 2026. Python SDK moved to langchain-ai/langsmith-python and JS SDK to langchain-ai/langsmith-javascript. \u00b7 GitHub",
+          "url": "https://github.com/langchain-ai/langsmith-sdk",
+          "highlight": "usage: { prompt_tokens: 10, completion_tokens: 9, total_tokens: 19 }, system_fingerprint: null } For tutorials on how to get more value out of LangSmith, check out the Langsmith Cookbook repo. To learn more about the LangSmith platform, check out the docs ... Please see LangSmith Documentation for documentation about using the LangSmith platform and the client SDK. LangSmith helps your team debug, evaluate, and monitor your language models and intelligent agents. ... export LANGSMITH_TRACING=true export LANGSMITH_API_KEY=ls_... export LANGSMITH_WORKSPACE_ID=<your-workspace-id> # Required for org-scoped keysThen start tracing your app! import { OpenAI } from \"openai\"; import { traceable } from \"langsmith/traceable\"; import { wrapOpenAI } from \"langsmith/wrappers\";",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-10-15T05:34:00Z",
+          "time_last_crawled": "2026-12-13T02:16:39Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "LangSmith",
+          "url": "https://smith.langchain.com",
+          "highlight": "LangSmith smith.langchain.com",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-03-06T06:30:30Z",
+          "favicon": ""
+        },
+        {
+          "title": "Data storage and privacy - Docs by LangChain",
+          "url": "https://docs.langchain.com/langsmith/data-storage-and-privacy",
+          "highlight": "It does not persist any private data (the data you send to your server is not sent to LangSmith). ... Unless you have deliberately customized the storage location, this information is either written to local disk (forlanggraph dev) or a PostgreSQL database (for langgraph up and in all deployments). LangSmith tracing ... Though the Studio interface is served at smith.langchain.com, it is run in your browser and connects directly to your local Agent Server so that no data needs to be sent to LangSmith. ... When running the Agent server (either in-memory or in Docker), LangSmith tracing may be enabled to facilitate faster debugging and offer observability of graph state and LLM prompts in production. You can always disable tracing by settingLANGSMITH_TRACING=false in your server\u2019s runtime environment.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-12T19:23:14Z",
+          "time_last_crawled": "2026-12-12T15:12:43Z",
+          "favicon": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/apple-touch-icon.png"
+        }
+      ]
+    },
+    "request_id": "20261215115014770FIDLBBV1SQ",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 106,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

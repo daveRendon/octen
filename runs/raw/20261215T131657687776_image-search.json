@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Microsoft Foundry Toolkit for VS Code logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Foundry Toolkit for Visual Studio Code",
+          "url": "https://code.visualstudio.com/opengraphimg/generated/docs/intelligentapps/overview.webp",
+          "source_page": "https://code.visualstudio.com/docs/intelligentapps/overview",
+          "description": "",
+          "width": 1012,
+          "height": 507,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/6113/61135ec06ef2a3aecb8e4376a61182f3c62ecae690f87b04b53159889dc6da8b.png?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Microsoft Foundry Toolkit for VS Code is Now Generally Available |  Microsoft Community Hub",
+          "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTExODMxLTZ3SXBrRg?image-dimensions=999x500&revision=8",
+          "source_page": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/microsoft-foundry-toolkit-for-vs-code-is-now-generally-available/4511831",
+          "description": "",
+          "width": 999,
+          "height": 500,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/2981/2981ef75477db3944f0c50f880441e168eb9892f874eb09174202ea9e784e0f9.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Foundry Toolkit for Visual Studio Code",
+          "url": "https://code.visualstudio.com/assets/docs/intelligentapps/overview/initial-view.png",
+          "source_page": "https://code.visualstudio.com/docs/intelligentapps/overview",
+          "description": "",
+          "width": 404,
+          "height": 922,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/e494/e4947d98bdd11f82f25a2fb0632feed73643ece7f61b037e8d74a0dfde5b38c8.png?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131657425IYVSZZZ7ZP",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 275,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

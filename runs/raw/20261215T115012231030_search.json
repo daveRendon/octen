@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Microsoft Foundry Observability official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Microsoft Foundry Observability official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Continuous Improvement in Microsoft Foundry | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
+          "highlight": "Continuous improvement in Microsoft Foundry brings together observability, evaluation, and optimization so your agents keep getting better the longer they run. ... Every improvement starts with observability Every business defines good differently, and that judgment lives with your experts. ... Tracing | Billed for trace ingestion and storage through Azure Monitor. Training | Pricing varies by model and training method. Related products Azure products work better together Build agents that are easier to observe, understand, and improve with related Microsoft services. Microsoft Foundry ... Partners with specialized security expertise. &gt;100 Compliance certifications, including over 50 specific to global regions and countries. Pricing Continuous improvement in Foundry pricing Evaluations, Insights, Agent Optimizer | Billed based on the models and usage required.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-26T12:28:53Z",
+          "time_last_crawled": "2026-12-14T03:30:41Z",
+          "favicon": "https://azure.microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "GitHub Enterprise - Pricing | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/pricing/details/githubenterprise/",
+          "highlight": "AI Flex Plan is a new, simpler way to use services across the Microsoft AI portfolio. It's one commitment you can use across eligible Microsoft AI services, including Foundry, Microsoft Copilot , GitHub Copilot, Microsoft Security Copilot and Microsoft IQ. ... GitHub Enterprise pricing GitHub Enterprise pricing overview GitHub is the world\u2019s leading AI-powered developer platform. With GitHub Enterprise, access purpose-built integrated toolchains and workflows that reduce context switching and increase cross-functional collaboration to support end-to-end development with speed and scale. Explore pricing options ... Understand pricing for your cloud solution, learn about cost optimization and request a custom proposal. Talk to a sales specialist See ways to purchase Purchase Azure services through the Azure website, a Microsoft representative, or an Azure partner. Explore your options Additional resources GitHub Enterprise",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-14T00:13:50Z",
+          "favicon": "https://azure.microsoft.com/cdn-classic/cvt-52abda3acb5e4cd756cf6de645d354825c42eab0f1d9f978a273e37a2b2cbfa7/images/icon/apple-touch/57x57.png"
+        },
+        {
+          "title": "Microsoft Foundry - Pricing | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/pricing/details/microsoft-foundry/",
+          "highlight": "Microsoft Foundry Learn more about Microsoft Foundry features and capabilities. Pricing calculator Estimate your expected monthly costs for using any combination of Azure products. Documentation Review technical tutorials, videos, and more Microsoft Foundry resources. Infographic ... It's one commitment you can use across eligible Microsoft AI services, including Microsoft Foundry, Microsoft Copilot , GitHub Copilot, Microsoft Security Copilot and Microsoft IQ. You can shift your usage between services as your priorities change. ... Microsoft Foundry pricing The AI app and agent factory It\u2019s never been easier to build, optimize, and govern AI apps and agents that understand your business context and deliver business impact. ... Understand pricing for your cloud solution, learn about cost optimization and request a custom proposal. See ways to purchase Purchase Azure services through the Azure website, a Microsoft representative, or an Azure partner.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-13T16:11:56Z",
+          "favicon": "https://azure.microsoft.com/cdn-classic/cvt-52abda3acb5e4cd756cf6de645d354825c42eab0f1d9f978a273e37a2b2cbfa7/images/icon/apple-touch/57x57.png"
+        },
+        {
+          "title": "Agent tracing overview - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-agent-concept",
+          "highlight": "For the step-by-step setup and viewing options, see How to set up tracing in Microsoft Foundry. Extend OpenTelemetry with multi-agent observability Microsoft, in collaboration with Cisco Outshift, contributes semantic conventions for multi-agent systems. ... For more information, see Supplemental Terms of Use for Microsoft Azure Previews. Note Tracing is generally available for prompt, hosted, and external agents. Workflow agents are in preview. Microsoft Foundry provides an observability platform for monitoring and tracing AI agents. ... A Log Analytics reader role to view traces, insights, and visualizations in Foundry. Note | Tracing stores telemetry data in Azure Monitor Application Insights, which might incur costs based on data volume and retention settings. For pricing details, see Application Insights pricing. OpenTelemetry in Foundry",
+          "full_content": "",
+          "authors": "nicholasdbrady",
+          "time_published": "2026-08-28T11:02:00Z",
+          "time_last_crawled": "2026-12-11T01:43:05Z",
+          "favicon": ""
+        },
+        {
+          "title": "Register external agents for observability and evaluation - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azUre/foundry/agents/how-to/register-external-agent",
+          "highlight": "Similarly, if you connect to or integrate with non-Foundry Microsoft services and features, it is important to review their data practices. ... - The agent process has APPLICATIONINSIGHTS_CONNECTION_STRINGset to the correct Application Insights resource. - Spans comply with OpenTelemetry semantic conventions for generative AI. For more troubleshooting guidance, see Troubleshoot evaluation and observability issues. ... Microsoft Foundry Agent Service lets you register agents that run outside Foundry, on any cloud, on-premises, or other host, so you can use Foundry's trace view and evaluation experiences. Foundry stores only registration metadata for these agents. It doesn't host, proxy, or invoke the runtime. ... Registering creates a named record in Foundry that links incoming traces (matched by gen_ai.agent.id) to the Foundry agent experience.",
+          "full_content": "",
+          "authors": "aahill",
+          "time_published": "2026-09-01T06:04:00Z",
+          "time_last_crawled": "2026-10-06T18:04:43Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Foundry \u00b7 GitHub",
+          "url": "https://github.com/microsoft-foundry",
+          "highlight": "https://devblogs.microsoft.com/foundry https://learn.microsoft.com/azure/ai-foundry README.md Microsoft Foundry Welcome to the Microsoft Foundry Developer Community. ... You'll find insights that push your projects forward. \ud83c\udf99\ufe0f DevBlogs with the Latest Updates Stay ahead of the curve with devblogs.microsoft.com/foundry/ , all the latest release announcements and what's new for Microsoft Foundry. \ud83c\udfae Real-time Discord Chats, Events & Learning ... Track the latest model releases on Microsoft Foundry \u2014 with a changelog of announcements plus runnable capsules (README + notebook) per release, organized by publisher. Jupyter Notebook 16 MIT 9 1 0 Updated Nov 30, 2026 Foundry_Toolkit_for_VSCode_Lab Public ... Microsoft Foundry Welcome to the Microsoft Foundry Developer Community.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-11T08:57:00Z",
+          "time_last_crawled": "2026-12-12T01:34:59Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Update whats-new-foundry \u00b7 MicrosoftDocs/azure-ai-docs@dd3e9e9 \u00b7 GitHub",
+          "url": "https://github.com/MicrosoftDocs/azure-ai-docs/commit/dd3e9e953bd1fc622d92ce831b725beeecd84f01",
+          "highlight": "agent (preview)] ( ../foundry/agents/how-to/tools/fabric.md ) 51+ - [ Use Ask AI in the optimization dashboard] ( ../foundry/observability/how-to/optimization-dashboard.md ) 52+ - [ Use Fireworks models on Microsoft Foundry (preview)] ( ../foundry/how-to/fireworks/enable-fireworks-models.md ) 7553 7654 ... 18+ <br > 19+ 20+ ## Product updates 21+ Microsoft Foundry now includes comprehensive ** agent governance and observability**  features, including: 22+ -  Discover and manage agents across your subscription using ** Foundry Control Plane** . ... Microsoft Teams] ( ../foundry/agents/how-to/publish-copilot.md ) 36+ - [ Foundry agents in",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-05-12T15:52:05Z",
+          "time_last_crawled": "2026-08-17T10:37:44Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "GitHub Enterprise - Precios | Microsoft Azure",
+          "url": "https://azure.microsoft.com/es-es/pricing/details/githubenterprise/",
+          "highlight": "It's one commitment you can use across eligible Microsoft AI services, including Foundry, Microsoft Copilot , GitHub Copilot, Microsoft Security Copilot and Microsoft IQ. You can shift your usage between services as your priorities change. ... Documentaci\u00f3n Consulte tutoriales t\u00e9cnicos, v\u00eddeos y m\u00e1s recursos de GitHub Enterprise. Preguntas frecuentes -              Yes. AI Flex Plan is a new, simpler way to use services across the Microsoft AI portfolio. ... For Foundry, eligible usage includes Foundry Models, Foundry Agent Service, Foundry Tools, Azure Machine Learning, Foundry Control Plane, Foundry Local and Foundry IQ, at the rates shown on this page. Choose a 1- or 3-year term and pay monthly or up front. ... Acciones de GitHub GitHub Actions usage is free for standard GitHub-hosted runners in Public repositories and for self-hosted runners.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-06T00:47:55Z",
+          "favicon": "https://azure.microsoft.com/cdn-classic/cvt-84e41f55fd2ba8ec81af83a067a2e21bf8b6834feee59c1fcf7e34936d29c024/images/icon/apple-touch/57x57.png"
+        },
+        {
+          "title": "Review the Microsoft Foundry agent monitor dashboard | AI Apps and Agents",
+          "url": "https://microsoft.github.io/TechWorkshop-L300-AI-Apps-and-agents/docs/04_observability_ai_foundry/04_01.html",
+          "highlight": "To assist with this, Microsoft Foundry provides built-in observability features that allow you to track model and agent performance, usage metrics, and errors. ... Description In this task, you will review the Microsoft Foundry Monitor dashboard to monitor the performance and usage of your deployed AI agents. ... - You have reviewed the Monitor dashboard for existing AI agents. Learning Resources Key Tasks 01: Enable monitoring capabilities in Microsoft Foundry To begin using the Monitor dashboard, you will first need to ensure that monitoring capabilities are enabled in your Microsoft Foundry project. ... This involves connecting an Application Insights resource to your Microsoft Foundry project. Expand this section to view the solution First, navigate to Microsoft Foundry and select the AI project associated with this training. Then, select the Build menu from the top-right of the screen.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-05-22T10:45:53Z",
+          "favicon": ""
+        },
+        {
+          "title": "Latest Azure Updates for Microsoft Foundry (all mentions)",
+          "url": "https://azurecharts.com/updates?search=1&service=147",
+          "highlight": "A Practical, Backward-Compatible Playbook | | | May 29 2026 16:45:00 UTC | | Notice Microsoft Foundry Blog | AI Observability Starter Kit for Microsoft Foundry agents | | | May 29 2026 15:00:00 UTC | | Notice Microsoft Foundry Blog | Load testing hosted ... UTC | | Notice Microsoft Foundry Blog | Striking the Right Balance: ECN and PFC Thresholds for AI Clusters | | | May 22 2026 17:30:00 UTC | | Notice Microsoft Foundry Blog | Monitoring & Observability in Microsoft Foundry | | | May 22 ... | | | Jun 03 2026 23:00:57 UTC | | Preview Azure Updates | MAI-Voice-2 in Microsoft Foundry | | | Jun 03 2026 22:44:01 UTC | | Notice Microsoft Foundry Blog | Build 2026: From observability to ROI for AI agents on any framework",
+          "full_content": "",
+          "authors": "Alexey Polkovnikov",
+          "time_published": "2026-07-24T00:00:00Z",
+          "time_last_crawled": "2026-07-24T21:09:20Z",
+          "favicon": "https://azurecharts.com/favicon-32x32.png"
+        }
+      ]
+    },
+    "request_id": "202612151150120540GCEWHCHXM",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 135,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

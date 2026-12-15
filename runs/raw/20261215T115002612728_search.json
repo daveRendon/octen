@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Microsoft MCP catalog official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Microsoft MCP catalog official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "GitHub - microsoft/mcp: Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration \u00b7 GitHub",
+          "url": "https://github.com/microsoft/mcp",
+          "highlight": "- DESCRIPTION: AI assistant with real-time access to official Microsoft documentation. - CATEGORY: PRODUCTIVITY - TYPE: REMOTE-https://learn.microsoft.com/api/mcp - INSTALL: - DOCUMENTATION: Overview of Microsoft MCP Server for Enterprise - REPOSITORY: microsoft/EnterpriseMCP ... - CATEGORY: DEVELOPER TOOLS - TYPE: Local - INSTALL: .NET global tool from NuGet.org \u2014 dotnet tool install --global Microsoft.AITools.BinlogMcp GitHub - REPOSITORY: github/github-mcp-server - DESCRIPTION: Access GitHub repositories, issues, and pull requests through secure API integration. - CATEGORY: DEVELOPER TOOLS - TYPE: REMOTE-https://api.githubcopilot.com/mcp ... For more details, visit the official MCP website. This repository contains core libraries, test frameworks, engineering systems, pipelines, and tooling for",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-08T11:09:00Z",
+          "time_last_crawled": "2026-12-13T03:11:32Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "MCP Registry | Microsoft Learn \u00b7 GitHub",
+          "url": "https://github.com/mcp/microsoftdocs/mcp",
+          "highlight": "Run the following command and restart Claude Code: /plugin install microsoft-docs@claude-plugins-official For the MCP-first GitHub Copilot CLI plugin, run: /plugin install microsoftdocs/mcp Otherwise: - Install the MCP Server first \u2014 See Installation below - Copy the skill folders to your project's .github/skills/or.claude/skills/directory:- microsoft-docs\u2014 for concepts, ... | Claude Desktop Remote MCP Guide | | Claude Code | /plugin install microsoft-docs@claude-plugins-official(includes MCP server + skills) | Claude Code Remote MCP Guide | | Visual Studio | Upgrade to latest VS 2022 or 2026, \"Microsoft Learn\" MCP is already built-in | Visual Studio ... https://learn.microsoft.com/api/mcp?maxTokenBudget=2000 Note: These experimental features are subject to",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-09-10T06:31:29Z",
+          "time_last_crawled": "2026-09-19T16:02:27Z",
+          "favicon": "https://github.githubassets.com/assets/apple-touch-icon-92bd46d04241.png"
+        },
+        {
+          "title": "MCP Center - Build Your Own Enterprise MCP Registry",
+          "url": "https://mcp.microsoft.com",
+          "highlight": "MCP Center  Build Your Scalable, Enterprise-Ready MCP Registry with Azure API Center",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-10-26T14:20:37Z",
+          "favicon": "https://mcp.microsoft.com/apple-touch-icon.svg"
+        },
+        {
+          "title": "Microsoft Learn MCP Server overview | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/training/support/mcp",
+          "highlight": "Microsoft Learn MCP Server overview  The Microsoft Learn Model Context Protocol (MCP) Server enables clients like GitHub Copilot and other AI agents to bring trusted and up-to-date information directly from Microsoft's official documentation. It's a remote MCP server that uses streamable http. ... Developer options are listed in the Microsoft Learn MCP Server developer documentation. We also have release notes to see what the latest updates are, and best practices information. ... Compatible client apps like GitHub Copilot can connect with the endpoint. https://learn.microsoft.com/api/mcp  Note: This endpoint is designed for programmatic access by MCP clients via Streamable HTTP. ... Updates to the MCP server are communicated via updates to the Learn MCP Server Release Notes . ... There's no authentication required to access the Microsoft Learn MCP Server.",
+          "full_content": "",
+          "authors": "pdebruin",
+          "time_published": "2026-05-22T23:04:00Z",
+          "time_last_crawled": "2026-12-10T01:35:04Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - MicrosoftDocs/mcp: Official Microsoft Learn MCP Server and CLI tool \u2013 powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples. \u00b7 GitHub",
+          "url": "https://github.com/MicrosoftDocs/mcp",
+          "highlight": "Run the following command and restart Claude Code: /plugin install microsoft-docs@claude-plugins-official For the MCP-first GitHub Copilot CLI plugin, run: /plugin install microsoftdocs/mcp Otherwise: - Install the MCP Server first \u2014 See Installation below ... | Claude Desktop Remote MCP Guide | | Claude Code | /plugin install microsoft-docs@claude-plugins-official(includes MCP server + skills) | Claude Code Remote MCP Guide | ... You have access to MCP tools called `microsoft_docs_search`, `microsoft_docs_fetch`, and `microsoft_code_sample_search` - these tools allow you to search through and fetch Microsoft's latest official documentation and code samples, and that information might be more detailed or newer than what's in your training data set.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-06-09T03:31:49Z",
+          "time_last_crawled": "2026-12-14T01:36:02Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "mcp/docs at main \u00b7 microsoft/mcp \u00b7 GitHub",
+          "url": "https://github.com/microsoft/mcp/tree/main/docs",
+          "highlight": "Expand file tree main Breadcrumbs mcp / docs / Copy path Directory actions More options More options Directory actions More options More options Latest commit History History History main Breadcrumbs mcp / docs / Copy path Top Folders and files Name Name Last commit message ... Skip to content Navigation Menu Sign in Appearance settings Platform AI CODE CREATION GitHub Copilot Write better code with AI GitHub Copilot app Direct agents from issue to merge MCP Registry Integrate external tools DEVELOPER WORKFLOWS Actions Automate any workflow Codespaces Instant dev environments Issues ... PROGRAMS Security Lab Maintainer Community GitHub Stars Archive Program REPOSITORIES Topics Trending Collections Enterprise ENTERPRISE SOLUTIONS Enterprise platform AI-powered developer platform AVAILABLE ADD-ONS GitHub Advanced Security Enterprise-grade security features Copilot for Business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Pricing Search / Sign in",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-04-09T04:12:30Z",
+          "time_last_crawled": "2026-09-02T23:39:13Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "GitHub - microsoft/mcp at 10c5dda6779f7b9158093217c763593027a544dd \u00b7 GitHub",
+          "url": "https://github.com/microsoft/mcp/tree/10c5dda6779f7b9158093217c763593027a544dd",
+          "highlight": "| Azure - REPOSITORY: microsoft/mcp - DESCRIPTION: All Azure MCP tools in a single server. ... - CATEGORY: DATA AND ANALYTICS - TYPE: Local - INSTALL: - REPOSITORY: microsoftdocs/mcp - DESCRIPTION: AI assistant with real-time access to official Microsoft documentation. ... For more details, visit the official MCP website. This repository contains core libraries, test frameworks, engineering systems, pipelines, and tooling for Microsoft MCP Server contributors to unify engineering investments; ... - CATEGORY: CLOUD AND INFRASTRUCTURE - TYPE: Local - INSTALL:  GitHub - REPOSITORY: github/github-mcp-server - DESCRIPTION: Access GitHub repositories, issues, and pull requests through secure API integration. ... - CATEGORY: DEVELOPER TOOLS - TYPE: REMOTE-https://api.githubcopilot.com/mcp - INSTALL:  GitHub",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-04-09T04:12:30Z",
+          "time_last_crawled": "2026-09-20T03:37:08Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "GitHub - microsoft/mcp at refs/heads/features/gov-test \u00b7 GitHub",
+          "url": "https://github.com/microsoft/mcp/tree/refs/heads/features/gov-test",
+          "highlight": "- CATEGORY: DATA AND ANALYTICS - TYPE: Local - INSTALL: - REPOSITORY: microsoftdocs/mcp - DESCRIPTION: AI assistant with real-time access to official Microsoft documentation. ... For more details, visit the official MCP website. This repository contains core libraries, test frameworks, engineering systems, pipelines, and tooling for Microsoft MCP Server contributors to unify engineering investments; ... | Azure Azure - REPOSITORY: microsoft/mcp - DESCRIPTION: All Azure MCP tools in a single server. ... - CATEGORY: CLOUD AND INFRASTRUCTURE - TYPE: Local - INSTALL:  GitHub  GitHub - REPOSITORY: github/github-mcp-server - DESCRIPTION: Access GitHub repositories, issues, and pull requests through secure API integration. ... - CATEGORY: DEVELOPER TOOLS - TYPE: REMOTE-https://api.githubcopilot.com/mcp - INSTALL:  GitHub",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-04-09T04:12:30Z",
+          "time_last_crawled": "2026-09-14T20:28:39Z",
+          "favicon": "https://github.githubassets.com/assets/apple-touch-icon-92bd46d04241.png"
+        },
+        {
+          "title": "Microsoft Learn MCP Server release notes | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/training/support/mcp-release-notes",
+          "highlight": "The following information lists the updates made to the Microsoft Learn Docs Model Context Protocol (MCP) Server and the dates they were made. 2025 - 2025-06-12: MCP Server released. - Repository - Connect with us in the GitHub repository through discussions, issues, or pull requests. ... - This release includes the OpenAI compatible endpoint, which supports the deep research pattern using search and fetch MCP tools. - 2026-03-10: Microsoft Learn CLI released. ... - The @microsoft/learn-clipackage provides terminal access to the same tools - search docs, fetch pages, and find code samples - without an MCP client. - The  - 2026-03-23: Plugin released for compatible clients. - Install Microsoft Learn MCP Server as a plugin in supported clients.",
+          "full_content": "",
+          "authors": "pdebruin",
+          "time_published": "2026-05-05T17:11:00Z",
+          "time_last_crawled": "2026-08-11T08:55:30Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - microsoft/playwright-mcp: Playwright MCP server \u00b7 GitHub",
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "highlight": "code --add-mcp '{\"name\":\"playwright\",\"command\":\"npx\",\"args\":[\"@playwright/mcp@latest\"]}'After installation, the Playwright MCP server will be available for use with your GitHub Copilot agent in VS Code. Warp Go to Settings -> AI -> Manage MCP Servers -> + Add to add an MCP Server. Use the standard config above. ... codex mcp add playwright npx \"@playwright/mcp@latest\"Alternatively, create or edit the configuration file ~/.codex/config.toml and add: [mcp_servers.playwright] command = \"npx\" args = [\"@playwright/mcp@latest\"]For more information, see the Codex MCP documentation. Copilot",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-10T11:10:00Z",
+          "time_last_crawled": "2026-12-14T09:31:47Z",
+          "favicon": "https://github.com/fluidicon.png"
+        }
+      ]
+    },
+    "request_id": "20261215115002490KLICWWNR45",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 93,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Azure AI Foundry developer tools and SDKs",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Azure AI Foundry developer tools and SDKs",
+      "results": [
+        {
+          "title": "Microsoft Foundry REST API reference",
+          "url": "https://ai.azure.com/api-reference/sdk",
+          "highlight": "Foundry SDKs  Pick the SDK you want to build against. Each card links to the canonical Azure AI Projects client library reference on Microsoft Learn. Python  Azure AI Projects client library for Python, synchronous and asynchronous client usage. ... Java  Azure AI Projects client library for Java, install, authenticate, and call Foundry from JVM applications. ... C#  Azure AI Projects client library for .NET, install, authenticate, and call Foundry from C\\# applications. JavaScript  Azure AI Projects client library for JavaScript and TypeScript, Node.js and browser usage.",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "",
+          "time_last_crawled": "2026-07-24T09:10:45Z",
+          "favicon": "https://ai.azure.com/api-reference/favicon.svg"
+        },
+        {
+          "title": "Get started with Microsoft Foundry SDKs and endpoints - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview",
+          "highlight": "For the Foundry classic Agent Service and Azure AI Inference integrations, use langchain-azure-ai[v1] . Foundry hosted agents aren't supported in Foundry classic. Foundry Tools SDKs Foundry Tools (formerly Azure AI Services) are prebuilt point solutions with dedicated SDKs. ... https://.services.ai.azure.com/anthropic Foundry Tools SDKs  Prebuilt solutions (Vision, Speech, Content Safety, and more). Tool-specific endpoints. Choose your SDK: Use Foundry SDK when building apps with agents, evaluations, or Foundry-specific features ... The LangChain Azure repository contains Python SDKs for integrating LangGraph, LangChain, and Deep Agents applications with Foundry and other Azure services, including Azure Cosmos DB and Azure Storage. For Foundry models and tools, use langchain-azure-ai . ... It's the foundation other Foundry-aware SDKs build on.",
+          "full_content": "",
+          "authors": "qubitron",
+          "time_published": "",
+          "time_last_crawled": "2026-12-11T06:10:52Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Foundry Toolkit for Visual Studio Code overview - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/get-started-projects-visual-studio-code",
+          "highlight": "To automate a workflow in application code, use the Microsoft Foundry SDKs. ... My Resources  View models, agents, tools, knowledge sources, evaluations, recent resources, local resources, and resources in your Foundry project. Developer Tools  Discover models and tools. Build, debug, deploy, test, evaluate, and monitor AI apps and agents. ... Use it locally or connect to Microsoft Foundry to manage your AI development workflow without leaving Visual Studio Code. Foundry Toolkit is the new name for AI Toolkit. ... Sign in to Azure and set a Foundry project to manage cloud resources from Visual Studio Code. You can: Browse Foundry projects and the resources available to your account. Discover and deploy models from the Foundry model catalog. View model endpoints and authentication information.",
+          "full_content": "",
+          "authors": "qubitron",
+          "time_published": "2026-10-08T22:09:00Z",
+          "time_last_crawled": "2026-12-09T04:13:50Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure MCP Server | Tools Catalog | Microsoft Foundry",
+          "url": "https://ai.azure.com/catalog/tools/azure-mcp-server/version/1/apiCenter/registry-prod-bl/eastus?flight=unauth_catalog_filtering",
+          "highlight": "best practices guidance: Microsoft Foundry (AI models, agents, deployments), Azure AI Search, Azure AI Services Speech, Azure App Configuration, Azure App Service, Azure CLI Generate, Azure Communication Services, Azure Compute, Azure Confidential Ledger, Azure Container Apps, Azure Container Registry, Azure Cosmos DB, Azure Data Explorer, ... For a deployment sample showing how to run Azure MCP Server on Azure Container Apps with Managed Identity and connect it to Foundry, see https://github.com/Azure-Samples/azmcp-foundry-aca-mi Use cases Azure Services Interact with 40+ Azure service namespaces through natural language \u2014 spanning control plane, data plane, and ... Azure MCP Server Azure MCP Server implements the MCP specification to create a seamless connection between AI agents and Azure services.",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "",
+          "time_last_crawled": "2026-09-10T18:48:55Z",
+          "favicon": "https://ai.azure.com/catalog/images/favicon.svg"
+        },
+        {
+          "title": "The new Azure AI Foundry brings together all the tools software developers need in one single place",
+          "url": "https://windowsreport.com/the-new-azure-ai-foundry-a-unified-platform-which-might-become-software-developments-next-big-thing/",
+          "highlight": "Microsoft says that the Azure AI Foundry SDK also includes tools for evaluating, debugging, and improving the quality of AI-powered applications across development, testing, and production environments. ... This new Azure AI feature consolidates the capabilities for building and managing AI-powered apps. The Azure AI Foundry portal (formerly Azure AI Studio) has been updated with new capabilities for managing and deploying AI-powered apps. ... The new Azure AI Foundry, a unified platform which might become software development's next big thing The platform is available today. Microsoft is introducing the Azure AI Foundry SDK, a new tool designed to make it easy for developers to build AI-powered apps. ... The SDK supports Azure AI\u2019s model inference, search, agent services, tracing, evaluation, and more.",
+          "full_content": "",
+          "authors": "Flavius Floare",
+          "time_published": "2024-11-19T16:12:49Z",
+          "time_last_crawled": "2026-01-23T07:38:53Z",
+          "favicon": ""
+        },
+        {
+          "title": "Build an AI Agent in VS Code with AI Toolkit and Azure AI Foundry",
+          "url": "https://www.youtube.com/watch?v=oltLB85Xq9E",
+          "highlight": "Code AI Tools extension pack: https://aka.ms/AIToolsPack https://code.visualstudio.com/docs/intelligentapps/overview https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/get-started-projects-vs-code https://www.linkedin.com/in/yunchengyao/ 00:00 \u2014 Intro: Build AI Agents in VS Code 00:19 \u2014 Overview of AI Toolkit Extension 00:53 \u2014 Azure AI Foundry Extension Features 01:19 \u2014 Exploring the AI Toolkit Model Catalog 03:01 \u2014 Deploying and Using ... {ts:1124} So, potentially anything destructive won't happen basically. {ts:1142} Okay, now let's go to the Azure AI Foundry part of this.",
+          "full_content": "",
+          "authors": "Microsoft Developer",
+          "time_published": "2025-06-24T00:00:00Z",
+          "time_last_crawled": "2026-07-06T10:06:04Z",
+          "favicon": ""
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/@gabycbarrera/how-to-microsoft-foundry-part-3-5-56cf99b00186",
+          "highlight": "From your Foundry resource, you can then launch the actual Foundry portal at ai.azure.com. ... And reminder, you can only use these SDKs with the right Azure RBAC role (for users of the app, this is Azure AI user and for managing Foundry projects, this is Azure AI Project Manager). ... There are four SDKs in this documentation that you can use to connect to your foundry resource, which are: 1) Foundry SDK, 2) OpenAI SDK, 3) Foundry Tools SDKs, and 4) Agent Framework. ... Clear as mud? Great. Moving on to Azure AI Agent Services, which sits outside Foundry technically, but they work together. Azure AI Agents. ... When you have a foundry service, you get multiple endpoints: Microsoft Foundry project endpoint (formerly inference endpoint), Azure OpenAI endpoint, and Azure AI Services endpoint.",
+          "full_content": "",
+          "authors": "https://medium.com/@gabycbarrera",
+          "time_published": "2026-03-04T22:13:38Z",
+          "time_last_crawled": "2026-11-21T00:03:24Z",
+          "favicon": "https://miro.medium.com/v2/resize:fill:304:304/10fd5c419ac61637245384e7099e131627900034828f4f386bdaa47a74eae156"
+        },
+        {
+          "title": "Introducing Azure AI Foundry - Everything you need for AI development - YouTube",
+          "url": "https://www.youtube.com/watch?v=GD7MnIwAxYM",
+          "highlight": "Create agentic solutions quickly and efficiently with Azure AI Foundry. Choose the right models, ground your agents with knowledge, and seamlessly integrate AI into your development workflow\u2014from early experimentation to production. Test, optimize, and deploy with built-in evaluation and management tools. ... Yina Arenas, from the Azure AI Foundry team, shares its extensive capabilities as a unified platform that supports you throughout the entire AI development lifecycle. \u25ba QUICK LINKS: 00:00 - Create agentic solutions with Azure AI Foundry 00:20 - Model catalog in Azure AI Foundry ... 316KViews 2025Mar 10 Create agentic solutions quickly and efficiently with Azure AI Foundry. Choose the right models, ground your agents with knowledge, and seamlessly integrate AI into your development workflow\u2014from early experimentation to production. Test, optimize, and deploy with built-in evaluation and management tools.",
+          "full_content": "",
+          "authors": "Microsoft Mechanics",
+          "time_published": "2025-03-10T14:58:00Z",
+          "time_last_crawled": "2026-12-12T05:25:31Z",
+          "favicon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+        },
+        {
+          "title": "Coding the Future of AI with Azure AI Foundry API and SDK | Microsoft Foundry Blog",
+          "url": "https://aka.ms/Build25/AzureAIFoundrySDKBlog",
+          "highlight": "more at Microsoft Build Check out these breakout presentations to learn more about the Azure AI Foundry SDK: - Azure AI Foundry: The Agent Factory - Developer essentials for agents and apps in Azure AI Foundry - Develop, Build and Deploy LLM Apps using GitHub ... Models and Azure AI Foundry - Use VS Code to build AI apps and agents - Customizable Solution Patterns in Azure AI Foundry Happy coding! ... results through traceable methods: Evaluation results are shown in the Foundry Observability dashboard: How our customers are innovating Today, over 70,000 enterprises and digital natives are using Azure AI Foundry SDK across developer workspaces, including Accenture and Draftwise. ... Access Azure AI Foundry Models Combine and experiment with different Foundry Models to optimize your app, including models from OpenAI, Microsoft, Meta, Mistral AI, Cohere, AI21 labs, DeepSeek, and more.",
+          "full_content": "",
+          "authors": "Dan Taylor",
+          "time_published": "2025-05-19T16:00:32Z",
+          "time_last_crawled": "2026-08-21T09:52:52Z",
+          "favicon": "https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2025/11/cropped-Microsoft-Foundry.2mb-scaled-1-180x180.webp"
+        },
+        {
+          "title": "AI-200: Azure AI Cloud Developer Associate Exam Prep",
+          "url": "https://www.udemy.com/course/azure-ai-cloud-developer/",
+          "highlight": "Explore the Microsoft Foundry ecosystem on Azure, deploy a resource, and set up projects and a workspace to access pre-built predictive AI services and Gen AI endpoints. ... Clone or fork the Azure AI Cloud Developer repo from the public GitHub profile, then install VS Code, Bash (or PowerShell), Azure CLI, and Python to complete the hands-on labs. ... Discover the Microsoft Foundry ecosystem, a platform-as-a-service for prototyping and deploying AI apps with a model catalog of 11,000+ models, agent services, tools, and enterprise data integration. ... Implement the claim check pattern with Azure Service Bus to handle large payloads by storing images in Blob storage and sending image URLs in json for processing. Welcome to the Microsoft AI-200: Azure AI Cloud Developer Associate course.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-09-19T00:00:00Z",
+          "time_last_crawled": "2026-12-02T09:03:18Z",
+          "favicon": "https://www.udemy.com/staticx/udemy/images/v7/apple-touch-icon.png"
+        }
+      ]
+    },
+    "request_id": "20261215114939052GCP3IE6WHR",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 110,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

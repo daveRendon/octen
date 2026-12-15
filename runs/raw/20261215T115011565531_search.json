@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Azure Machine Learning VS Code extension official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Azure Machine Learning VS Code extension official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Set up Visual Studio Code desktop with the Azure Machine Learning extension - Azure Machine Learning | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-setup-vs-code?view=azureml-api-2",
+          "highlight": "For more information, see manage Azure Machine Learning resources with the VS Code extension. To choose your default workspace, select the Set Azure Machine Learning Workspace button on the Visual Studio Code status bar and follow the prompts to set your workspace. ... You only need to set up this extension when using the VS Code desktop application. If you use VS Code for the Web, this process is handled for you. The Azure Machine Learning extension for VS Code provides a user interface to: ... The Azure Machine Learning VS Code extension uses the CLI (v2) by default. Support for CLI v1 ended on September 30, 2025. If you're still using CLI v1, transition to CLI v2. For more information, see Upgrade to v2. Sign in to your Azure Account",
+          "full_content": "",
+          "authors": "johnwu0604",
+          "time_published": "2026-04-10T22:08:00Z",
+          "time_last_crawled": "2026-12-12T08:13:04Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure Machine Learning in VS Code",
+          "url": "https://code.visualstudio.com/docs/datascience/azure-machine-learning",
+          "highlight": "Git integration By using the Azure Machine Learning VS Code extension to connect to a remote compute instance, you'll be able to use VS Code's built-in Git support. ... The Azure Machine Learning VS Code extension lets you use the features you're used to in Visual Studio Code for developing your machine learning applications. Desktop or web You can use Azure Machine Learning in VS Code Desktop or VS Code for the Web. ... Connect to remote compute instances Compute instances are a managed cloud-based workstation for developing machine learning applications. The Azure Machine Learning VS Code extension makes it easy to connect to and access resources in compute instances in real time. ... Azure Machine Learning in VS Code Azure Machine Learning is a cloud-based environment you can use to train, deploy, automate, manage, and track machine learning models.",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "2021-11-03T00:00:00Z",
+          "time_last_crawled": "2026-12-04T13:16:35Z",
+          "favicon": "https://code.visualstudio.com/assets/apple-touch-icon.png"
+        },
+        {
+          "title": "General Availability of Azure Machine Learning extension in VS Code",
+          "url": "https://devblogs.microsoft.com/python/announcing-the-general-availability-of-the-vs-code-extension-for-azure-machine-learning",
+          "highlight": "The VS Code extension for Azure Machine Learning has been in preview for a while and we are excited to announce the general availability of the VS Code extension for Azure Machine Learning. ... Get Started with Azure Machine Learning Extension One click Connect to VS Code from Azure ML Studio To get started with VS Code, navigate to the compute section of your Azure Machine Learning Studio. ... This means that the extension is stable, reliable, ready for production use, and comes with additional features, such as VNET support. \u201cWe have been using the VS Code extension for Azure Machine Learning since its preview release, and it has significantly streamlined our workflow. ... You can use your favorite VS Code setup, either desktop or web, to build, train, deploy, debug, and manage machine learning models with Azure Machine Learning from within VS Code.",
+          "full_content": "",
+          "authors": "Leo Yao",
+          "time_published": "2024-08-22T17:00:11Z",
+          "time_last_crawled": "2026-07-25T22:08:04Z",
+          "favicon": "https://devblogs.microsoft.com/python/wp-content/uploads/sites/12/2018/10/Microsoft-Favicon.png"
+        },
+        {
+          "title": "Set up Visual Studio Code desktop with the Azure Machine Learning extension - Azure Machine Learning | Microsoft Learn",
+          "url": "http://learn.microsoft.com/it-it/azure/machine-learning/how-to-setup-vs-code?view=azureml-api-1",
+          "highlight": "Learn how to set up the Azure Machine Learning Visual Studio Code extension for your machine learning workflows. You only need to set up this extension when using the VS Code desktop application. ... If you use VS Code for the Web, this process is handled for you. The Azure Machine Learning extension for VS Code provides a user interface to: - Manage Azure Machine Learning resources like experiments, virtual machines, models, and deployments. ... - In the Extensions view search bar, type \"Azure Machine Learning\" and select the first extension. - Select Install. Important The Azure Machine Learning VS Code extension uses the CLI (v2) by default. Support for CLI v1 ended on September 30, 2025. ... For more information, see manage Azure Machine Learning resources with the VS Code extension.",
+          "full_content": "",
+          "authors": "s-polly",
+          "time_published": "2026-02-11T00:00:00Z",
+          "time_last_crawled": "2026-07-29T12:25:55Z",
+          "favicon": ""
+        },
+        {
+          "title": "Launch Visual Studio Code integrated with Azure Machine Learning (preview) - Azure Machine Learning",
+          "url": "https://learn.microsoft.com/en-gb/azure/machine-learning/how-to-launch-vs-code-remote?view=azureml-api-2",
+          "highlight": "Launch VS Code for the Web with one select from the Azure Machine Learning studio, and seamlessly continue your work. ... And by connecting your Azure Machine Learning compute instance, you get the rich and integrated development experience VS Code offers, enhanced by the power of Azure Machine Learning. ... In order to configure a compute instance as a remote Jupyter Notebook server, first install: - Azure Machine Learning Visual Studio Code extension. For more information, see the Azure Machine Learning Visual Studio Code Extension setup guide. ... To learn more about how to make the most of VS Code integrated with Azure Machine Learning, see Work in VS Code remotely connected to a compute instance (preview). Feedback https://aka.ms/ContentUserFeedback. ... Sign in to Azure Machine Learning studio and follow the steps to launch a VS Code (Web) browser tab, connected to",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2023-06-15T00:00:00Z",
+          "time_last_crawled": "2024-07-24T22:51:14Z",
+          "favicon": ""
+        },
+        {
+          "title": "Manage Resources with the VS Code Extension - Azure Machine Learning | Microsoft Learn",
+          "url": "https://learn.microsoft.com/is-is/azure/machine-learning/how-to-manage-resources-vscode?view=azureml-api-2",
+          "highlight": "If you don't have it, see Setting up Visual Studio Code. - The Azure Machine Learning extension. To learn how to set up the extension, see Set up Visual Studio Code desktop with the Azure Machine Learning extension. Create resources ... N\u00f3ta A\u00f0gangur a\u00f0 \u00feessari s\u00ed\u00f0u krefst heimildar. \u00de\u00fa getur pr\u00f3fa\u00f0 a\u00f0skr\u00e1 \u00feig inn e\u00f0a breyta skr\u00e1as\u00f6fnum. A\u00f0gangur a\u00f0 \u00feessari s\u00ed\u00f0u krefst heimildar. \u00de\u00fa getur pr\u00f3fa\u00f0 a\u00f0 breyta skr\u00e1as\u00f6fnum. This article explains how to manage Azure Machine Learning resources by using the Visual Studio Code extension. ... The quickest way to create resources is by using the extension's toolbar. - Open the Azure Machine Learning view from the activity bar. - Select your Azure subscription under Machine Learning. - Select + to choose your resource from the dropdown list. ... For more information, see Supplemental Terms of Use for Microsoft Azure Previews. Prerequisites - An Azure subscription.",
+          "full_content": "",
+          "authors": "johnwu0604",
+          "time_published": "2026-03-19T17:26:00Z",
+          "time_last_crawled": "2026-12-06T13:26:32Z",
+          "favicon": ""
+        },
+        {
+          "title": "Visual Studio Code: Extension for Azure Machine Learning generally available | heise online",
+          "url": "https://heise.de/en/news/Visual-Studio-Code-Extension-for-Azure-Machine-Learning-generally-available-9847650.html",
+          "highlight": "Visual Studio Code: Extension for Azure Machine Learning generally available The VS Code extension for Azure Machine Learning enables the creation, training and management of ML models directly in Microsoft's code editor. ... The VS Code extension provides a user interface to manage Azure ML resources and supports the new Azure ML 2.0 CLI. Read also To use the VS Code extension, users can connect to their preferred compute instance via Azure Machine Learning Studio. ... (Image: Undrey/Shutterstock.com) The Visual Studio Code (VS Code) extension for Azure Machine Learning is now generally available. It enables users to use their favorite VS Code environment \u2013 whether desktop or web \u2013 to create, train, deploy and manage machine learning models. ... Azure Machine Learning is a cloud-based service from Microsoft that supports the creation, training, deployment and management of machine learning models.",
+          "full_content": "",
+          "authors": "Madeleine Domogalla",
+          "time_published": "2024-08-26T12:45:00Z",
+          "time_last_crawled": "2026-08-19T17:57:46Z",
+          "favicon": "https://heise.de/icons/ho/touch-icons/apple-touch-icon-180x180.png"
+        },
+        {
+          "title": "Azure Machine Learning - Remote (Web) 0.11.2023072809 VSIX (Old Version) - VsixHub",
+          "url": "https://www.vsixhub.com/vsix/123175/",
+          "highlight": "You can also install using the VS Code --install-extension command-line switch providing the path to the .vsix file: `code --install-extension vscode-ai-remote-web-0.11.2023072809_vsixhub.com.vsix` Azure Machine Learning - Remote (Web) Version History \u2022 Azure Machine Learning - Remote (Web) 1.0.0 (Latest Version, Updated: August 23, 2024) \u2022 Azure ... extension enables remote connection to Azure Machine Learning compute instances in vscode.dev ... ... these tags: AML, Azure Machine Learning, Azure ML, Deep Learning What Does The Extension Do Azure Machine Learning - Remote (Web) is a freeware extension for VS Code published by Microsoft, you can install it to increase the power of your Visual Studio Code: This",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2023-07-28T00:00:00Z",
+          "time_last_crawled": "2026-09-11T01:37:54Z",
+          "favicon": "https://s.vsixhub.com/favicon.ico"
+        },
+        {
+          "title": "Azure Machine Learning - Remote (Web) 0.11.2023073109 VSIX (Old Version) - VsixHub",
+          "url": "https://www.vsixhub.com/vsix/123511/",
+          "highlight": "You can also install using the VS Code --install-extension command-line switch providing the path to the .vsix file: `code --install-extension vscode-ai-remote-web-0.11.2023073109_vsixhub.com.vsix` Azure Machine Learning - Remote (Web) Version History \u2022 Azure Machine Learning - Remote (Web) 1.0.0 (Latest Version, Updated: August 23, 2024) \u2022 Azure ... extension enables remote connection to Azure Machine Learning compute instances in vscode.dev ... ... these tags: AML, Azure Machine Learning, Azure ML, Deep Learning What Does The Extension Do Azure Machine Learning - Remote (Web) is a freeware extension for VS Code published by Microsoft, you can install it to increase the power of your Visual Studio Code: This",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2023-07-31T00:00:00Z",
+          "time_last_crawled": "2026-09-11T01:39:00Z",
+          "favicon": "https://s.vsixhub.com/favicon.ico"
+        },
+        {
+          "title": "MLflow and Azure Machine Learning - Azure Machine Learning | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-mlflow?view=azureml-api-2",
+          "highlight": "Submit jobs locally with Azure Machine Learning tracking, or migrate your jobs to the cloud by using Azure Machine Learning compute. ... This compatibility offers these advantages: - Azure Machine Learning doesn't host MLflow server instances, but uses the MLflow APIs directly. - Use an Azure Machine Learning workspace as your tracking server for any MLflow code, whether or not it runs in Azure Machine Learning. ... For examples of using the MLflow tracking client with R models in Azure Machine Learning, see Train R models using the Azure Machine Learning CLI (v2). ... Use MLflow logging to keep your training routines cloud-agnostic, portable, and independent of Azure Machine Learning. What is tracking When you work with jobs, Azure Machine Learning automatically tracks information about experiments, like code, environment, and input and output data.",
+          "full_content": "",
+          "authors": "johnwu0604",
+          "time_published": "",
+          "time_last_crawled": "2026-11-30T08:11:41Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115011360495SIYDNQI",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 175,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

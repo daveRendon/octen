@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Azure AI Search vector search RAG tools",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Azure AI Search vector search RAG tools",
+      "results": [
+        {
+          "title": "Vector Search Overview - Foundry IQ (Azure AI Search) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview",
+          "highlight": "Vector search in Foundry IQ (Azure AI Search) Note Foundry IQ (Azure AI Search) provides direct indexing and query APIs alongside higher-level knowledge source and knowledge base APIs for managed retrieval. ... This article provides an overview of vector search in Foundry IQ (Azure AI Search), including supported scenarios, availability, and integration with other Azure services. Tip Want to get started right away? Follow these steps: ... However, generating embeddings or using AI enrichment for vectorization might incur charges from the model provider. For portal and programmatic access to vector search, you can use: The Import data wizard in the Azure portal. The Search Service REST APIs . ... Foundry IQ can automatically index vector data fromAzure blob indexers ,Azure Cosmos DB for NoSQL indexers ,Azure Data Lake Storage Gen2 ,Azure Table Storage , andMicrosoft OneLake .",
+          "full_content": "",
+          "authors": "gmndrg",
+          "time_published": "2026-11-17T19:54:00Z",
+          "time_last_crawled": "2026-12-09T16:11:20Z",
+          "favicon": ""
+        },
+        {
+          "title": "RAG and Generative AI - Foundry IQ (Azure AI Search) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview",
+          "highlight": "(Classic RAG) Vector search and state of the art retrieval for Generative AI apps ... Retrieval-augmented generation (RAG) in Foundry IQ (Azure AI Search) Note Foundry IQ (Azure AI Search) provides direct indexing and query APIs alongside higher-level knowledge source and knowledge base APIs for managed retrieval. ... Users and agents must only retrieve authorized content. How Foundry IQ (Azure AI Search) meets RAG challenges Foundry IQ provides two approaches designed specifically for these RAG challenges: ... Include a vectorization step to create embeddings used for vector queries. On the query side, to ensure the most relevant results for your RAG implementation: Use hybrid queries that combine keyword (nonvector) and vector search for maximum recall. ... Uses conversation history to understand context. Parallel execution across knowledge sources.",
+          "full_content": "",
+          "authors": "gmndrg",
+          "time_published": "2026-12-11T18:08:00Z",
+          "time_last_crawled": "2026-12-15T01:32:23Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure AI Search | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-search/",
+          "highlight": "Foundry IQ (Azure AI Search) supports vector search, keyword search, and hybrid search, combining vector and non-vector fields in the same search corpus. ... This makes Azure AI Search a versatile tool that can be used as a vector database when needed. ... FAQ Frequently asked questions  Azure AI Search (Foundry IQ) is an enterprise knowledge system that powers sophisticated retrieval-augmented generation (RAG) applications and enterprise search engines. ... Products  Azure Azure AI Services Azure Cosmos DB     RESOURCES Get the latest news and resources     Microsoft Learn plan Create a custom RAG solution  Discover how to customize with RAG in Microsoft Foundry, Foundry SDK, or Azure OpenAI to search documents for answers. ... Foundry IQ (Azure AI Search) uses advanced algorithms like exhaustive k-nearest neighbors (KNN) and Hierarchical Navigable Small World (HNSW) for approximate nearest neighbor",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-10-25T15:06:39Z",
+          "favicon": "https://azure.microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "RAG and Generative AI - Azure AI Search | Microsoft Learn",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2363960",
+          "highlight": "Retrieval-augmented generation (RAG) in Azure AI Search  Note  Azure AI Search is available through the Azure portal, REST APIs, and Azure SDKs. ... Videos Docs Code Templates  Foundry IQ: The future of RAG with knowledge retrieval and Azure AI Search Build agents with knowledge, agentic RAG, and Azure AI Search (Classic RAG) Vector search and state of the art retrieval for Generative AI apps ... Modern RAG with agentic retrieval  Azure AI Search is a proven solution for RAG workloads. It now provides agentic retrieval, a specialized pipeline designed specifically for RAG patterns. ... Classic RAG pattern for Azure AI Search  Classic RAG uses the original query execution architecture where your application sends a single query to Azure AI Search and orchestrates the handoff to an LLM separately. ... How Azure AI Search meets RAG challenges  Azure AI Search provides two approaches designed specifically for these RAG challenges:",
+          "full_content": "",
+          "authors": "haileytap",
+          "time_published": "2026-06-08T12:00:00Z",
+          "time_last_crawled": "2026-07-29T16:06:58Z",
+          "favicon": ""
+        },
+        {
+          "title": "RAG and Generative AI - Azure AI Search | Microsoft Learn",
+          "url": "https://aka.ms/AAvzwyd",
+          "highlight": "Classic RAG pattern for Azure AI Search Classic RAG uses the original query execution architecture where your application sends a single query to Azure AI Search and orchestrates the handoff to an LLM separately. ... |  How Azure AI Search meets RAG challenges Azure AI Search provides two approaches designed specifically for these RAG challenges: - Agentic retrieval (preview): A complete RAG pipeline with LLM-assisted query planning, multi-source access, and structured responses optimized for agent consumption. ... endpoints Classic RAG solution: - Document-level security trimming - Inherits Microsoft Entra ID permission metadata for indexed content from Azure Storage - Filter-based security at query time for other data sources - Network isolation via private endpoints Modern RAG with agentic retrieval Azure AI Search ... - You need fine-grained control over the query pipeline. A RAG solution that includes agents and Azure AI Search can benefit",
+          "full_content": "",
+          "authors": "haileytap",
+          "time_published": "2026-06-08T08:00:00Z",
+          "time_last_crawled": "2026-07-20T01:56:33Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure AI search integration - Docs by LangChain",
+          "url": "http://docs.langchain.com/oss/javascript/integrations/vectorstores/azure_aisearch",
+          "highlight": "It\u2019s enabled by default in Azure AI Search vector stores, but you can select a different search query type by setting thesearch.type property when creating the vector store. ... Setup You\u2019ll first need to install the@azure/search-documents SDK and the @langchain/community package: npm .env vars About hybrid search Hybrid search is a feature that combines the strengths of full text search and vector search to provide the best ranking performance. ... Example: index docs, vector search and LLM integration Below is an example that indexes documents from a file in Azure AI Search, runs a hybrid search query, and finally uses a chain to answer a question in natural language based on the retrieved documents.Related - Vector store conceptual guide - Vector store how-to guides Connect these docs to Claude, VSCode, and more via MCP for real-time answers.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-03-03T00:00:00Z",
+          "time_last_crawled": "2026-04-21T01:32:15Z",
+          "favicon": ""
+        },
+        {
+          "title": "Foundry IQ (Azure AI Search) documentation - Foundry IQ (Azure AI Search) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/search/",
+          "highlight": "Foundry IQ (Azure AI Search) documentation Learn how to use Foundry IQ (Azure AI Search) for information retrieval at scale, with support for text, vector, and multimodal content in traditional and generative search scenarios. Get started Overview What's Foundry IQ (Azure AI Search)? ... Features FAQ How-To Guide Create a Foundry IQ service Configure a Foundry IQ service Agentic retrieval (RAG) Concept Agentic retrieval Quickstart Use agentic retrieval How-To Guide Create a knowledge base Retrieve from a knowledge base Classic search Concept Full-text search Vector search ... Hybrid search Multimodal search Quickstart Use full-text search Use vector search How-To Guide Create a search index Create a vector index Query a vector index Code samples sample .NET samples Java samples JavaScript samples Python samples REST samples Vector samples References Reference",
+          "full_content": "",
+          "authors": "gmndrg",
+          "time_published": "2026-11-17T00:00:00Z",
+          "time_last_crawled": "2026-12-14T11:11:37Z",
+          "favicon": ""
+        },
+        {
+          "title": "Quickstart: Vector Search - Azure AI Search | Microsoft Learn",
+          "url": "https://learn.microsoft.com/lb-lu/azure/search/search-get-started-vector",
+          "highlight": "Otherwise, you can send the ### Delete an index request to delete the index you created in this quickstart. Related content - Vector search in Azure AI Search - azure-search-vector-samples GitHub repository ... vector_query = VectorizedQuery(     vector=vector,     k_nearest_neighbors=5,     fields=\"DescriptionVector\",     kind=\"vector\",     exhaustive=True ) results = search_client.search(     vector_queries=[vector_query],     select=[\"HotelId\", \"HotelName\", \"Description\", \"Category\", \"Tags\"],     top=5,     include_total_count=True ) Single vector search with a filter In Azure AI Search, filters apply to nonvector fields in an index. ... The following example shows single vector search results. ... - Fieldsspecifies the vector field to search against.",
+          "full_content": "",
+          "authors": "mattwojo",
+          "time_published": "2026-07-21T08:00:00Z",
+          "time_last_crawled": "2026-10-15T19:24:39Z",
+          "favicon": ""
+        },
+        {
+          "title": "RAG with Mistral AI, Azure AI Search and Azure AI Studio - Mistral AI Cookbook | Mistral Docs",
+          "url": "https://docs.mistral.ai/resources/cookbooks/third_party-azure_ai_search-azure_ai_search_rag",
+          "highlight": "[4' read] RAG with Mistral AI, Azure AI Search and Azure AI Studio Overview# This notebook demonstrates how to integrate Mistral Embeddings with Azure AI Search as a vector store, and use the results to ground responses in the Mistral Chat Completion Model. ... For this, we need to set up an Azure AI Search service. ... authenticate_azure_search( use_aad_for_search=USE_AAD_FOR_SEARCH ) Create a vector index# from azure.search.documents.indexes import SearchIndexClient from azure.search.documents.indexes.models import ( SimpleField, SearchFieldDataType, SearchableField, SearchField, VectorSearch, HnswAlgorithmConfiguration, VectorSearchProfile, SemanticConfiguration, SemanticPrioritizedFields, SemanticField, SemanticSearch, SearchIndex ) DIMENSIONS = 1024 HNSW_PARAMETERS = {\"m\": 4, \"metric\": \"cosine\",",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-11-23T12:16:52Z",
+          "favicon": "https://docs.mistral.ai/favicons/apple-touch-icon.png"
+        },
+        {
+          "title": "RAG (Retrieval-Augmented Generation) in Java | LangChain4j",
+          "url": "https://docs.langchain4j.dev/tutorials/rag/",
+          "highlight": "See javadoc of the SqlDatabaseContentRetriever for more information. Here is an example. Azure AI Search Content Retriever AzureAiSearchContentRetriever is an integration with Azure AI Search. It supports full-text, vector, and hybrid search, as well as re-ranking. It can be found in the langchain4j-azure-ai-search module. ... Here is a simplified diagram of the retrieval stage: RAG Flavours in LangChain4j LangChain4j offers three flavors of RAG: - Easy RAG: the easiest way to start with RAG - Naive RAG: a basic implementation of RAG using vector search ... - Advanced RAG with SQL Database - Skipping Retrieval - RAG + Tools - Loading Documents ... | Integration | Full-text search | Hybrid search | |---|---|---| | Azure AI Search | \u2705 AzureAiSearchContentRetriever | \u2705",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-12T01:34:16Z",
+          "favicon": "https://docs.langchain4j.dev/img/favicon.ico"
+        }
+      ]
+    },
+    "request_id": "20261215114940906342EU9UX7C",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 182,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

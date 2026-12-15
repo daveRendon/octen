@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Microsoft Foundry SDK official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Microsoft Foundry SDK official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Get started with Microsoft Foundry SDKs and endpoints - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/sdk-overview?view=foundry-classic",
+          "highlight": "The Foundry SDK is a thin-client SDK that exposes all of the Foundry project APIs through a single project endpoint. ... Microsoft Foundry SDKs and endpoints  A Foundry resource provides unified access to models, agents, and tools. This article explains which SDK and endpoint to use for your scenario. ... Foundry SDK  The Foundry SDK is a thin-client SDK that gives you access to all of the Foundry project APIs through a single project endpoint:  https://.services.ai.azure.com/api/projects/  It's the foundation other Foundry-aware SDKs build on. ... https://.openai.azure.com/openai/v1 Anthropic SDK  Anthropic Claude models deployed in Foundry. https://.services.ai.azure.com/anthropic    Foundry Tools SDKs  Prebuilt solutions (Vision, Speech, Content Safety, and more). Tool-specific endpoints.",
+          "full_content": "",
+          "authors": "sdgilley",
+          "time_published": "2026-08-07T22:12:00Z",
+          "time_last_crawled": "2026-08-22T20:44:17Z",
+          "favicon": ""
+        },
+        {
+          "title": "Get started with Microsoft Foundry SDKs and Endpoints - Microsoft Foundry | Microsoft Learn",
+          "url": "http://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/sdk-overview",
+          "highlight": "For migration options, see Migrate from Language Studio to Microsoft Foundry. ... Higher-level SDKs build on it \u2014 for example, the Agent Framework foundry package depends on the Foundry SDK to access Foundry models, tools, and project configuration. ... This article explains which SDK and endpoint to use for your scenario. The Foundry SDK is a thin-client SDK that exposes all of the Foundry project APIs through a single project endpoint. ... Agent Framework Microsoft Agent Framework is an open-source SDK for C#/.NET and Python that provides unified multi-agent orchestration and consistent abstractions for building agents and multi-agent systems. It's the recommended orchestration layer for Hosted agents in Foundry. ... If your workloads use retiring Azure AI Language features\u2014for example, sentiment analysis, key phrase extraction, summarization, entity linking, CLU, or",
+          "full_content": "",
+          "authors": "sdgilley",
+          "time_published": "2026-06-02T00:00:00Z",
+          "time_last_crawled": "2026-08-01T11:30:01Z",
+          "favicon": ""
+        },
+        {
+          "title": "Get started with Microsoft Foundry SDKs and Endpoints - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/sdk-overview?view=foundry-classic&WT.mc_id=M365-MVP-21083",
+          "highlight": "Run these commands to add the Azure AI SDK packages for Foundry classic projects. ... | https://<resource-name>.services.ai.azure.com/api/projects/<project-name> | | OpenAI SDK | Latest OpenAI SDK models and features with the full OpenAI API surface. Foundry direct models available through Chat Completions API (not Responses). | https://<resource-name>.openai.azure.com/openai/v1 | | Foundry Tools SDKs | Prebuilt solutions (Vision, Speech, Content Safety, and more). ... Note SDK versions: The 2.x preview SDK targets the new Foundry portal and API. The 1.x GA SDK targets Foundry classic. Make sure the samples you follow match your installed package.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-02-03T00:00:00Z",
+          "time_last_crawled": "2026-02-06T00:30:18Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Foundry REST API reference | Official docs",
+          "url": "https://ai.azure.com/api-reference",
+          "highlight": "Introduction Learn how to authenticate, version, and debug requests across the Microsoft Foundry REST API surface. Use the Microsoft Foundry REST API to create and manage project-scoped resources from any HTTP client. ... Transient failures usually show up as 429, 500, or 503. These are the cases where retries help. Rate limits Microsoft Foundry can enforce limits at more than one layer. ... A good retry loop also keeps requests idempotent where possible. If an operation is not safe to replay, persist state before you retry or switch to an application-level recovery path. Streaming and pagination Some Microsoft Foundry operations stream incremental output. ... | API key | api-key: YOUR_API_KEY | Server-to-server calls where key management is already in place | For Microsoft Entra ID, request a token for the",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "2025-05-01T00:00:00Z",
+          "time_last_crawled": "2026-12-13T05:10:40Z",
+          "favicon": "https://ai.azure.com/api-reference/favicon.svg"
+        },
+        {
+          "title": "Microsoft Foundry - Pricing | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/pricing/details/microsoft-foundry/",
+          "highlight": "Microsoft Foundry Learn more about Microsoft Foundry features and capabilities. Pricing calculator Estimate your expected monthly costs for using any combination of Azure products. Documentation Review technical tutorials, videos, and more Microsoft Foundry resources. Infographic ... It's one commitment you can use across eligible Microsoft AI services, including Microsoft Foundry, Microsoft Copilot , GitHub Copilot, Microsoft Security Copilot and Microsoft IQ. You can shift your usage between services as your priorities change. ... Microsoft Foundry pricing The AI app and agent factory It\u2019s never been easier to build, optimize, and govern AI apps and agents that understand your business context and deliver business impact. ... Understand pricing for your cloud solution, learn about cost optimization and request a custom proposal. See ways to purchase Purchase Azure services through the Azure website, a Microsoft representative, or an Azure partner.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-13T16:11:56Z",
+          "favicon": "https://azure.microsoft.com/cdn-classic/cvt-52abda3acb5e4cd756cf6de645d354825c42eab0f1d9f978a273e37a2b2cbfa7/images/icon/apple-touch/57x57.png"
+        },
+        {
+          "title": "Microsoft Foundry \u00b7 GitHub",
+          "url": "https://github.com/microsoft-foundry",
+          "highlight": "https://devblogs.microsoft.com/foundry https://learn.microsoft.com/azure/ai-foundry README.md Microsoft Foundry Welcome to the Microsoft Foundry Developer Community. ... You'll find insights that push your projects forward. \ud83c\udf99\ufe0f DevBlogs with the Latest Updates Stay ahead of the curve with devblogs.microsoft.com/foundry/ , all the latest release announcements and what's new for Microsoft Foundry. \ud83c\udfae Real-time Discord Chats, Events & Learning ... Track the latest model releases on Microsoft Foundry \u2014 with a changelog of announcements plus runnable capsules (README + notebook) per release, organized by publisher. Jupyter Notebook 16 MIT 9 1 0 Updated Nov 30, 2026 Foundry_Toolkit_for_VSCode_Lab Public ... Microsoft Foundry Welcome to the Microsoft Foundry Developer Community.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-11T08:57:00Z",
+          "time_last_crawled": "2026-12-12T01:34:59Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Get started with Microsoft Foundry SDKs and Endpoints - Microsoft Foundry | Microsoft Learn",
+          "url": "https://aka.ms/agentdev/foundrysdk",
+          "highlight": "For migration options, see Migrate from Language Studio to Microsoft Foundry. ... Higher-level SDKs build on it \u2014 for example, the Agent Framework foundry package depends on the Foundry SDK to access Foundry models, tools, and project configuration. ... This article explains which SDK and endpoint to use for your scenario. The Foundry SDK is a thin-client SDK that exposes all of the Foundry project APIs through a single project endpoint. ... Agent Framework Microsoft Agent Framework is an open-source SDK for C#/.NET and Python that provides unified multi-agent orchestration and consistent abstractions for building agents and multi-agent systems. It's the recommended orchestration layer for Hosted agents in Foundry. ... If your workloads use retiring Azure AI Language features\u2014for example, sentiment analysis, key phrase extraction, summarization, entity linking, CLU, or",
+          "full_content": "",
+          "authors": "sdgilley",
+          "time_published": "2026-06-02T22:24:00Z",
+          "time_last_crawled": "2026-07-23T08:00:33Z",
+          "favicon": ""
+        },
+        {
+          "title": "Quickstart: Deploy your first hosted agent - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent",
+          "highlight": "The Foundry Dev Pack installs Azure Developer CLI ( azd ) and the Microsoft Foundry Toolkit for VS Code extension used in this quickstart. GitHub Copilot App . Foundry Dev Pack . ... Deployed the agent to Foundry Agent Service. Sent test prompts from the Python or C# SDK, Azure Developer CLI, VS Code, Foundry canvas, or a coding agent that uses the Microsoft Foundry Skill. ... The Foundry Dev Pack installs Azure Developer CLI ( azd >= 1.27.1 ) and the Microsoft Foundry Canvas for GitHub Copilot App used in this quickstart. A coding agent host with the Microsoft Foundry Skill . Foundry Dev Pack . ... Step 1: Open the canvas  In the GitHub Copilot App, prompt Copilot to create a Foundry hosted agent. For example:  Create a Foundry hosted agent using Microsoft Foundry Canvas  The canvas opens in the right panel.",
+          "full_content": "",
+          "authors": "sdgilley",
+          "time_published": "2026-10-29T22:16:00Z",
+          "time_last_crawled": "2026-11-29T12:12:44Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Foundry REST API | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/rest/api/microsoft-foundry",
+          "highlight": "Microsoft Foundry REST API reference  Microsoft Foundry provides a unified platform for enterprise AI operations, model builders, and application development. This foundation combines production-grade infrastructure with friendly interfaces, ensuring organizations can build and operate AI applications with confidence. ... Microsoft Foundry is designed for developers to:  Build generative AI applications on an enterprise-grade platform. Explore, build, test, and deploy using cutting-edge AI tools and ML models, grounded in responsible AI practices. Collaborate with a team for the full life-cycle of application development.",
+          "full_content": "",
+          "authors": "santiagxf",
+          "time_published": "",
+          "time_last_crawled": "2026-10-20T00:29:42Z",
+          "favicon": ""
+        },
+        {
+          "title": "Get started with Microsoft Foundry SDKs and Endpoints - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/azure/foundry/how-to/develop/sdk-overview?view=foundry-classic",
+          "highlight": "\u4f60\u5f53\u524d\u6b63\u5728\u8bbf\u95ee Microsoft Azure Global Edition \u6280\u672f\u6587\u6863\u7f51\u7ad9\u3002 \u5982\u679c\u9700\u8981\u8bbf\u95ee\u7531\u4e16\u7eaa\u4e92\u8054\u8fd0\u8425\u7684 Microsoft Azure \u4e2d\u56fd\u6280\u672f\u6587\u6863\u7f51\u7ad9\uff0c\u8bf7\u8bbf\u95ee https://docs.azure.cn\u3002 A Foundry resource provides unified access to models, agents, and tools. This article explains which SDK and endpoint to use for your scenario. ... | https://<resource-name>.services.ai.azure.com/api/projects/<project-name> | | OpenAI SDK | Latest OpenAI SDK models and features with the full OpenAI API surface. Foundry direct models available through Chat Completions API (not Responses). | https://<resource-name>.openai.azure.com/openai/v1 | | Foundry Tools SDKs | Prebuilt solutions (Vision, Speech, Content Safety, and more).",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-02-27T00:00:00Z",
+          "time_last_crawled": "2026-02-28T02:07:41Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215114959623QDQB899QLM",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 143,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

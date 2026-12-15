@@ -1,0 +1,16 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "GitHub Copilot for Azure logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "code": 403,
+    "msg": "{\"code\":403,\"msg\":\"Payment method required. Please add one to use the API. Billing page: https://octen.ai/platform/billing\",\"request_id\":\"20261215115010068XLNJOJ57EM\"}"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "LangSmith logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "LangSmith, What, Why, How?. LangSmith is a platform for building\u2026\u2026\u2026 | by  Ashish Malhotra | Medium",
+          "url": "https://miro.medium.com/v2/resize:fit:1138/0*hzjK8KknCDbb7aiz",
+          "source_page": "https://medium.com/@mrcoffeeai/langsmith-what-why-how-9d1c1438a45b",
+          "description": "",
+          "width": 569,
+          "height": 88,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/503c/503ce2d54704dfe9f319a1a1970fe2fc5982068f0619269e8bcb5cbd072ca78c.png?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        },
+        {
+          "title": "LangSmith Logo PNG Vector (SVG) Free Download",
+          "url": "https://images.seeklogo.com/logo-png/68/2/langsmith-logo-png_seeklogo-681974.png",
+          "source_page": "https://seeklogo.com/vector-logo/681974/langsmith",
+          "description": "",
+          "width": 320,
+          "height": 320,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/fde5/fde57b583b1880e72631415dd8103fd07962af03ec6ff94aeb8d2ca15f1f235b.png?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        },
+        {
+          "title": "LangSmith (LangChain) Icon & Logo (LobeHub) | Dashboard Icons & Logos",
+          "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-webp@latest/light/langsmith.webp",
+          "source_page": "https://dashboardicons.com/icons/external/lobehub/langsmith",
+          "description": "",
+          "width": 640,
+          "height": 640,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/f0d9/f0d9bba0231fb4b8071cd8b0c9d8dbca867632f4a14e1181e1255de041b73e2c.png?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131711689IHU719QNXO",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 299,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "AI Agents for Beginners logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "AI Agents for Beginners - A Course | ai-agents-for-beginners",
+          "url": "https://microsoft.github.io/ai-agents-for-beginners/images/repo-thumbnailv3.png",
+          "source_page": "https://microsoft.github.io/ai-agents-for-beginners/",
+          "description": "",
+          "width": 2400,
+          "height": 1350,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/bebb/bebbe2dc164bd89dc130ac61d4a91cba4020bfd587d50b9f4b326f6b22ee5a70.png?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Books :: AI Agents for Beginners",
+          "url": "https://www.shroffpublishers.com/images/detailed/68/9789368087328.png",
+          "source_page": "https://www.shroffpublishers.com/books/9789368087328/?srsltid=AYCX9vLRc0haFt6u2j0hOjNyIDyHUErCz4ZQ4xo_3-AI2dHnTRqKAgBM",
+          "description": "",
+          "width": 1024,
+          "height": 1315,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/dbf8/dbf85e4bc94c1d0be91630daca090eb13ad82316e77deec8b729a704de65774c.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "AI Agents For Beginners",
+          "url": "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/3f4489bc-205b-4362-bbc4-cde818235bec.jpg",
+          "source_page": "https://www.freecodecamp.org/news/ai-agents-for-beginners/",
+          "description": "",
+          "width": 1920,
+          "height": 1080,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/f0ae/f0ae6b2a5e98fd3dd755bf61d71bc0711a147ba073c9377ce846500f6635d33d.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "202612151317031491H4H2DUDUI",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 282,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

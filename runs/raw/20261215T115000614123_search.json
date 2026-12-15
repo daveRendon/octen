@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Microsoft Foundry Toolkit for VS Code official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Microsoft Foundry Toolkit for VS Code official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Microsoft Foundry Toolkit for Visual Studio Code overview - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/get-started-projects-visual-studio-code",
+          "highlight": "Microsoft Foundry Toolkit for Visual Studio Code overview Microsoft Foundry Toolkit for Visual Studio Code is an extension for building, testing, deploying, evaluating, and monitoring AI apps and agents. ... Use Microsoft Agent Framework for new workflow development. This retirement doesn't affect code-based orchestration in hosted agents. See the workflow migration guide. Some Toolkit experiences are available in preview. Review the Foundry Toolkit release notes for release details. Manage Foundry resources ... Use it locally or connect to Microsoft Foundry to manage your AI development workflow without leaving Visual Studio Code. Foundry Toolkit is the new name for AI Toolkit. ... To automate a workflow in application code, use the Microsoft Foundry SDKs. ... It also includes the capabilities previously provided by the separate Microsoft Foundry extension, so you can work with local resources and Foundry resources in one extension.",
+          "full_content": "",
+          "authors": "qubitron",
+          "time_published": "2026-10-08T22:09:00Z",
+          "time_last_crawled": "2026-12-09T04:13:50Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - microsoft/foundry-toolkit \u00b7 GitHub",
+          "url": "https://github.com/microsoft/foundry-toolkit",
+          "highlight": "microsoft/foundry-toolkit Microsoft Foundry Toolkit for Visual Studio Code    \ud83e\udd16 What is Microsoft Foundry Toolkit  Microsoft Foundry Toolkit is the new name for AI Toolkit. ... Deploy Hosted Agents  Deploy hosted agents from VS Code to the Microsoft Foundry Agent Service. ... With Microsoft Foundry Toolkit you can:  \ud83d\udd0d Discover and evaluate models from providers including Microsoft Foundry, Foundry Local, Anthropic, OpenAI, GitHub, Google, and NVIDIA NIM, or run models locally with ONNX and Ollama. ... \u2601\ufe0f Manage Microsoft Foundry resources directly from VS Code: browse projects, deploy models from the catalog, and create, deploy, and test agents with the Microsoft Foundry Agent Service. ... Microsoft Foundry Toolkit is built with and for the developer community. \ud83d\udcca Data and telemetry  Microsoft Foundry Toolkit for Visual Studio Code collects usage data and sends it to Microsoft to help improve our products",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "",
+          "time_last_crawled": "2026-07-18T13:00:37Z",
+          "favicon": "https://github.githubassets.com/assets/apple-touch-icon-92bd46d04241.png"
+        },
+        {
+          "title": "Foundry Toolkit for Visual Studio Code",
+          "url": "https://code.visualstudio.com/docs/intelligentapps/overview",
+          "highlight": "- In the Activity Bar, select Extensions and search for Foundry Toolkit for VS Code. - Select the Foundry Toolkit extension published by Microsoft, then select Install. - Open Foundry Toolkit from the Activity Bar. ... Foundry Toolkit for Visual Studio Code Foundry Toolkit is an extension for building, testing, deploying, evaluating, and monitoring AI applications and agents in Visual Studio Code. It brings local development tools and access to Microsoft Foundry resources into one workspace. ... Install and setup Install the current public extension, then follow the prerequisites for your chosen workflow. Foundry Toolkit includes the capabilities previously provided by the separate Microsoft Foundry extension. - Install Visual Studio Code and the .NET Runtime. ... For Foundry deployments, Toolkit uses your selected project as its default cloud context. Confirm that project before you create resources.",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "2021-11-03T00:00:00Z",
+          "time_last_crawled": "2026-12-10T01:10:20Z",
+          "favicon": "https://code.visualstudio.com/assets/apple-touch-icon.png"
+        },
+        {
+          "title": "Install Microsoft Foundry Toolkit for Visual Studio Code - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/install-foundry-toolkit-visual-studio-code",
+          "highlight": "Install Microsoft Foundry Toolkit for Visual Studio Code  Install Microsoft Foundry Toolkit for Visual Studio Code from the Visual Studio Marketplace or the Extensions view. When you finish, the Foundry Toolkit view is available in Visual Studio Code. Prerequisites  Visual Studio Code . ... Install Foundry Toolkit  Install the extension from the Visual Studio Marketplace or from within Visual Studio Code. Install from the Visual Studio Marketplace  Open the Microsoft Foundry Toolkit for Visual Studio Code extension page. ... Install manually from Visual Studio Code  Use the Extensions view to find and install the extension without leaving Visual Studio Code. In the Activity Bar, select Extensions . Search for Foundry Toolkit for VS Code . ... If you installed Foundry Toolkit only to evaluate it, open Extensions, find Foundry Toolkit for Visual Studio Code, and select Uninstall. Uninstalling the extension doesn't delete any Azure resources. Next step  Set up a Foundry project",
+          "full_content": "",
+          "authors": "qubitron",
+          "time_published": "2026-08-25T21:00:00Z",
+          "time_last_crawled": "2026-11-21T19:36:54Z",
+          "favicon": ""
+        },
+        {
+          "title": "Foundry Toolkit for VS Code - Visual Studio Marketplace",
+          "url": "https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio",
+          "highlight": "| Microsoft Foundry Toolkit is the new name for AI Toolkit. It is a Visual Studio Code extension that helps you build AI agents quickly, with built-in access to Microsoft Foundry resources for model deployment, agent management, and more without leaving VS Code. ... with debugging, streaming visualization, and MCP tool integrations.\u2601\ufe0f Manage Microsoft Foundry resources directly from VS Code: browse projects, deploy models from the catalog, and create, deploy, and test agents with the Microsoft Foundry Agent Service. ... |  \ud83d\ude80 Getting startedNew to Microsoft Foundry Toolkit? Start with a model, then turn your prompt into an agent. You do not need an Azure subscription for these first steps. Try GitHub-hosted models. Open the Model Catalog and choose a model from the GitHub provider.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-14T07:11:16Z",
+          "favicon": ""
+        },
+        {
+          "title": "Getting Started with Foundry Toolkit in Visual Studio Code",
+          "url": "https://code.visualstudio.com/learn/foundry-toolkit-extension/1-get-started",
+          "highlight": "The references below are organized to support that progression. - Foundry Toolkit for VS Code - Visual Studio Marketplace: Foundry Toolkit for VS Code - Visual Studio Marketplace ... - Visual Studio Code AI app overview: Review the Intelligent Apps overview in Visual Studio Code docs for product-level context and capabilities. - Foundry Toolkit quick start: Review the Azure AI Foundry overview and onboarding guidance for first-run setup context. ... Here's the extension you're about to install. It is the one surface you will keep coming back to for most of the series. Fig 1: Foundry Toolkit Extension in Visual Studio Code Exercise - install Foundry Toolkit ... Getting Started with Foundry Toolkit in Visual Studio Code You know that moment when a prototype looks great, but the team still feels slow? Usually it is not the model quality.",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "2021-11-03T00:00:00Z",
+          "time_last_crawled": "2026-12-14T06:12:46Z",
+          "favicon": "https://code.visualstudio.com/assets/apple-touch-icon.png"
+        },
+        {
+          "title": "Microsoft Foundry Toolkit for Visual Studio Code overview - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn-microsoft-com.translate.goog/en-us/azure/foundry/how-to/develop/get-started-projects-visual-studio-code?_x_tr_sl=en&_x_tr_tl=zh-TW&_x_tr_hl=zh-CN",
+          "highlight": "Use Microsoft Agent Framework for new workflow development. This retirement doesn't affect code-based orchestration in hosted agents. See the workflow migration guide. Some Toolkit experiences are available in preview. Review the Foundry Toolkit release notes for release details. Manage Foundry resources ... Microsoft Foundry Toolkit for Visual Studio Code is an extension for building, testing, deploying, evaluating, and monitoring AI apps and agents. Use it locally or connect to Microsoft Foundry to manage your AI development workflow without leaving Visual Studio Code. ... Foundry Toolkit is the new name for AI Toolkit. It also includes the capabilities previously provided by the separate Microsoft Foundry extension, so you can work with local resources and Foundry resources in one extension. Who should use Foundry Toolkit ... - Open evaluations, conversations, logs, and traces during development.",
+          "full_content": "",
+          "authors": "qubitron",
+          "time_published": "2026-10-08T22:09:00Z",
+          "time_last_crawled": "2026-12-03T04:58:01Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - microsoft-foundry/Foundry_Toolkit_for_VSCode_Lab: Hands-on workshop to build, test, and deploy single-agent and multi-agent Hosted Agents to Microsoft Foundry from VS Code using Foundry Toolk",
+          "url": "https://github.com/microsoft-foundry/Foundry_Toolkit_for_VSCode_Lab",
+          "highlight": "git clone --filter=blob:none --sparse https://github.com/microsoft-foundry/Foundry_Toolkit_for_VSCode_Lab.git cd Foundry_Toolkit_for_VSCode_Lab git sparse-checkout set --no-cone \"/*\" \"!translations\" \"!translated_images\"This gives you everything you need to complete the course with a much faster download. flowchart TB subgraph Local[\"Local Development (VS Code)\"] direction TB FE[\"Microsoft Foundry Extension\"] FoundryToolkit[\"Foundry Toolkit Extension\"] ... Lab 01 walks you through recreating this from scratch. git clone https://github.com/microsoft-foundry/Foundry_Toolkit_for_VSCode_Lab.git cd Foundry_Toolkit_for_VSCode_Labpython -m venv venvActivate it: - Windows (PowerShell): .\\venv\\Scripts\\Activate.ps1 - macOS / Linux: source venv/bin/activate",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-04-14T08:16:55Z",
+          "time_last_crawled": "2026-12-13T12:21:24Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Model Mondays - Building Microsoft Foundry Agents Within VS Code",
+          "url": "https://www.youtube.com/watch?v=Qxq-vB44nUk",
+          "highlight": "Spotlights 3:49 Speaker Intro: John Gili (Foundry Toolkit) 4:27 Demo Setup: Foundry Toolkit Overview 5:19 Foundry Toolkit GA Announcement 7:18 Start Demo: Foundry Toolkit Walkthrough 8:45 VS Code Extension Overview 9:43 Toolkit Interface: Resources & Tools 10:45 Model Catalog + Agent Setup 12:15 Deploying a ... {ts:287} Uh Jianji is a senior PM in Microsoft developer division and he's part of the Microsoft Foundry Toolkit product group. ... {ts:669} So, the the Foundry toolkit model catalog hosts uh models from various providers um such as Answer Pack, um GitHub, and of course Microsoft Foundry, {ts:681} and also some local model providers such as llama um and Foundry local as well.",
+          "full_content": "",
+          "authors": "Microsoft Reactor",
+          "time_published": "2026-04-20T00:00:00Z",
+          "time_last_crawled": "2026-07-07T02:20:37Z",
+          "favicon": ""
+        },
+        {
+          "title": "Foundry Toolkit for VS Code - Visual Studio Marketplace",
+          "url": "https://aka.ms/aitoolkit",
+          "highlight": "Skip to content Visual Studio | Marketplace Sign in",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-04-29T00:00:00Z",
+          "time_last_crawled": "2026-05-02T22:40:59Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115000407UWDO771F1M",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 168,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

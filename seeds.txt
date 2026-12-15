@@ -1,0 +1,7 @@
+# One discovery query per line. Lines starting with # are ignored.
+Azure AI Foundry developer tools and SDKs
+Model Context Protocol MCP servers for Azure
+open source frameworks for building AI agents on Azure
+Azure AI Search vector search RAG tools
+VS Code extensions for Azure AI development
+evaluation and observability tools for Azure OpenAI apps

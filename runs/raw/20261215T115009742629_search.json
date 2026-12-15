@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "GitHub Copilot for Azure official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "GitHub Copilot for Azure official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Get Started with GitHub Copilot for Azure - GitHub Copilot for Azure | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-azure/get-started",
+          "highlight": "In the Extensions Marketplace, search for GitHub Copilot for Azure . When the GitHub Copilot for Azure extension appears, select Install . ... No separate GitHub Copilot for Azure extension is required; the Azure MCP tools are included with the Azure development workload. ... Get started with GitHub Copilot for Azure  Get started with GitHub Copilot for Azure to streamline your development workflow and enhance your productivity on the Azure platform. ... Open GitHub Copilot Chat. If prompted, sign in to your GitHub account. If prompted, sign in to your Azure account. ... You shouldn't modify this file because it could degrade or disable GitHub Copilot for Azure, and your changes might be overwritten with new updates to GitHub Copilot for Azure. ... For details on how to set them up, see the pricing page for Azure accounts . A GitHub account and a GitHub Copilot subscription.",
+          "full_content": "",
+          "authors": "yunjchoi",
+          "time_published": "2026-10-16T23:03:00Z",
+          "time_last_crawled": "2026-11-28T19:14:03Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub Copilot billing through Azure - GitHub Docs",
+          "url": "https://docs.github.com/en/copilot/reference/copilot-billing/azure-billing",
+          "highlight": "This warning does not always mean that Azure billing is unsupported for Copilot. Do not disconnect Azure or move to direct GitHub billing based on this warning alone. ... You can connect an Azure subscription to your organization or enterprise account and pay for Copilot through Azure. Copilot billing follows the same rules as other GitHub products billed through Azure, including billing periods, invoicing, and usage reporting. For details, see Billing through Azure subscriptions. ... If your enterprise is connected to an Azure subscription, but the Enable button is disabled or you see \"GitHub Copilot is currently unavailable for accounts billed through Azure,\" self-service activation may be unavailable for your enterprise. ... Contact GitHub Support so they can review your account and help with activation while you keep Azure billing.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-14T05:12:11Z",
+          "favicon": "https://docs.github.com/assets/cb-345/images/site/favicon.png"
+        },
+        {
+          "title": "What Is GitHub Copilot for Azure? - GitHub Copilot for Azure | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-azure/introduction",
+          "highlight": "General availability  Run/plugin install azure@claude-plugins-official in Claude Code, or run/plugin and search for \"azure\" in the marketplace. Intellij (JetBrains)  Surfaces GitHub Copilot for Azure in JetBrains IDEs via the GitHub Copilot plugin. Provides Azure MCP Server tools and Azure skills. ... General availability  Install the GitHub Copilot plugin from the JetBrains Marketplace. Primary scenarios  GitHub Copilot for Azure currently enables four primary scenarios:  Category  Explanation  Examples  Learn  Learn about Azure services and tools from the latest Microsoft Learn documentation. ... How it works  GitHub Copilot for Azure supplements the general knowledge of the latest foundational large language models (LLMs) with tool calling by using the Azure Model Context Protocol (MCP) Server. ... What is GitHub Copilot for Azure? GitHub Copilot for Azure is a GitHub Copilot extension that enables developers to use natural language to:  Learn",
+          "full_content": "",
+          "authors": "yunjchoi",
+          "time_published": "2026-06-29T23:04:00Z",
+          "time_last_crawled": "2026-11-25T09:39:21Z",
+          "favicon": ""
+        },
+        {
+          "title": "Plans for GitHub Copilot - GitHub Docs",
+          "url": "https://docs.github.com/en/copilot/get-started/plans",
+          "highlight": "Copilot is not currently available for GitHub Enterprise Server. Copilot plans overview The table below compares pricing, usage allowances, agents, and models. All plans include Copilot CLI and the Copilot app. Plan  Pricing  GitHub AI Credits  Agents  Models ... Plans for GitHub Copilot Discover the plans available for Copilot. In this article GitHub Copilot plans GitHub offers a variety of plans for Copilot. ... Made for organizations and enterprises, this plan offers centralized management and Copilot policy control for organization members. GitHub Copilot Enterprise: Subscribe to Copilot Enterprise. Designed for enterprises using GitHub Enterprise Cloud. ... GitHub Copilot Pro: Subscribe to Copilot Pro. Designed for individuals who want more flexibility with access to a selection of models and a monthly allowance of AI credits. GitHub Copilot Pro+: Subscribe to Copilot Pro+.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-15T10:00:41Z",
+          "favicon": "https://docs.github.com/assets/cb-345/images/site/favicon.png"
+        },
+        {
+          "title": "Plans for GitHub Copilot - GitHub Docs",
+          "url": "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
+          "highlight": "Copilot is not currently available for GitHub Enterprise Server. Comparing Copilot plans The tables below show the features available in each Copilot plan. ... - GitHub Copilot Student \u2014 Get access to Copilot's premium features for free. Access GitHub Copilot Student. - Copilot Pro \u2014 Get unlimited completions and access to premium models. Subscribe to Copilot Pro. ... GitHub offers several plans for GitHub Copilot, depending on your needs and whether you're using Copilot as an individual or as part of an organization or enterprise. ... - GitHub Copilot Business is for organizations on GitHub Free or GitHub Team plan, or enterprises on GitHub Enterprise Cloud. This plan includes Copilot cloud agent and enables centralized management and Copilot policy control for organization members. ... - Starting April 22, 2026, new self-serve sign-ups for Copilot Business for organizations on GitHub Free and GitHub Team",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-01-01T00:00:00Z",
+          "time_last_crawled": "2026-05-08T08:33:43Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub Copilot billing - GitHub Docs",
+          "url": "https://docs.github.com/en/copilot/reference/copilot-billing",
+          "highlight": "GitHub Copilot billing Find billing information about GitHub Copilot. Models and pricing for GitHub Copilot See per-token pricing for the models available in GitHub Copilot and reference rates for additional usage across plans. ... GitHub Copilot billing through Azure Learn how metered billing for GitHub Copilot works when you are connected to an Azure subscription, including billing cycles, invoicing, and usage tracking. ... Making changes to your GitHub Copilot license Learn how changes to GitHub Copilot licenses affect billing and user access for organizations, enterprises, and personal accounts. ... GitHub Copilot request-based billing for annual plan subscribers (legacy) Find information about GitHub Copilot's legacy premium request-based billing model if you're a Copilot Pro and Copilot Pro+ subscriber on an annual plan.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-11-28T15:05:31Z",
+          "favicon": "https://docs.github.com/assets/cb-345/images/site/favicon.png"
+        },
+        {
+          "title": "GitHub Enterprise - Pricing | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/pricing/details/githubenterprise/",
+          "highlight": "Learn more about GitHub Enterprise features and capabilities. Pricing calculator Estimate your expected monthly costs for using any combination of Azure products. Documentation Review technical tutorials, videos, and more GitHub Enterprise resources. Frequently asked questions Frequently asked questions about Azure pricing Yes. ... GitHub Copilot Enterprise includes everything in GitHub Copilot Business, with access to advanced models and more included AI credits for complex development workloads. \\$- per user per month GitHub Copilot Standalone provides Copilot access for users without a GitHub Enterprise license. ... Talk to a sales specialist for a walk-through of Azure pricing. Understand pricing for your cloud solution. ... Understand pricing for your cloud solution, learn about cost optimization and request a custom proposal. Talk to a sales specialist See ways to purchase Purchase Azure services through the Azure website, a Microsoft representative, or an",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-14T00:13:50Z",
+          "favicon": "https://azure.microsoft.com/cdn-classic/cvt-52abda3acb5e4cd756cf6de645d354825c42eab0f1d9f978a273e37a2b2cbfa7/images/icon/apple-touch/57x57.png"
+        },
+        {
+          "title": "GitHub Copilot | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/products/github/copilot",
+          "highlight": "Explore the new AI-powered features of GitHub Copilot, see pricing plans, and learn how the GitHub Copilot Trust Center helps answer your AI questions. CUSTOMER STORIES See how customers are innovating with GitHub Copilot ... GitHub Copilot and Azure Use the power of GitHub Copilot for Azure in Visual Studio Code to learn, deploy, troubleshoot, and operate in your Azure apps. Deepen capabilities and connections to Azure with Azure MCP Server and Azure SRE Agent. ... It also includes Copilot in GitHub Mobile. GitHub Copilot Enterprise includes everything in GitHub Copilot Business and adds an additional layer of customization. ... GitHub Copilot is available as an extension in Microsoft Visual Studio Code, Visual Studio, Vim, Neovim, the JetBrains suite of IDEs, and Azure Data Studio. GitHub Copilot is also supported in terminals through the GitHub command line interface (CLI).",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-10-28T14:23:32Z",
+          "time_last_crawled": "2026-12-14T09:21:50Z",
+          "favicon": "https://azure.microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "Plans for GitHub Copilot - GitHub Enterprise Cloud Docs",
+          "url": "https://docs.github.com/en/enterprise-cloud@latest/copilot/get-started/plans-for-github-copilot",
+          "highlight": "information, see GitHub Copilot features. ... Copilot is not currently available for GitHub Enterprise Server. Comparing Copilot plans The tables below show the features available in each Copilot plan. ... - GitHub Copilot Student \u2014 Get access to Copilot's premium features for free. Access GitHub Copilot Student. - Copilot Pro \u2014 Get unlimited completions and access to premium models. Subscribe to Copilot Pro. ... GitHub offers several plans for GitHub Copilot, depending on your needs and whether you're using Copilot as an individual or as part of an organization or enterprise. ... - GitHub Copilot Business is for organizations on GitHub Free or GitHub Team plan, or enterprises on GitHub Enterprise Cloud. This plan includes Copilot cloud agent and enables centralized management and Copilot policy control for organization members.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-01-01T00:00:00Z",
+          "time_last_crawled": "2026-05-03T19:02:34Z",
+          "favicon": ""
+        },
+        {
+          "title": "Plans de GitHub Copilot - GitHub Enterprise Cloud Docs",
+          "url": "https://docs.github.com/fr/enterprise-cloud@latest/copilot/get-started/plans-for-github-copilot",
+          "highlight": "information, see GitHub Copilot features. ... Copilot is not currently available for GitHub Enterprise Server. Comparing Copilot plans The tables below show the features available in each Copilot plan. ... - GitHub Copilot Student \u2014 Get access to Copilot's premium features for free. Access GitHub Copilot Student. - Copilot Pro \u2014 Get unlimited completions and access to premium models. Subscribe to Copilot Pro. ... GitHub offers several plans for GitHub Copilot, depending on your needs and whether you're using Copilot as an individual or as part of an organization or enterprise. ... - GitHub Copilot Business is for organizations on GitHub Free or GitHub Team plan, or enterprises on GitHub Enterprise Cloud. This plan includes Copilot cloud agent and enables centralized management and Copilot policy control for organization members.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-01-01T00:00:00Z",
+          "time_last_crawled": "2026-05-06T00:00:19Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "202612151150094029ZNL8EPQLG",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 115,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

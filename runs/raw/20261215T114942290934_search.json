@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "evaluation and observability tools for Azure OpenAI apps",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "evaluation and observability tools for Azure OpenAI apps",
+      "results": [
+        {
+          "title": "Continuous Improvement in Microsoft Foundry | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
+          "highlight": "Continuous improvement in Microsoft Foundry brings together observability, evaluation, and optimization so your agents keep getting better the longer they run. ... Every improvement starts with observability Every business defines good differently, and that judgment lives with your experts. ... Pay as you go or try Azure free for up to 30 days. AI development tools Design and manage AI applications Create, customize, and scale AI apps and agents efficiently. Business Solutions Hub Find the right Microsoft Cloud solution ... Build and scale enterprise AI apps and agents with confidence. Content Safety in Foundry Control Plane Develop AI apps with built-in guardrails using advanced content safety features. Azure Monitor Manage AI apps efficiently with real-time monitoring and analytics. FAQ Frequently asked questions ... Experts annotate real agent runs with ratings, tags, comments, and expected outputs, and the runs they select become an evaluation dataset.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-26T12:28:53Z",
+          "time_last_crawled": "2026-12-14T03:30:41Z",
+          "favicon": "https://azure.microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "Observability in Generative AI - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/observability",
+          "highlight": "Integrated with Azure Monitor Application Insights, the Foundry Observability dashboard delivers real-time insights into performance, safety, and quality metrics, enabling rapid issue resolution and maintaining user trust. Evaluation quick reference Purpose  Process  Parameters, guidance, and samples How to set up tracing? ... Observability features such as risk and safety evaluations and evaluations in the agent playground are billed based on consumption as listed in the Azure pricing page. Important ... Microsoft Foundry provides three core capabilities that work together to deliver comprehensive observability across the AI application lifecycle: Evaluation Evaluation measures the quality, safety, and reliability of model and agent outputs throughout development and production. ... You can trace, evaluate, integrate automated quality gates into CI/CD pipelines, and collect signals such as evaluation metrics, logs, traces, and model outputs to gain visibility into",
+          "full_content": "",
+          "authors": "sdgilley",
+          "time_published": "2026-10-17T06:04:00Z",
+          "time_last_crawled": "2026-12-14T01:34:09Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure OpenAI Monitoring & Observability with OpenTelemetry | SigNoz Docs",
+          "url": "https://signoz.io/docs/azure-openai-monitoring/",
+          "highlight": "Overview This guide walks you through setting up monitoring and observability for Azure OpenAi API using OpenTelemetry and exporting logs, traces, and metrics to SigNoz. ... Instrumenting Azure OpenAi in your LLM applications with telemetry ensures full observability across your AI workflows, making it easier to debug issues, optimize performance, and understand user interactions. ... errors of your Azure OpenAI API calls. ... see Azure OpenAI related metrics in SigNoz Cloud under the metrics tab: When you click on any of these metrics in SigNoz, you'll see a detailed view of the metric, including attributes: View in AI Observability AI Observability shows the cost, token usage, latency, and ... Related integrations Trace what sits on either side of your gateway, from the providers behind it to the apps in front: - LiteLLM observability with OpenTelemetry - trace calls across 100+ models through",
+          "full_content": "",
+          "authors": "SigNoz",
+          "time_published": "2026-11-04T00:00:00Z",
+          "time_last_crawled": "2026-12-04T13:34:21Z",
+          "favicon": "https://signoz.io/static/favicons/apple-touch-icon.png"
+        },
+        {
+          "title": "Monitor agents with the Agent Monitoring Dashboard - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/how-to-monitor-agents-dashboard",
+          "highlight": "Foundry then shows the agent's traces in the trace view, and you can run trace-based evaluations on them. For the steps, see Register external agents for observability and evaluation. Troubleshooting Issue  Cause  Resolution ... SeeSet up permissions for evaluation workflows . ... Results appear in the evaluation charts on the Monitor tab. Monitor agents that run outside Foundry ... Azure role-based access control (RBAC) access to the Application Insights resource. For log-based views, you also need access to the associated Log Analytics workspace. ... Scheduled red teaming runs (preview)  Runs adversarial tests to detect risks such as data leakage or prohibited actions. Enable or disable Select an evaluation template and run Set a schedule Evaluation Alerts (preview)  Detects performance anomalies, evaluation failures, and security risks.",
+          "full_content": "",
+          "authors": "sdgilley",
+          "time_published": "2026-11-17T19:54:00Z",
+          "time_last_crawled": "2026-12-14T04:14:49Z",
+          "favicon": ""
+        },
+        {
+          "title": "Monitor your Azure OpenAI applications with Datadog Agent Observability | Datadog",
+          "url": "https://datadoghq.com/blog/monitor-azure-openai-service-datadog-llm-observability",
+          "highlight": "We are pleased to announce Datadog Agent Observability\u2019s native integration with Azure OpenAI Service, with out-of-the-box auto-instrumentation for tracing Azure OpenAI applications. ... By facilitating smoother troubleshooting, tracing your Azure OpenAI apps with Agent Observability makes it easier to ensure that critical errors and latency issues are resolved quickly and limit their customer impact. ... - Quality and safety assurance, with out-of-the-box evaluation checks In this post, we will discuss how these features within Datadog Agent Observability help AI engineers and DevOps personnel maintain performant, safe, and secure applications using Azure OpenAI at enterprise scale. ... By monitoring your Azure OpenAI applications with Datadog Agent Observability, you can form actionable insights about their health, performance, cost, security, and safety from a single consolidated view.",
+          "full_content": "",
+          "authors": "Thomas Sobolik",
+          "time_published": "2024-10-22T00:00:00Z",
+          "time_last_crawled": "2026-07-23T20:54:01Z",
+          "favicon": ""
+        },
+        {
+          "title": "Monitor your Generative AI Applications (classic) - Microsoft Foundry (classic) portal | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/monitor-applications",
+          "highlight": "By using observability integrated with Azure Monitor Application Insights, you can continuously monitor your deployed AI applications to ensure that they're performant, safe, and produce high-quality results in production. ... In addition to the continuous monitoring capabilities, the Foundry Observability dashboard also provides continuous evaluation capabilities for Agents with visibility into critical quality and safety metrics. Note  You must use a Foundry project for this feature. A hub-based project isn't supported. ... To further customize your monitoring experience and use advanced capabilities in Azure Monitor, select View in Azure Monitor Application Insights . ... Viewing monitoring results  In Foundry portal, the Application analytics dashboard view uses signals from Azure Monitor Application Insights, querying it through Azure Workbooks and creating visualizations.",
+          "full_content": "",
+          "authors": "sdgilley",
+          "time_published": "2026-02-27T23:08:00Z",
+          "time_last_crawled": "2026-12-01T04:37:36Z",
+          "favicon": ""
+        },
+        {
+          "title": "Continuous Evaluation of AI Agents on Microsoft Foundry",
+          "url": "https://www.lyzr.ai/blog/continuous-evaluation-on-microsoft-foundry/",
+          "highlight": "It\u2019s needed because conditions change after launch: users ask new things, and tools, data and models shift underneath the agent. Foundry\u2019s observability guidance separates three production checks: | Check | Runs on | Triggered by | Catches | Status (checked Nov 17, 2026) | ... - Assign the Foundry User role (formerly Azure AI User) to the project\u2019s managed identity, which continuous evaluation rules require. In the SDK (azure-ai-projects 2.0 or later), the rule looks like this: python continuous_eval_rule = project_client.evaluation_rules.create_or_update( id=\"service-desk-continuous-eval\", ... Connect Application Insights to your Foundry project and assign the Foundry User role to its managed identity.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-18T08:48:33Z",
+          "time_last_crawled": "2026-12-02T17:26:32Z",
+          "favicon": "https://b3591924.assetcdn.net/2.0/3591924/wp-content/uploads/2026/11/cropped-Lyzr-logo-fav-icon-transparent-180x180.webp?lossy=1&strip=1&webp=1"
+        },
+        {
+          "title": "LLM Observability: Azure OpenAI \u2014 Elastic Observability Labs",
+          "url": "https://elastic.co/observability-labs/blog/llm-observability-azure-openai",
+          "highlight": "We are excited to announce the general availability of the Azure OpenAI Integration that provides comprehensive Observability into the performance and usage of the Azure OpenAI Service! ... Also look at Part 2 of this blog While we have offered visibility into LLM environments for a while now, the addition of our Azure OpenAI integration enables richer out-of-the-box visibility into the performance and usage of your Azure OpenAI based applications, further enhancing LLM Observability. ... Creating Alerts and SLOs to monitor Azure OpenAI As with every other Elastic integration, all the logs and metrics information is fully available to leverage in every capability in Elastic Observability, including SLOs, alerting, custom dashboards, in-depth logs exploration, etc. ... The Azure OpenAI integration leverages Elastic Agent\u2019s Azure integration capabilities to collect both logs (using Azure EventHub) and metrics (using Azure Monitor)",
+          "full_content": "",
+          "authors": "Vinay Chandrasekhar; Andres Rodriguez",
+          "time_published": "2024-06-24T00:00:00Z",
+          "time_last_crawled": "2026-07-17T23:30:39Z",
+          "favicon": "https://elastic.co/observability-labs/favicon.svg"
+        },
+        {
+          "title": "LangSmith: Agent & LLM Observability Platform",
+          "url": "https://www.langchain.com/langsmith/observability",
+          "highlight": "Send LangSmith trace data to your tools or ingest OTel data into LangSmith. See the docs. Can I use LangSmith Observability without LangSmith Evaluation? Yes. Observability and Evaluation work well together but don't require each other. ... LangSmith OTel support FAQs for LangSmith Observability Why do teams need an LLM observability platform? Teams need an LLM observability platform to understand how their AI applications behave in production. ... Trace applications built with OpenAI SDK, Anthropic SDK, Vercel AI SDK, LlamaIndex, or custom implementations, not just LangChain. OpenTelemetry support connects to existing pipelines. Learn more. Does LangSmith support OTel? Yes. If your team has observability infrastructure on OpenTelemetry, LangSmith integrates with your existing pipelines. ... LangSmith Observability: AI Agent Observability Platform Know what your agents are really doing LangSmith Observability gives you complete visibility into agent behavior.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-15T10:07:44Z",
+          "favicon": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69a17e4f0c916c644f4de1cd_webclip%20lg.png"
+        },
+        {
+          "title": "LLM Observability Tools for Reliable AI Applications - MachineLearningMastery.com",
+          "url": "https://machinelearningmastery.com/llm-observability-tools-for-reliable-ai-applications/",
+          "highlight": "Where most observability tools treat evaluation as one feature among many, TruLens makes it the central workflow, with a particular focus on RAG pipelines and grounding LLM outputs in retrieved evidence. Here\u2019s why TruLens is a strong choice for evaluation-first workflows: ... - The core capabilities of each tool, including tracing, evaluation, cost tracking, and prompt management. - How to choose the right tool based on your stack, team size, and immediate priorities. LLM Observability Tools for Reliable AI Applications Introduction ... In this article, you will learn about seven leading LLM observability tools that help AI engineers monitor, evaluate, and debug large language model applications running in production. Topics we will cover include: - What LLM observability is and why it matters for production AI systems.",
+          "full_content": "",
+          "authors": "Bala Priya C",
+          "time_published": "2026-05-12T12:00:07Z",
+          "time_last_crawled": "2026-12-13T18:14:57Z",
+          "favicon": "https://machinelearningmastery.com/wp-content/uploads/2016/09/cropped-icon-180x180.png"
+        }
+      ]
+    },
+    "request_id": "20261215114942095UQLA1IXP3D",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 151,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

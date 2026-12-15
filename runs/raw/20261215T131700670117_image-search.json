@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Microsoft Agent Framework logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Microsoft Agent Framework AI - Framework for generative AI agents",
+          "url": "https://www.searchyour.ai/archivos/microsoft-agent-framework-ai-logo.jpg",
+          "source_page": "https://www.searchyour.ai/en/microsoft-agent-framework-ai",
+          "description": "",
+          "width": 1080,
+          "height": 830,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/a773/a773ad6b878810bb2db1333f84460faa94d7547e27d7754fccc292f71f7b16b1.png?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Microsoft Agent Framework",
+          "url": "https://cdn.hashnode.com/uploads/covers/6693c62c166ee9c594cffda0/29263334-fd42-4747-8f1c-26f4caef097c.png",
+          "source_page": "https://www.azureguru.net/series/mfa",
+          "description": "",
+          "width": 1600,
+          "height": 1024,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/12f9/12f91971a73c2c4d17f06d3cda399d27478207a38e3ea8327fd43281e63dcd90.png?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Microsoft Agent Framework: A game changer for Agentic AI?",
+          "url": "https://media.licdn.com/dms/image/v2/D4E12AQEtuVWL4uOQeg/article-cover_image-shrink_720_1280/B4EZmkJPXwKgAI-/0/1759395510264?e=2147483647&v=beta&t=6bLKhmhjv2jZPecK8u02ftFLs6QuLcBqQ6SLWbGblZ4",
+          "source_page": "https://www.linkedin.com/pulse/microsoft-agent-framework-game-change-agentic-ai-david-graham-q6ege",
+          "description": "",
+          "width": 1200,
+          "height": 675,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/8650/8650d6cad9d7654f47e09cb280b8b4db7af27bc4d1b26aa58c4ed3994eee9794.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131700431Y40K2RXCVP",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 253,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Datadog LLM Observability official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Datadog LLM Observability official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Agent Observability | LLM Observability | Datadog",
+          "url": "https://datadoghq.com/product/llm-observability",
+          "highlight": "What is an LLM span? What does Datadog Agent Observability include? Which models, frameworks, and languages does Agent Observability support? How quickly can I get started? How long is Agent Observability data retained? Can I instrument a custom LLM stack or nonstandard language? ... Frequently Asked Questions What is Agent Observability? ... How does pricing work? What do evals cost? How do evaluations, monitoring, and alerts work together? What security, compliance, and data governance controls are included? How is Datadog Agent Observability different from other tools? ... One trace connects your AI system from backend services to end-user experience  Datadog brings application monitoring, agent observability, and digital experience into one continuous flow. ... Join 33,000+ organizations that trust Datadog to keep their infrastructure running  400% | faster MTTR  40% | lower token usage per",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-08-19T11:36:35Z",
+          "favicon": "https://web-assets.dd-static.net/42588/1709904028-favicon.ico?auto=format&h=16&w=16"
+        },
+        {
+          "title": "Quickstart",
+          "url": "https://docs.datadoghq.com/llm_observability/quickstart/",
+          "highlight": "Follow the instructions at https://docs.datadoghq.com/llm_observability/instrument.md to instrument my application with Datadog Agent Observability. When configuring the environment, use the following values for variable entries: DD_SITE= ... This product is not supported for your selected Datadog site. ( ). This page demonstrates using Datadog\u2019s Agent Observability SDK to instrument a Python, Node.js, or Java LLM application. Set up Agent Observability with a coding agent ... Your Datadog site is <YOUR_DATADOG_API_KEY> with your Datadog API key. View traces Make requests to your application triggering LLM calls and then view traces in the Traces tab of the Agent Observability page in Datadog. If you don\u2019t see any traces: Next steps ... Copy this prompt into your AI coding agent to use the dd-orchestrator skill for guided setup of Python and Node.js",
+          "full_content": "",
+          "authors": "Datadog",
+          "time_published": "2026-12-10T21:09:44Z",
+          "time_last_crawled": "2026-12-12T12:13:45Z",
+          "favicon": ""
+        },
+        {
+          "title": "Agent Observability SDK Reference",
+          "url": "https://docs.datadoghq.com/llm_observability/instrument/sdk/",
+          "highlight": "The Go SDK is experimental. Its API may change in a future release. The latest dd-trace-go/v2 module is installed. The Agent Observability SDK is supported in dd-trace-go v2.3.0+ (v2.10.0+ recommended for the full feature set): go get github.com/DataDog/dd-trace-go/v2 ... packagemainimport(\"net/http\"\"github.com/DataDog/dd-trace-go/v2/ddtrace/tracer\"\"github.com/DataDog/dd-trace-go/v2/llmobs\")funcserverHandler(whttp.ResponseWriter,r*http.Request){varopts[]tracer.StartSpanOptionifsctx,err:=tracer.Extract(tracer.HTTPHeadersCarrier(r.Header));err",
+          "full_content": "",
+          "authors": "Datadog",
+          "time_published": "2026-12-01T13:08:31Z",
+          "time_last_crawled": "2026-12-08T12:12:50Z",
+          "favicon": ""
+        },
+        {
+          "title": "Quickstart",
+          "url": "https://docs.datadoghq.com/llm_observability/quickstart/?tab=nodejs",
+          "highlight": "Find your API key in Datadog. Instrument Agent Observability with a coding agent Instrument Agent Observability with a coding agent of your choice by pasting in the following prompt: Follow the instructions at https://docs.datadoghq.com/llm_observability/instrument/agentic.md to instrument my application with Datadog Agent Observability. ... View traces Make requests to your application triggering LLM calls and then view traces in the Traces tab of the Agent Observability page in Datadog. ... This product is not supported for your selected  Datadog site. ( ). This page demonstrates using Datadog\u2019s Agent Observability SDK to instrument a Python, Node.js, or Java LLM application. Prerequisites Agent Observability requires a Datadog API key if you don\u2019t have a Datadog Agent running. ... If your framework is not listed, add manual instrumentation to trace your LLM calls directly.",
+          "full_content": "",
+          "authors": "Datadog",
+          "time_published": "2026-09-01T20:31:35Z",
+          "time_last_crawled": "2026-10-08T06:22:44Z",
+          "favicon": ""
+        },
+        {
+          "title": "Quickstart",
+          "url": "https://docs.datadoghq.com/ja/llm_observability/quickstart/?tab=python",
+          "highlight": "Instrument Agent Observability with a coding agent Instrument Agent Observability with a coding agent of your choice by pasting in the following prompt: Follow the instructions at https://docs.datadoghq.com/llm_observability/instrument/agentic.md to instrument my application with Datadog Agent Observability. ... View traces Make requests to your application triggering LLM calls and then view traces in the Traces tab of the Agent Observability page in Datadog. ... This product is not supported for your selected  Datadog site. ( ). \u3053\u306e\u30da\u30fc\u30b8\u306f\u65e5\u672c\u8a9e\u306b\u306f\u5bfe\u5fdc\u3057\u3066\u304a\u308a\u307e\u305b\u3093\u3002\u968f\u6642\u7ffb\u8a33\u306b\u53d6\u308a\u7d44\u3093\u3067\u3044\u307e\u3059\u3002 \u7ffb\u8a33\u306b\u95a2\u3057\u3066\u3054\u8cea\u554f\u3084\u3054\u610f\u898b\u3054\u3056\u3044\u307e\u3057\u305f\u3089\u3001 \u304a\u6c17\u8efd\u306b\u3054\u9023\u7d61\u304f\u3060\u3055\u3044\u3002 This page demonstrates using Datadog\u2019s Agent Observability SDK to instrument a Python, Node.js, or Java LLM application.",
+          "full_content": "",
+          "authors": "Datadog",
+          "time_published": "",
+          "time_last_crawled": "2026-09-06T01:24:47Z",
+          "favicon": ""
+        },
+        {
+          "title": "Datadog, Inc. 8-K, 2026-08-06, EX-99.1: Datadog Announces Second Quarter 2026 Financial Results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026053829/ex-991x20260630x8k.htm",
+          "highlight": "Exhibit 99.1\n\nDatadog Announces Second Quarter 2026 Financial Results\n\nAugust 6, 2026\n\nSecond quarter revenue grew 36% year-over-year to $1.12 billion\n\nRobust growth of larger customers, with about 4,720 $100k+ ARR customers, up from about 3,850 a year ago\n\nLaunched AI-powered Bits Code, Bits Chat, and Bits Agent Builder for general availability\n\nNEW YORK-- Datadog, Inc. (NASDAQ:DDOG), the leading AI-powered observability and security platform, today announced financial results for its second quarter ended June 30, 2026.\n\n\"Datadog delivered a strong quarter, with 36% year-over-year revenue growth, $316 million in operating cash flow, and $279 million in free cash flow,\" said Olivier Pomel, co-founder and CEO of Datadog. \"Our customers are building and deploying with AI, and they are using the Datadog platform to observe, secure, and act on their AI-enabled solutions.\"\n\nPomel added, \"We are innovating rapidly to help our customers manage rising complexity, and increasingly build autonomy into their operations.\"\n\nSecond Quarter 2026 Financial Highlights:\n\n\u2022Revenue was $1.12 billion, an increase of 36% year-over-year.\n\n\u2022GAAP operating income was $5 million; GAAP operating margin was 0%.\n\n\u2022Non-GAAP operating income was $257 million; non-GAAP operating margin was 23%.\n\n\u2022GAAP net income per diluted share was $0.12; non-GAAP net income per diluted share was $0.65.\n\n\u2022Operating cash flow was $316 million, with free cash flow of $279 million.\n\n\u2022Cash, cash equivalents, and marketable securities were $5.0 billion as of June 30, 2026.\n\nSecond Quarter & Recent Business Highlights:\n\n\u2022As of June 30, 2026, we had about 4,720 customers with ARR of $100,000 or more, an increase of 23% from about 3,850 as of June 30, 2025.\n\n\u2022Named a Leader in the Gartner Magic Quadrant for Observability Platforms, 2026. This is the sixth consecutive year Gartner has positioned Datadog as a Leader in the Magic Quadrant.\n\n\u2022Acquired Adaptive ML, a frontier AI startup developing the world\u2019s first Reinforcement Learning Operations platform, to accelerate Datadog AI Research\u2019s investment in world models and agentic LLM post-training for observability\u2014combining Datadog\u2019s access to real-world infrastructure and security data with Adaptive ML\u2019s expertise in building specialized, high-performance AI agents.\n\n\u2022Launched more than 100 new capabilities at DASH 2026 to help customers drive autonomy and manage growing AI and security complexity. Highlights included fully autonomous Bits AI for end-to-end incident detection, investigation, and remediation; AI Guard to protect AI agents from prompt injection and poisoning attacks; Bring Your Own Cloud for deploying Datadog within customer environments; and Bits Agent Builder for creating custom AI agents.\n\nThird Quarter and Full Year 2026 Outlook:\n\nBased on information as of today, August 6, 2026, Datadog is providing the following guidance:\n\n\u2022Third Quarter 2026 Outlook:\n\n\u25e6Revenue between $1.135 billion and $1.145 billion.\n\n\u25e6Non-GAAP operating income between $260 million and $270 million.\n\n\u25e6Non-GAAP net income per share between $0.63 and $0.65, assuming approximately 378 million weighted average diluted shares outstanding.\n\n\u2022Full Year 2026 Outlook:",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-08-06T11:07:37Z",
+          "time_last_crawled": "",
+          "favicon": ""
+        },
+        {
+          "title": "Monitor your LiteLLM AI proxy with Datadog | Datadog",
+          "url": "https://www.datadoghq.com/blog/monitor-litellm-with-datadog/",
+          "highlight": "The traces collected by Datadog Agent Observability empower teams to proactively monitor, troubleshoot, and optimize their LLM-powered applications with granularity and speed. Monitor LiteLLM performance, usage, and cost in real time ... Agent Observability SDKs instrument your applications, tracing every LLM request end-to-end and enriching those traces with metadata such as token usage, model and provider details, and prompt content. Getting started with Datadog\u2019s LiteLLM SDK is simple and requires just a few steps. ... Together, these tools provide full-stack observability across your LLM workflows: from the initial application call, through LiteLLM, to the final response from your LLM provider. ... Configure the LiteLLM integration today to start tracking performance metrics for your LiteLLM instances, and instrument LiteLLM with Datadog with Datadog to unlock end-to-end visibility for your AI-driven",
+          "full_content": "",
+          "authors": "Mahip Deora, Barry Eom, Nicole Cybul",
+          "time_published": "2025-08-20T00:00:00Z",
+          "time_last_crawled": "2026-12-12T09:12:44Z",
+          "favicon": ""
+        },
+        {
+          "title": "All Courses - The Datadog Learning Center",
+          "url": "https://learn.datadoghq.com/collections/ai-observability",
+          "highlight": "Tracing AI ApplicationsTrace key operations for end-to-end-visibility in multi-step pipelines. Visualize execution flows in complex LLM chains. Debug failures and understand model behavior using detailed traces, contextual annotations, and performance metrics. Enroll for free - Getting Started with Agent ObservabilityBuild observability into an AI application. ... Monitor LLM performance and costs. Explore trace data with prompt inputs and response outputs. Analyze token usage and latency metrics. Identify errors and discover root causes. Enroll for free ... Courses - Investigate with Agent ObservabilityInvestigate AI application issues using metrics and traces. Move from high-level metrics to individual traces to identify the root cause of latency problems, silent pipeline failures, and quality issues behind successful operational metrics. Enroll for free -",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-14T13:29:58Z",
+          "favicon": "https://import.cdn.thinkific.com/655405%2Fcustom_site_themes%2Fid%2FCIZ7GVD8RgyBRlt77X2U_favicon-1.png"
+        },
+        {
+          "title": "LLM Experiments: LLM Observability's Experiments | Datadog",
+          "url": "https://www.datadoghq.com/product-preview/llm-observability/",
+          "highlight": "LLM Observability allows you to monitor, troubleshoot, and evaluate your LLM application. Your response has been recorded. The LLM Observability team is reviewing your request and will aim to follow up with you within the next 2 weeks. ... In the meantime, feel free to reach out to your CSM with any questions.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-01-21T07:13:08Z",
+          "favicon": ""
+        },
+        {
+          "title": "datadog-llm-d \u00b7 PyPI",
+          "url": "https://pypi.org/project/datadog-llm-d/",
+          "highlight": "# datadog-llm-d 0.0.1 Latest version: 0.0.1 Released: 2026-11-18 pip install: datadog-llm-d ## Release history - 0.0.1 \u2014 2026-11-18",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-18T00:00:00Z",
+          "time_last_crawled": "2026-12-10T05:57:06Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115013441AT2ABGKWX7",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 91,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

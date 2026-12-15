@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Microsoft MCP catalog logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Announcing Elastic MCP Server in Microsoft Foundry Tool Catalog | Microsoft  Community Hub",
+          "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NDY5MzAyLVllYTFMVw?image-dimensions=999x524&revision=6",
+          "source_page": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-elastic-mcp-server-in-microsoft-foundry-tool-catalog/4469302",
+          "description": "",
+          "width": 999,
+          "height": 524,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/7ded/7deddbe25f70429ca136afb2cef93adc2b3ecc5cf9620057cb3fd4b54ec4b92f.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "Add the Microsoft Learn Docs MCP Server in Copilot Studio \u2013 Flow Alt Delete  \u2013 Josh Cook [Microsoft MVP]",
+          "url": "https://flowaltdelete.ca/wp-content/uploads/2025/06/image-17.png?w=1024",
+          "source_page": "https://flowaltdelete.ca/2025/06/26/microsoft-learn-docs-mcp-copilot-studio/",
+          "description": "",
+          "width": 1024,
+          "height": 695,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/6ec1/6ec17cfa51b1125cb7ea06730c519eb20413b9388da9ba0e370833bf702860b2.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "The MCP Catalog: Built for the Enterprise",
+          "url": "https://i.ytimg.com/vi/mLKq7hSuUD8/maxresdefault.jpg",
+          "source_page": "https://www.youtube.com/watch?v=mLKq7hSuUD8",
+          "description": "",
+          "width": 1280,
+          "height": 720,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/59f3/59f3802e47fbeda6fe47dc957cef6e0bcc82616fa371979497e58eaf9b92fdca.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "202612151316589224K6AG57IFI",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 362,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

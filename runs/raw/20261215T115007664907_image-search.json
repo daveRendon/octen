@@ -1,0 +1,16 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Azure AI Search logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "code": 403,
+    "msg": "{\"code\":403,\"msg\":\"Payment method required. Please add one to use the API. Billing page: https://octen.ai/platform/billing\",\"request_id\":\"2026121511500763498YM3JC5SO\"}"
+  }
+}

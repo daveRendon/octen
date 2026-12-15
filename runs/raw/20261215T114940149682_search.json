@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Model Context Protocol MCP servers for Azure",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Model Context Protocol MCP servers for Azure",
+      "results": [
+        {
+          "title": "MCP Registry | Azure MCP Server",
+          "url": "https://github.com/mcp/com.microsoft/azure",
+          "highlight": "GitHub Copilot Chat -> Configure Tools -> MCP Servers [Eclipse MCP Documentation](https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp/extend-copilot-chat-with-mcp#configuring-mcp-servers-in-eclipse) **IntelliJ IDEA** Built-in MCP server (2025.2+) Settings > Tools > MCP Server [IntelliJ MCP Documentation](https://www.jetbrains.com/help/ai-assistant/mcp.html) **Google Antigravity** `~/.gemini/config/mcp_config.json` (global) `.agents/mcp_config.json` (workspace) [Google Antigravity MCP Documentation](https://antigravity.google/docs/mcp) **Cursor** `~/.cursor/mcp.json` or",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-10-21T23:24:18Z",
+          "time_last_crawled": "2026-10-22T07:35:16Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - microsoft/mcp: Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration \u00b7 GitHub",
+          "url": "https://github.com/microsoft/mcp",
+          "highlight": "- DESCRIPTION: A Model Context Protocol server for Microsoft Foundry, providing a unified set of tools for models, knowledge, evaluation, and more. - CATEGORY: CLOUD AND INFRASTRUCTURE - TYPE: REMOTE-https://mcp.ai.azure.com - INSTALL: Azure Resource Manager - REPOSITORY: Azure/Azure-Resource-Manager-MCP ... Azure Monitor dashboards with Grafana - DOCUMENTATION: Connect to the Azure Monitor dashboards with Grafana remote MCP server - DESCRIPTION: A Model Context Protocol server with tools to find, inspect, and update saved Azure Monitor dashboards with Grafana; ... - TYPE: REMOTE-https://agent365.svc.cloud.microsoft/agents/tenants/{tenant_id}/servers/mcp_AdminTools - INSTALL: - REPOSITORY: microsoft/clarity-mcp-server - DESCRIPTION: This is a Model Context",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-08T11:09:00Z",
+          "time_last_crawled": "2026-12-13T03:11:32Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Tutorial: Host an MCP server on Azure Functions | Microsoft Learn",
+          "url": "https://aka.ms/portal-mcp-auth-config",
+          "highlight": "Note Access to this page requires authorization. You can try signing in or changing directories. Access to this page requires authorization. You can try changing directories. This article shows you how to host remote Model Context Protocol (MCP) servers on Azure Functions. ... For step-by-step instructions, see Register MCP servers hosted in Azure Functions in Azure API Center. ... |  |---|---|---| | MCP extension server | Uses the Azure Functions MCP extension to create custom MCP servers, where the extension trigger lets you define your tool endpoints. ... Register server in Azure API Center Consider registering your MCP server in Azure API Center to maintain a private inventory of remote MCP servers that are easily discoverable across your organization.",
+          "full_content": "",
+          "authors": "lilyjma",
+          "time_published": "2026-06-03T22:23:00Z",
+          "time_last_crawled": "2026-08-20T09:53:53Z",
+          "favicon": ""
+        },
+        {
+          "title": "What Is the Azure MCP Server? - Azure MCP Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview",
+          "highlight": "You can also build custom intelligent apps that host their own MCP client to connect to MCP servers. The Azure MCP Server implements a set of tools per the Model Context Protocol. ... MCP support : The Azure MCP Server implements the Model Context Protocol, so you can connect it to clients such as GitHub Copilot agent mode, Claude Code, and Google Antigravity. ... The Azure MCP Server supports multiple languages and frameworks, such as: Python .NET Concepts The Model Context Protocol (MCP) is an open protocol designed to manage how language models interact with external tools, memory, and context in a safe, structured, and stateful way. ... It implements the Model Context Protocol (MCP) and supports a wide range of tools, languages, and frameworks to help you build and deploy apps to Azure.",
+          "full_content": "",
+          "authors": "sandeep-sen",
+          "time_published": "2026-12-08T00:05:00Z",
+          "time_last_crawled": "2026-12-15T06:40:00Z",
+          "favicon": ""
+        },
+        {
+          "title": "Get Started with the Azure MCP Server - Azure MCP Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/get-started",
+          "highlight": "Use a code editor  Azure MCP Server works with AI-powered code editors and tools that support the Model Context Protocol. ... Get started with the Azure MCP Server  The Azure MCP Server enables AI-powered development tools to interact with Azure cloud services through the Model Context Protocol (MCP). ... For more information, see Install with a package manager. NuGet : Azure.Mcp NPM : @azure/mcp PyPI : msmcp-azure Connect to Azure MCP Server  You can connect to Azure MCP Server using the following tools and programming frameworks. ... Note  You don't need to install the Azure MCP Server to use it. The approaches explained in the Connect to Azure MCP Server section either include Azure MCP Server as part of their installation, or run Azure MCP Server directly via package manager commands.",
+          "full_content": "",
+          "authors": "sandeep-sen",
+          "time_published": "2026-06-29T23:04:00Z",
+          "time_last_crawled": "2026-12-04T06:11:24Z",
+          "favicon": ""
+        },
+        {
+          "title": "@azure/mcp - npm",
+          "url": "https://www.npmjs.com/package/%40azure%2Fmcp",
+          "highlight": "\u2728 The Azure MCP Server supercharges your agents with Azure context. ... This includes not only the Azure MCP Server, but any MCP client/agent that you choose to implement down to the model provider. You should follow Microsoft security guidance for MCP servers, including enabling Entra ID authentication, secure token management, and network isolation. ... Azure MCP Server supercharges your agents with Azure context across 40+ different Azure services. - To use Azure MCP server from node one must have Node.js (LTS) installed and available on your system PATH \u2014 this provides both npm andnpx . ... - Configure the mcp.json file with the following:{ \"mcpServers\": { \"Azure MCP Server\": { \"command\": \"npx\", \"args\": [ \"-y\", \"@azure/mcp@latest\",",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-04-29T03:05:29Z",
+          "time_last_crawled": "2026-04-29T16:15:09Z",
+          "favicon": ""
+        },
+        {
+          "title": "What Is the Azure MCP Server? - Azure MCP Server | Microsoft Learn",
+          "url": "https://aka.ms/azmcp/docs",
+          "highlight": "You can also build custom intelligent apps that host their own MCP client to connect to MCP servers. The Azure MCP Server implements a set of tools per the Model Context Protocol. ... Key features - MCP support: The Azure MCP Server implements the Model Context Protocol, making it compatible with MCP clients such as GitHub Copilot agent mode, the OpenAI Agents SDK, and Semantic Kernel. ... This article explains its features, benefits, and how it helps developers build and deploy apps to Azure. It implements the Model Context Protocol (MCP) and supports a wide range of tools, languages, and frameworks to help you build and deploy apps to Azure. ... - Eclipse - Cursor - Windsurf - IntelliJ - Cline Supported languages and frameworks The Azure MCP Server supports multiple languages and frameworks, such as: Concepts The Model Context Protocol (MCP) is an open protocol designed",
+          "full_content": "",
+          "authors": "diberry",
+          "time_published": "2026-06-23T23:04:00Z",
+          "time_last_crawled": "2026-08-21T00:38:34Z",
+          "favicon": ""
+        },
+        {
+          "title": "Deploy the Azure MCP Server as a Remote MCP Server and Connect Using Microsoft Foundry - Azure MCP Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/how-to/deploy-remote-mcp-server-microsoft-foundry",
+          "highlight": "Go to your Foundry project at https://ai.azure.com/nextgen . Select Build \u2192 Create agent . Select + Add in the tools section. Select the Custom tab. Select Model Context Protocol , then select Create . ... Related content  Deploy a remote Azure MCP Server and connect to it using Copilot Studio ... Deploy a self-hosted remote Azure MCP Server and connect to it using Microsoft Foundry  Deploy the Azure MCP Server as a self-hosted remote server over HTTPS. ... It answers questions and uses tools from the Azure MCP Server to perform Azure operations for you. Clean up resources  Run azd down to delete Azure resources. ... Azure Storage account Microsoft Foundry project Azure MCP Server template  Use the Azure MCP Server - ACA with Managed Identity azd template to deploy Azure MCP Server to Azure Container Apps with storage tools and a managed identity for secure access to Azure Storage.",
+          "full_content": "",
+          "authors": "sandeep-sen",
+          "time_published": "2026-02-27T08:00:00Z",
+          "time_last_crawled": "2026-12-06T16:14:22Z",
+          "favicon": ""
+        },
+        {
+          "title": "mcp/servers/Azure.Mcp.Server at main \u00b7 microsoft/mcp \u00b7 GitHub",
+          "url": "https://aka.ms/azmcp",
+          "highlight": "\u2728 The Azure MCP Server supercharges your agents with Azure context. ... GitHub Copilot SDK snippets This guide explains how to configure the GitHub Copilot SDK to use Azure MCP (Model Context Protocol) tools for interacting with Azure resources. Azure MCP provides a set of tools that enable AI assistants to interact with Azure resources directly. ... \"local\", \"command\": \"npx\", \"args\": [\"-y\", \"@azure/mcp@latest\", \"server\", \"start\"], \"tools\": [\"*\"], # Enable all Azure MCP tools } } # Create session with MCP servers session = await client.create_session({ \"model\": \"gpt-4.1\", # Default model; ... # Option 2: Install globally (faster startup) npm install -g @azure/mcp@latestImportant:",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-07-23T00:41:08Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "\ud83e\udd16 Microsoft Copilot Studio \u2764\ufe0f MCP | Agent Academy",
+          "url": "https://microsoft.github.io/agent-academy/special-ops/mcs-mcp/",
+          "highlight": "\ud83d\udcd6 Microsoft Copilot Studio MCP docs \ud83d\udcd6 Model Context Protocol overview ... - Remove the Azure resources after completing the mission \u2753 What is MCP? Model Context Protocol (MCP) is an open protocol that standardizes how applications provide context to LLMs, defined by Anthropic. ... - Select Add and then Model Context Protocol MCP   - This will open a wizard where you can create a new MCP server. You will need to provide the following information: - Enter the name: text- Jokes MCP Server ... Will MCP replace connectors? MCP servers are made available to Copilot Studio using connector infrastructure, so these questions are not really applicable. ... And that was the Jokes MCP Server working in Microsoft Copilot Studio. \ud83e\uddea Lab 1.4 - Remove the Azure Resources If you have deployed the MCP server to Azure, don't forget to remove the Azure resources.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-02-20T00:00:00Z",
+          "time_last_crawled": "2026-12-08T13:14:13Z",
+          "favicon": "https://microsoft.github.io/agent-academy/logo.png"
+        }
+      ]
+    },
+    "request_id": "20261215114940000QZEFQ8X9JX",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 114,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

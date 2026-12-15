@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Azure Machine Learning VS Code extension logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "General Availability of Azure Machine Learning extension in VS Code",
+          "url": "https://devblogs.microsoft.com/python/wp-content/uploads/sites/12/2024/08/connect_vscode_web.png",
+          "source_page": "https://devblogs.microsoft.com/python/announcing-the-general-availability-of-the-vs-code-extension-for-azure-machine-learning/",
+          "description": "",
+          "width": 936,
+          "height": 493,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/d699/d6991a5f83d5c1ff78f9b15d2755f84a0ebdc5d699ee11087c677032322d4371.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "Azure Machine Learning in VS Code",
+          "url": "https://code.visualstudio.com/assets/docs/datascience/azure-machine-learning/azure-machine-learning-vscode-extension.png",
+          "source_page": "https://code.visualstudio.com/docs/datascience/azure-machine-learning",
+          "description": "",
+          "width": 2608,
+          "height": 1965,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/c80c/c80c88d6210d41d380d99ba78bdc0b90eb7e4a41e2fd4fd95f7e9697aec348ea.png?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "Beyond the Basics with Azure ML: Working with VS Code \u2013 36 Chambers \u2013 The  Legendary Journeys: Execution to the max!",
+          "url": "https://36chambers.wordpress.com/wp-content/uploads/2022/01/azuremlextension.png",
+          "source_page": "https://36chambers.wordpress.com/2022/02/04/beyond-the-basics-with-azure-ml-working-with-vs-code/",
+          "description": "",
+          "width": 1068,
+          "height": 624,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/c5f9/c5f9e1a3d04b6539f508af5779297c7fe596f41732ae42d34acbd7653c68a466.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131707999RB2ZLWTXQ0",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 276,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

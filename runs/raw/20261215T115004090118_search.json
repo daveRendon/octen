@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Microsoft Agent Framework official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Microsoft Agent Framework official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "GitHub - microsoft/agent-framework: A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET. \u00b7 GitHub",
+          "url": "https://go.microsoft.com/fwlink/?clcid=0x409&linkid=2339306",
+          "highlight": "microsoft/agent-framework    Welcome to Microsoft Agent Framework! Microsoft Agent Framework (MAF) is an open, multi-language framework for building production-grade AI agents and multi-agent workflows in.NET and Python. Microsoft Agent Framework is built for teams taking agents from prototype to production. ... Watch the full Agent Framework introduction (30 min) Is this the right framework for you? ... upbeat assistant that writes beautifully.\", ) print(await agent.run(\"Write a haiku about Microsoft Agent Framework.\")) if name == \"main\": asyncio.run(main()) Basic Agent - .NET Create a simple Agent, using Microsoft Foundry that writes a haiku about the Microsoft Agent Framework // This sample shows how to",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "2025-04-28T19:40:42Z",
+          "time_last_crawled": "2026-07-16T13:44:11Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "agent-framework \u00b7 PyPI",
+          "url": "https://pypi.org/project/agent-framework/",
+          "highlight": "- [Python Package Documentation](https://github.com/microsoft/agent-framework/tree/main/python) - [.NET Package Documentation](https://github.com/microsoft/agent-framework/tree/main/dotnet) - [Design Documents](https://github.com/microsoft/agent-framework/tree/main/docs/design) - [Learn: Agent Framework Overview](https://learn.microsoft.com/agent-framework/overview/agent-framework-overview) - [Learn: Quick Start](https://learn.microsoft.com/agent-framework/tutorials/quick-start) - [Learn: Tutorials](https://learn.microsoft.com/agent-framework/get-started/)",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-08T00:00:00Z",
+          "time_last_crawled": "2026-12-10T03:43:51Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Agent Framework Overview | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+          "highlight": "\"github.com/microsoft/agent-framework-go/agent\" \"github.com/microsoft/agent-framework-go/provider/foundryprovider\" \"github.com/Azure/azure-sdk-for-go/sdk/azidentity\" ) func main() { ... To build or update a Python Agent Framework solution with GitHub Copilot, Claude Code, Cursor, Codex, or another compatible coding agent, install the Microsoft-maintained agent-framework-builder-python skill. go get github.com/microsoft/agent-framework-go package main import ( \"context\" \"fmt\" \"os\" ... Microsoft Agent Framework welcomes contributions and will keep improving with new features and capabilities. Important ... pip install agent-framework from agent_framework import Agent from agent_framework.foundry import FoundryChatClient from azure.identity import AzureCliCredential agent",
+          "full_content": "",
+          "authors": "eavanvalkenburg",
+          "time_published": "",
+          "time_last_crawled": "2026-12-14T17:31:53Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - microsoft/Agent-Framework-Samples: Agent Framework Samples - showcasing ways in which agent framework can be utilized. \u00b7 GitHub",
+          "url": "https://github.com/microsoft/agent-framework-samples",
+          "highlight": "dotnet add package Microsoft.Agents.AIIf you want the latest features, we recommend building from source. Python: pip install -r ./Installation/requirement.txt -U.NET: git clone https://github.com/microsoft/agent-framework.git cd agent-framework/dotnet dotnet build agent-framework-dotnet.slnx- Python: 3.10 or higher ... - Open an issue in this repository - Consult the official Microsoft Agent Framework documentation Start your journey with Microsoft Agent Framework today! \ud83d\ude80 ... - The examples in this repository are primarily based on GitHub Models and Microsoft Foundry. You can access GitHub Models directly at https://gh.io/models - Microsoft Foundry Agent Service uses the V2 version. V2 is GA now Python: pip install agent-framework --pre.NET:",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-09-26T08:07:22Z",
+          "time_last_crawled": "2026-12-15T09:56:01Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Frequently Asked Questions | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/support/faq",
+          "highlight": "Is Agent Framework open source? Yes, Agent Framework is open source and available on GitHub. ... Getting Help | Your preference | What's available | |---|---| | Read the docs | This learning site is the home of the latest information for developers | | Visit the repo | Our open-source GitHub repository is available for perusal and suggestions | | Connect with the Agent Framework Team | Visit our GitHub Discussions | | Office Hours | We host regular office hours; ... Microsoft Agent Framework is an open-source SDK for building AI agents that can reason, use tools, and interact with users and other agents. It supports multiple AI providers and languages. What languages are supported? Agent Framework currently supports .NET (C#) and Python.",
+          "full_content": "",
+          "authors": "eavanvalkenburg",
+          "time_published": "2026-08-25T18:41:00Z",
+          "time_last_crawled": "2026-09-24T09:34:36Z",
+          "favicon": ""
+        },
+        {
+          "title": "agent-did-microsoft-agent-framework \u00b7 PyPI",
+          "url": "https://pypi.org/project/agent-did-microsoft-agent-framework/",
+          "highlight": "- Documento de diseno: `../../docs/archive/F2-09-Microsoft-Agent-Framework-Integration-Design.md` ## CI dedicada La validacion del paquete queda cubierta por `.github/workflows/ci-microsoft-agent-framework.yml`, con lint, type-check, tests, smoke runtime de workflow/orchestracion y build del paquete. ## Conclusi\u00f3n ... VerificationBlockedError, create_agent_did_microsoft_agent_framework_integration, ) integration = create_agent_did_microsoft_agent_framework_integration(...) builder = integration.create_workflow_builder(start_executor=intake) builder.add_edge(intake, enrichment) builder.add_verified_handoff( from_executor=enrichment, ... - Discusion original (handoff boundary vs middleware): [microsoft/agent-framework#4842](https:/",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-16T00:00:00Z",
+          "time_last_crawled": "2026-12-10T05:02:40Z",
+          "favicon": ""
+        },
+        {
+          "title": "Build AI Agents with GitHub Copilot SDK and Microsoft Agent Framework | Microsoft Agent Framework",
+          "url": "https://devblogs.microsoft.com/agent-framework/build-ai-agents-with-github-copilot-sdk-and-microsoft-agent-framework/",
+          "highlight": "Microsoft Agent Framework now integrates with the GitHub Copilot SDK, enabling you to build AI agents powered by GitHub Copilot. ... The GitHub Copilot SDK integration for Microsoft Agent Framework makes it easy to build AI agents that leverage GitHub Copilot\u2019s capabilities. ... In short, Agent Framework lets you treat GitHub Copilot as one building block in a larger agentic system rather than a standalone tool. Install the GitHub Copilot Integration .NET dotnet add package Microsoft.Agents.AI.GitHub.Copilot --prereleasePython pip install agent-framework-github-copilot --preCreate a GitHub Copilot Agent ... from agent_framework.github import GitHubCopilotAgent async def main(): agent = GitHubCopilotAgent( default_options={\"instructions\": \"You are a helpful assistant.\"}, ) async with agent: result = await agent.run(\"What is",
+          "full_content": "",
+          "authors": "Dmytro Struk",
+          "time_published": "2026-01-27T21:37:26Z",
+          "time_last_crawled": "2026-12-11T21:12:08Z",
+          "favicon": "https://devblogs.microsoft.com/agent-framework/wp-content/themes/devblogs-evo/images/favicon/apple-touch-icon-180.png?ver=1789493481"
+        },
+        {
+          "title": "Agent capabilities | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/agents/",
+          "highlight": "Agent Security with FIDES  Enforce information-flow controls across agent data and tools. The Harness Agent assembles many of these capabilities into an opinionated operational agent. Next steps Add tools to an agent ... Agent capabilities Agent capabilities are opt-in features that extend what an agent can understand, produce, retrieve, execute, observe, or secure. For the runtime, type, conversation, and middleware foundations behind these features, see Agents. Agent types and model connections ... Looking for the agent-type and SDK-selection guidance previously hosted on this page? Agent concepts explains application-owned chat-client agents, custom agents, and remote agent types. Model providers compares inference providers, conversation-history support, and .NET SDK and endpoint options. ... Agent services covers managed and protocol-backed remote agent runtimes.",
+          "full_content": "",
+          "authors": "eavanvalkenburg",
+          "time_published": "2026-08-25T18:41:00Z",
+          "time_last_crawled": "2026-12-11T00:11:31Z",
+          "favicon": ""
+        },
+        {
+          "title": "Providers Overview | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/user-guide/agents/agent-types/?pivots=programming-language-python",
+          "highlight": "Provider  Package  Import PathMicrosoft Foundry  foundryprovider  github.com/microsoft/agent-framework-go/provider/foundryprovider OpenAI Chat Completions  openaiprovider  github.com/microsoft/agent-framework-go/provider/openaiprovider OpenAI Responses  openaiprovider  github.com/microsoft/agent-framework-go/provider/openaiprovider Anthropic  anthropicprovider  github.com/microsoft/agent-framework-go/provider/anthropicprovider Google Gemini  geminiprovider  github.com/microsoft/agent-framework-go/provider/geminiprovider GitHub Copilot  copilotprovider  github.com/microsoft/agent-framework-go/provider/copilotprovider A2A  a2aprovider  github.com/microsoft/agent-framework-go/provider/a2aprovider AG-UI  aguiprovider  github.com/microsoft/agent-framework-go/provider/aguiprovider Provider constructors are package-specific.",
+          "full_content": "",
+          "authors": "eavanvalkenburg",
+          "time_published": "",
+          "time_last_crawled": "2026-07-20T23:44:19Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Agent Framework: Features, Status & Gaps in 2026",
+          "url": "https://atlan.com/know/ai-agent/microsoft/agent-framework",
+          "highlight": "FAQs about Microsoft Agent Framework 1. Is Microsoft Agent Framework still in preview? ... Agent Framework at BUILD 2026, Microsoft Agent Framework Blog - Microsoft Agent Framework Overview, Microsoft Learn - Semantic Kernel to Microsoft Agent Framework Migration Guide, Microsoft Learn - microsoft/agent-framework, GitHub - Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks, Microsoft Research ... Apps, Microsoft Foundry Blog - Semantic Kernel and Microsoft Agent Framework, Microsoft Agent Framework Blog - Migrate Your Semantic Kernel and AutoGen Projects to Microsoft Agent Framework Release Candidate, Microsoft Agent Framework Blog - Microsoft Agent Framework Version 1.0, Microsoft Agent Framework Blog - Microsoft ... How does Atlan give Microsoft Agent Framework agents trusted context over MCP? Both Microsoft Agent Framework and Atlan\u2019s MCP server implement the same open protocol.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-08-31T04:30:00Z",
+          "time_last_crawled": "2026-11-21T20:43:24Z",
+          "favicon": "https://atlan.com/favicon-96x96.png"
+        }
+      ]
+    },
+    "request_id": "20261215115003907ROGF295GAD",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 154,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

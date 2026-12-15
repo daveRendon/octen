@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Elastic LLM Observability official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Elastic LLM Observability official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "End to end LLM observability with Elastic: seeing into the opaque world of generative AI applications | Elastic Observability Labs",
+          "url": "https://www.elastic.co/observability-labs/blog/llm-observability-elastic",
+          "highlight": "what\u2019s needed is a nuanced approach to address the unique observability demands that LLMs introduce. Elastic's LLM Observability Capabilities Address These Challenges With Elastic\u2019s end-to-end LLM observability you can cover a wide range of use cases. ... Use Cases: Bringing Elastic's Observability Features to Life Let\u2019s explore some practical scenarios where Elastic\u2019s observability tools shine: 1. ... Bring your AI apps under the same lens as everything else. Explore LLM observability and instrument your apps with OpenTelemetry on Elastic. Start a free cloud trial to test it out yourself. ... End to end LLM observability with Elastic: seeing into the opaque world of generative AI applications Elastic\u2019s LLM Observability delivers end-to-end visibility into the performance, reliability, cost, and compliance of LLMs across Amazon Bedrock, Azure OpenAI, Google",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-11-25T16:26:58Z",
+          "favicon": "https://www.elastic.co/apple-touch-icon.png"
+        },
+        {
+          "title": "Monitor usage and costs for Elastic Agent Builder | Elastic Docs",
+          "url": "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/monitor-usage",
+          "highlight": "For detailed rates, free allocations, and tier breakpoints, refer to the billing dimensions page for your solution: - Elasticsearch Serverless billing dimensions - Elastic Observability Serverless billing dimensions - Elastic Security Serverless billing dimensions For general pricing information, refer to Elastic pricing. ... For observability beyond token counts, Elastic Agent Builder can also collect detailed execution traces into your Elasticsearch deployment. To turn on trace collection and explore or alert on the data, refer to Collect agent traces. ... This billing model doesn't apply to Elastic Cloud Hosted FedRAMP authorized Cloud offerings, which remain under promotional pricing. Elastic Agent Builder and workflows on self-managed deployments are currently under promotional pricing and available at no additional charge. ... This means token usage at each step depends on the entire conversation size, not only the current message.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-11-30T15:16:18Z",
+          "favicon": "https://www.elastic.co/docs/_static/apple-touch-icon.png?v=a6f6ee63d0b61aa8"
+        },
+        {
+          "title": "LLM Observability with Elastic, OpenLIT and OpenTelemetry | Elastic Observability Labs",
+          "url": "https://www.elastic.co/observability-labs/blog/elastic-opentelemetry-langchain-openlit-tracing",
+          "highlight": "OpenLIT is an open-source Observability and Evaluation tool that helps take your LLM apps from playground to debug to production. ... LLM Observability with Elastic, OpenLIT and OpenTelemetry Langchain applications are growing in use. The ability to build out RAG-based applications, simple AI Assistants, and more is becoming the norm. Observing these applications is even harder. ... Additionally Elastic's EDOT provides a supported set of OTel SDKs and an OTel Collector. In this blog we will connect our application directly to Elastic without a collector for simplicity. Why Observability Matters for LLM Applications Monitoring LLM applications is crucial for several reasons. ... Conclusion Observability is crucial for the efficient operation of LLM applications. OpenTelemetry's open standards and extensive support, combined with Elastic's APM, AIOps, and analytics and OpenLIT's powerful and easy auto-instrumentation for",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-11-25T16:26:58Z",
+          "favicon": "https://www.elastic.co/apple-touch-icon.png"
+        },
+        {
+          "title": "Elastic Observability Labs",
+          "url": "https://www.elastic.co/observability-labs/blog/tag/llmobs",
+          "highlight": "2025 observability trends: Maturing beyond the hype Discover what 500+ decision-makers revealed about OpenTelemetry adoption, GenAI integration, and LLM monitoring\u2014insights that separate innovators from followers in Elastic's 2025 observability survey. ... LLM Observability for Google Cloud\u2019s Vertex AI platform - understand performance, cost and reliability Enhance LLM observability with Elastic's GCP Vertex AI Integration \u2014 gain actionable insights into model performance, resource efficiency, and operational reliability. ... LLM Observability Articles  Elastic now alerts at 80% OpenAI rate limit usage, before your app gets throttled OpenAI rate limit monitoring in Elastic maps headroom across every project and model. ... LLM observability with Elastic: Taming the LLM with Guardrails for Amazon Bedrock Elastic\u2019s enhanced Amazon Bedrock integration for Observability now includes Guardrails monitoring, offering real-time visibility into AI safety",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-07-02T00:00:00Z",
+          "time_last_crawled": "2026-08-12T15:08:13Z",
+          "favicon": "https://www.elastic.co/observability-labs/favicon.svg"
+        },
+        {
+          "title": "Elastic Brings LLM Observability to Azure AI Foundry to Optimize AI Agents - The Globe and Mail",
+          "url": "https://theglobeandmail.com/investing/markets/markets-news/Business Wire/35800742/elastic-brings-llm-observability-to-azure-ai-foundry-to-optimize-ai-agents",
+          "highlight": "Availability  The Elastic Azure AI Foundry integration is available in tech preview on Elastic Observability. ... Elastic Brings LLM Observability to Azure AI Foundry to Optimize AI Agents  Elastic N.V. - Business Wire - Thu Oct 30, 2025  Elastic (NYSE: ESTC), the Search AI Company, today announced a new integration with Azure AI Foundry, delivering observability for agentic AI applications and large language models (LLMs). ... Elastic's Search AI Platform \u2014 the foundation for its search, observability, and security solutions \u2014 is used by thousands of companies, including more than 50% of the Fortune 500. Learn more at elastic.co . ... \u201cAgentic AI is only as strong as the models and infrastructure that power it,\u201d said Santosh Krishnan, general manager, Observability & Security at Elastic.\u201cWith Elastic and Azure AI Foundry, developers and",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-10-30T00:00:00Z",
+          "time_last_crawled": "2026-11-19T08:29:14Z",
+          "favicon": "https://www.theglobeandmail.com/pf/resources/assets/meta/apple-touch-icon.png?d=994"
+        },
+        {
+          "title": "Elastic Agent Builder | Production-ready AI agents | Elastic",
+          "url": "https://www.elastic.co/elasticsearch/agent-builder",
+          "highlight": "How much does Elastic Agent Builder Cost? How much does Elastic Agent Builder Cost? Elastic Agent Builder is free for the first 1,000 executions on Elasticsearch Serverless and free for the first 10,000 executions on Elastic Observability Serverless and Elastic Security Serverless. ... Agents combine large language model (LLM) reasoning and context engineering with built-in and custom tools that query your indices, so responses stay grounded in your data. It's available in Elastic Cloud. What can I build with Elastic Agent Builder? ... Does Elastic Agent Builder support MCP and A2A? Does Elastic Agent Builder support MCP and A2A? Yes. Elastic Agent Builder supports both MCP and A2A. ... Elastic Agent Builder is model-agnostic. On Elastic Cloud Hosted and Elastic Cloud Serverless, you can use Elastic-managed models through the Elastic Inference Service with",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-15T10:07:50Z",
+          "favicon": "https://www.elastic.co/apple-touch-icon.png"
+        },
+        {
+          "title": "Jina models | Elastic Docs",
+          "url": "https://www.elastic.co/docs/explore-analyze/machine-learning/nlp/ml-nlp-jina",
+          "highlight": "- Models accessed through EIS on Elastic Hosted or Elastic Serverless are billed per million tokens, or as otherwise included in EIS. For details, refer to Pricing and the Elasticsearch Serverless pricing page. ... - For Jina on-prem and other commercial licensing, contact Elastic sales for pricing and licensing. For more background and related resources: - jina-embeddings-v5-text: Introduces the compact multilingual text embedding models (smallandnano) and how to use them on EIS. ... With Elastic Inference Service (EIS), Elastic hosts Jina models on Elastic Hosted and Elastic Serverless and serves them through managed inference endpoints in your cluster. Use this option when you want GPU-accelerated inference without deploying or managing model infrastructure. ... Refer to Elastic Inference Service > Document extraction with Jina Reader on EIS. The following examples use the chat_completion task type.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-04T08:18:53Z",
+          "favicon": "https://www.elastic.co/docs/_static/apple-touch-icon.png?v=a6f6ee63d0b61aa8"
+        },
+        {
+          "title": "Elastic Brings LLM Observability to Azure AI Foundry to Optimize AI Agents",
+          "url": "https://sg.finance.yahoo.com/news/elastic-brings-llm-observability-azure-160000137.html",
+          "highlight": "Availability The Elastic Azure AI Foundry integration is available in tech preview on Elastic Observability. ... \"Agentic AI is only as strong as the models and infrastructure that power it,\" said Santosh Krishnan, general manager, Observability & Security at Elastic. ... Elastic's Search AI Platform \u2014 the foundation for its search, observability, and security solutions \u2014 is used by thousands of companies, including more than 50% of the Fortune 500. Learn more at elastic.co. ... \"Developers can now build and scale agents on Azure AI Foundry with the operational clarity and control they need to succeed in production.\" To learn more about the Azure AI Foundry integration in Elastic Observability and how to get started, read the blog and our documentation. ... Developers on Azure AI Foundry can now quickly identify bottlenecks, optimize configurations and improve reliability of agentic AI applications",
+          "full_content": "",
+          "authors": "Business Wire",
+          "time_published": "2025-10-30T16:00:00Z",
+          "time_last_crawled": "2026-05-05T07:30:46Z",
+          "favicon": ""
+        },
+        {
+          "title": "observability-llm-obs \u2014 elastic/agent-skills",
+          "url": "https://www.skills.sh/elastic/agent-skills/observability-llm-obs",
+          "highlight": "observability-llm-obs LLM and Agentic Observability Answer questions about monitoring LLMs and agentic components using data actually ingested into Elastic \u2014 nothing else. ... Which one exists is a discovery result, not an assumption \u2014 never assume both are present. For ES|QL syntax, commands, and query patterns, use the elasticsearch-esql skill. For service-level latency and error triage that is not LLM-specific, use the observability-sre-triage skill. Environment Configuration ... This skill executes Elasticsearch operations through the elastic CLI. If the elastic CLI is not installed, tell the user what it is needed for. Do not guess credentials, call the HTTP API directly, or attempt other workarounds. ... The four questions this skill answers are LLM performance, cost and token utilization, response quality, and call chaining or agentic workflow orchestration.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-08T20:00:04Z",
+          "favicon": "https://www.skills.sh/favicon.ico?favicon.3fpu2ql9ns1a0.ico"
+        },
+        {
+          "title": "Ingest metrics into a TSDS using the OTLP/HTTP endpoint | Elastic Docs",
+          "url": "https://www.elastic.co/docs/manage-data/data-store/data-streams/tsds-ingest-otlp",
+          "highlight": "In most setups, applications send metrics to the Elastic Cloud Managed OTLP Endpoint or to an Elastic Agent in Gateway mode rather than to this endpoint. Elasticsearch stores metrics that arrive on /_otlp/v1/metrics as follows: - Elasticsearch writes records to time series data streams (TSDS). ... For request details, authentication, and limitations, refer to the Elasticsearch OTLP/HTTP endpoint reference. For an overview of all metrics ingest paths, including how this endpoint fits alongside the Managed OTLP Endpoint and Elastic Agent integrations, refer to Ingest metrics. ... Ingest metrics into a TSDS using the OTLP/HTTP endpoint \t  Elasticsearch accepts OpenTelemetry Protocol (OTLP) metrics on /_otlp/v1/metrics, one of the Elasticsearch OTLP/HTTP endpoint paths. The endpoint is a native ingest API, like the bulk API.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-08T06:22:37Z",
+          "favicon": "https://www.elastic.co/docs/_static/apple-touch-icon.png?v=a6f6ee63d0b61aa8"
+        }
+      ]
+    },
+    "request_id": "20261215115014114CJVS7Y53U1",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 89,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

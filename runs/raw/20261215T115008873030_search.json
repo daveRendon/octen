@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "LangChain4j official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "LangChain4j official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "GitHub - langchain4j/langchain4j: LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector",
+          "url": "https://github.com/langchain4j/langchain4j",
+          "highlight": "See the contribution guidelines. LangChain4j is released under the Apache License 2.0. ... - WildFly: the AI feature pack. - LangChain4j needs Java 17 or newer. - A new minor version is released about every three weeks. Release notes. - Use the langchain4j-bomto keep the versions of the LangChain4j modules in line, including the Spring Boot starters. ... - Spring Boot: Spring Boot starters for Spring Boot 3.5+ and 4. - Helidon: Helidon integration. - Micronaut: Micronaut LangChain4j. - Jakarta EE: LangChain4j CDI. - Kotlin: coroutine support. ... Community integrations have their ownlangchain4j-community-bom. The Get Started guide shows how. With Quarkus, use the LangChain4j version that the Quarkus platform brings.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-10T06:18:00Z",
+          "time_last_crawled": "2026-12-10T16:06:28Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "LangChain4j \u00b7 GitHub",
+          "url": "https://github.com/langchain4j",
+          "highlight": "LangChain4j 2.2k followers https://docs.langchain4j.dev @langchain4j https://discord.com/invite/JzTFvyjG6R @langchain4j.dev Popular repositories langchain4j langchain4j ... langchain4j-community Public | LangChain4j integrations that are maintained by the community | Java 231 Apache-2.0 157 14 17 Updated Dec 10, 2026 langchain4j-github-bot Public archive | Java 2 Apache-2.0 0 0 8 Updated Jan 26, 2026 ... langchain4j-spring langchain4j-spring Public | Spring Boot starters for LangChain4j | Java 392 163 langchain4j-community langchain4j-community Public | LangChain4j integrations that are maintained by the community | Java 231 157",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-10T00:00:00Z",
+          "time_last_crawled": "2026-12-11T01:52:17Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Introduction | LangChain4j",
+          "url": "https://docs.langchain4j.dev/intro/",
+          "highlight": "Introduction LangChain4j is an open-source Java library for building applications and agents powered by large language models (LLMs). ... - Testing with mock models and model-based checks, and evaluation of answer quality - A custom HTTP client Library structure LangChain4j has a modular design: - The langchain4j-coremodule defines the core abstractions (such asChatModelandEmbeddingStore) and their APIs. ... It is designed from the ground up around Java conventions: type safety, POJOs, annotations, interfaces, dependency injection and fluent APIs. Its API, internals, and release cycle are independent of the Python LangChain project. Two levels of abstraction LangChain4j offers two levels of abstraction: ... For Quarkus, see also the Quarkus LangChain4j samples. To write your first code, go to Get Started.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-10T18:11:27Z",
+          "favicon": "https://docs.langchain4j.dev/img/favicon.ico"
+        },
+        {
+          "title": "Latest Release Notes | LangChain4j",
+          "url": "https://docs.langchain4j.dev/latest-release-notes/",
+          "highlight": "Skip to main content LangChain4j Introduction Get Started Tutorials Integrations Useful Materials Examples Docu chatbot Javadoc GitHub Twitter Discord Latest Release Notes Latest Release Notes Please find the latest release notes here . Previous Overview",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-08-12T19:21:12Z",
+          "favicon": "https://docs.langchain4j.dev/img/favicon.ico"
+        },
+        {
+          "title": "Maven Repository: dev.langchain4j \u00bb langchain4j",
+          "url": "https://mvnrepository.com/artifact/dev.langchain4j/langchain4j",
+          "highlight": "Build LLM-powered applications in Java: chatbots, agents, RAG, and much more Latest Versions 125 versions \u2192| Version \u25bc | Vulnerabilities | Usages | Date | | |---|---|---|---|---| | 1.25.x | 1.25.0 | 15 | Dec 11, 2026 | | ... | 1.24.x | 1.24.1 | 21 | Nov 27, 2026 | | | 1.24.0 | 54 | Nov 19, 2026 | || | 1.23.x | 1.23.0 | 32 | Oct 29, 2026 | | | 1.22.x | 1.22.0 | 43 ... | Oct 09, 2026 | | | 1.21.x | 1.21.0 | 45 | Oct",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-12T00:00:00Z",
+          "time_last_crawled": "2026-12-13T09:11:55Z",
+          "favicon": "https://mvnrepository.com/assets/images/4cbd7c4c70fc2f2c6e88335ac3171d35-favicon.svg"
+        },
+        {
+          "title": "Get Started | LangChain4j",
+          "url": "https://docs.langchain4j.dev/get-started/",
+          "highlight": "<artifactId>langchain4j-open-ai</artifactId> <version>1.25.0</version> </dependency> <dependency> <groupId>dev.langchain4j</groupId> <artifactId>langchain4j</artifactId> ... <dependency> <groupId>dev.langchain4j</groupId> <artifactId>langchain4j-bom</artifactId> <version>1.25.0</version> <type>pom</type> <scope>import</scope> </dependency> </dependencies> ... </dependencyManagement> <dependencies> <dependency> <groupId>dev.langchain4j</groupId> <artifactId>langchain4j-open-ai</artifactId> </dependency> </dependencies> For",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-12T02:11:58Z",
+          "favicon": "https://docs.langchain4j.dev/img/favicon.ico"
+        },
+        {
+          "title": "Releases \u00b7 langchain-ai/langchain \u00b7 GitHub",
+          "url": "https://github.com/langchain-ai/langchain/releases",
+          "highlight": "fix(core,langchain,langchain-classic,anthropic,openrouter): replace retiring Claude 4.5 models (#42053) release(standard-tests): 1.2.0 (#41996) release(text-splitters): 1.2.0 (#41998) chore(langchain): require langgraph 1.2.16 or newer (#41959) langchain-core==1.9.3 Changes since langchain-core==1.9.2 release(core): 1.9.3 (#42369) docs(core): mark finish-signal APIs as added in langchain-core 1.9.3 (#42364) ... Changes since langchain==1.5.2 release(langchain): 1.5.3.dev2 Merge",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-10T00:00:00Z",
+          "time_last_crawled": "2026-12-14T02:08:55Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "GitHub - langchain4j/langchain4j-community: LangChain4j integrations that are maintained by the community \u00b7 GitHub",
+          "url": "https://github.com/langchain4j/langchain4j-community",
+          "highlight": "<groupId>dev.langchain4j</groupId> <artifactId>langchain4j-community-dashscope-spring-boot-starter</artifactId> <version>1.21.0-beta31</version> ... <artifactId>langchain4j-community-bom</artifactId> <version>1.21.0-beta31</version> <type>pom</type> <scope>import</scope> </dependency> </dependencyManagement>import dev.langchain4j.community.model.dashscope.QwenChatModel; import dev.langchain4j.model.chat.ChatModel; ChatModel model = QwenChatModel.builder() ... Community modules are released with a -beta<N> suffix: APIs are generally stable, but occasional breaking changes may happen between releases.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-03T09:02:00Z",
+          "time_last_crawled": "2026-12-09T07:16:49Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Maven Repository: dev.langchain4j \u00bb langchain4j-bom",
+          "url": "https://mvnrepository.com/artifact/dev.langchain4j/langchain4j-bom",
+          "highlight": "Bill of Materials POM for getting full, complete set of compatible versions of LangChain4j modules Latest Versions 102 versions \u2192| Version \u25bc | Vulnerabilities | Usages | Date | | |---|---|---|---|---| | 1.24.x | 1.24.1 | 0 ... | Nov 27, 2026 | | | 1.24.0 | 0 | Nov 19, 2026 | || | 1.23.x | 1.23.0 | 0 | Oct 29, 2026 | | | 1.22.x | 1.22.0 | 0 | Oct 09, 2026 | | | 1.21.x | 1.21.0 | ... 0 | Oct 03, 2026 | | | 1.20.x | 1.20.2 | 0",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-27T00:00:00Z",
+          "time_last_crawled": "2026-12-10T02:17:22Z",
+          "favicon": "https://mvnrepository.com/assets/images/4cbd7c4c70fc2f2c6e88335ac3171d35-favicon.svg"
+        },
+        {
+          "title": "Overview (LangChain4j :: Aggregator 1.19.0-beta29-SNAPSHOT API)",
+          "url": "https://docs.langchain4j.dev/apidocs/index.html",
+          "highlight": "dev.langchain4j.store.embedding.mongodb dev.langchain4j.store.embedding.opensearch dev.langchain4j.store.embedding.oracle dev.langchain4j.store.embedding.pgvector dev.langchain4j.store.embedding.pinecone dev.langchain4j.store.embedding.qdrant dev.langchain4j.store.embedding.tablestore dev.langchain4j.store.embedding.vespa dev.langchain4j.store.embedding.weaviate dev.langchain4j.store.memory.azure.cosmos.nosql dev.langchain4j.store.memory.chat dev.langchain4j.store.memory.chat.cassandra dev.langchain4j.store.memory.chat.coherence dev.langchain4j.store.memory.chat.oracle",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-07-23T00:00:00Z",
+          "time_last_crawled": "2026-07-23T17:21:38Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115008756YFZ488HR5C",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 92,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

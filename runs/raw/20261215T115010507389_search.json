@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "AI Toolkit for Visual Studio Code official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "AI Toolkit for Visual Studio Code official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "\ud83d\ude80 AI Toolkit for VS Code \u2014 March 2026 Update | Microsoft Community Hub",
+          "url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/%F0%9F%9A%80-ai-toolkit-for-vs-code-%E2%80%94-march-2026-update/4502517",
+          "highlight": "You can get started today with AI Toolkit: - \ud83d\udce5 Download: Install the AI Toolkit from the Visual Studio Code Marketplace - \ud83d\udcd6 Learn: Explore our comprehensive AI Toolkit Documentation As always, we'd love your feedback\u2014keep it coming, and happy agent building! ... \ud83e\uddea Evaluation Framework Updates - Updated the VS Code Skill to use the pytest-agent-evals SDK for running agent evaluations, perfectly aligned with the latest evaluation framework. \u2728 Wrapping up Version 0.32.0 is a big step forward for AI Toolkit. ... This release brings a unified tree view experience, Agent Builder enhancements, and streamlined GitHub Copilot integration for agent development. ... Ship production ready AI agents with unified experience across AI Toolkit and Foundry extension March brings another milestone for AI Toolkit! Version 0.32.0 is packed with new capabilities designed to help you ship production ready AI agents.",
+          "full_content": "",
+          "authors": "junjieli",
+          "time_published": "2026-03-16T22:52:34Z",
+          "time_last_crawled": "2026-12-02T19:17:45Z",
+          "favicon": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/m_assets/themes/customTheme1/favicon-1730836283320.png?time=1730836286415&image-dimensions=180x180"
+        },
+        {
+          "title": "Microsoft | Visual Studio Code",
+          "url": "https://microsoft.com/en-us/thesource-developer/Category/49/visual-studio-code",
+          "highlight": "The AI Toolkit for Visual Studio Code streamlines generative AI app development, integrating Azure AI Foundry and Hugging Face tools and models. ... Install Visual Studio Code, a free and lightweight code editor for building applications, with support for all programming languages and frameworks. Develop and test AI apps with AI Toolkit for Visual Studio Code. ... The February 2025 release of Visual Studio Code (version 1.98) introduces new features like Next Edit Suggestions, Agent mode, Copilot Edits for notebooks, and Terminal IntelliSense. Explore Visual Studio Code's official YouTube channel! ... Read about the latest Visual Studio Code updates and how to simplifiy generative AI app development. Enhance your Power Pages with AI-generated code using Copilot. Create custom HTML, JS, or CSS code effortlessly with natural language prompts.",
+          "full_content": "",
+          "authors": "Microsoft Corporation",
+          "time_published": "",
+          "time_last_crawled": "2026-08-23T05:18:40Z",
+          "favicon": "https://c.s-microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "Microsoft | AI Toolkit for Visual Studio Code Extension | Download",
+          "url": "https://microsoft.com/en-us/thesource-developer/Event/310/ai-toolkit-for-visual-studio-code-extension-download",
+          "highlight": "Webpage AI Toolkit for Visual Studio Code Extension | Download                      The AI Toolkit for Visual Studio Code streamlines generative AI app development, integrating Azure AI Foundry and Hugging Face tools and models. ... Webpage The AI Toolkit for Visual Studio Code streamlines generative AI app development, integrating Azure AI Foundry and Hugging Face tools and models.",
+          "full_content": "",
+          "authors": "Microsoft Corporation",
+          "time_published": "2025-10-29T00:00:00Z",
+          "time_last_crawled": "2026-08-20T17:44:33Z",
+          "favicon": "https://c.s-microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "AI Toolkit for Visual Studio Code",
+          "url": "https://translate.google.com/translate?client=srp&hl=es&sl=en&tl=es&u=https://code.visualstudio.com/docs/intelligentapps/overview",
+          "highlight": "AI Toolkit for Visual Studio Code AI Toolkit for Visual Studio Code helps developers and AI engineers build, test, and deploy AI apps with generative AI models. ... Manual installation You can also install AI Toolkit extension manually from the Visual Studio Code Marketplace. Follow the steps detailed in Install an extension. Alternatively, select the Extensions icon in the Activity Bar. ... Search for AI Toolkit for Visual Studio Code and select Install from search results. Check the What's New page after installation to see detailed features for each version. - After successful installation, the AI Toolkit icon appears in the Activity Bar. ... get started is by installing the extension through the Visual Studio Marketplace: After successful installation, the AI Toolkit icon appears in the Activity Bar. ... - What's New: The link to the AI Toolkit release notes.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2021-11-03T00:00:00Z",
+          "time_last_crawled": "2026-04-10T12:09:30Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Sharpens AI Toolkit for VS Code in Foundry Update -- Visual Studio Magazine",
+          "url": "https://visualstudiomagazine.com/articles/2026/03/09/microsoft-sharpens-ai-toolkit-for-vs-code-in-foundry-update.aspx",
+          "highlight": "Still, for developers already spending their day in VS Code, the AI Toolkit changes may be the most immediate part of the update for readers of Visual Studio Magazine. ... According to the Visual Studio Marketplace listing for AI Toolkit for Visual Studio Code, the extension pack -- still in the Preview stage with nearly 892,000 installs -- ships with the Microsoft Foundry extension built in, giving users direct access to Foundry resources from inside VS Code. ... News                  Microsoft Sharpens AI Toolkit for VS Code in Foundry Update                                     Microsoft's February 2026 Microsoft Foundry update spans models, SDKs, orchestration, local deployment, and API changes, including updates to the AI Toolkit for VS Code. ... For developers building agents that depend on external tools, APIs, or MCP servers, that addresses one of the recurring friction points in agent development: figuring out what tools are",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-03-09T00:00:00Z",
+          "time_last_crawled": "2026-07-24T00:53:09Z",
+          "favicon": "https://visualstudiomagazine.com/design/ECG/VisualStudioMagazine/img/vsm_apple_icon.png"
+        },
+        {
+          "title": "Foundry Toolkit for VS Code - Visual Studio Marketplace",
+          "url": "https://aka.ms/foundrytk",
+          "highlight": "|  Microsoft Foundry Toolkit is the new name for AI Toolkit. It is a Visual Studio Code extension that helps you build AI agents quickly, with built-in access to Microsoft Foundry resources for model deployment, agent management, and more without leaving VS Code. ... With Microsoft Foundry Toolkit you can: \ud83d\udd0d Discover and evaluate models from providers including Microsoft Foundry, Foundry Local, Anthropic, OpenAI, GitHub, Google, and NVIDIA NIM, or run models locally with ONNX and Ollama.\u26a1 Build, test, and deploy AI agents with Agent Builder for no-code prompt ... \ud83d\udcca Data and telemetryMicrosoft Foundry Toolkit for Visual Studio Code collects usage data and sends it to Microsoft to help improve our products and services. Read our privacy statement to learn more. This extension respects the telemetry.enableTelemetrysetting\u2014learn more at disable telemetry reporting. |  |",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-08-20T19:39:06Z",
+          "favicon": ""
+        },
+        {
+          "title": "AI Toolkit 1.0.0 VSIX (Old Version) - VsixHub",
+          "url": "https://www.vsixhub.com/vsix/194816/",
+          "highlight": "Install Latest Version of AI Toolkit Machine Learning > Foundry Toolkit for VS Code Publisher: Microsoft (ms-windows-ai-studio) Latest Version: 1.1.2026042206 Updated: April 22, 2026 Extension Size: 88.47 MB More VSIX Package Information (Old Version) \u2022 Unique Identifier: ms-windows-ai-studio.windows-ai-studio \u2022 Vsix File: windows-ai-studio-1.0.0_vsixhub.com.vsix \u2022 Extension Version: ... You are about to download the vsix file for AI Toolkit v1.0.0 extension on Visual Studio Code 1.104.0 and up: Foundry Toolkit for VS Code, Build AI agents and workflows in Microsoft Foundry, experiment with open or proprietary models. ... ... You can also install using the VS Code --install-extension command-line switch providing",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-04-16T00:00:00Z",
+          "time_last_crawled": "2026-04-24T10:19:16Z",
+          "favicon": ""
+        },
+        {
+          "title": "AI Toolkit 0.34.0 VSIX (Old Version) - VsixHub",
+          "url": "https://www.vsixhub.com/vsix/194423/",
+          "highlight": "Install Latest Version of AI Toolkit Machine Learning > AI Toolkit for Visual Studio Code Publisher: Microsoft (ms-windows-ai-studio) Latest Version: 1.0.0 Updated: April 16, 2026 Extension Size: 76.88 MB More VSIX Package Information (Old Version) \u2022 Unique Identifier: ms-windows-ai-studio.windows-ai-studio \u2022 Vsix File: windows-ai-studio-0.34.0_vsixhub.com.vsix \u2022 Extension ... You are about to download the vsix file for AI Toolkit v0.34.0 extension on Visual Studio Code 1.104.0 and up: AI Toolkit for Visual Studio Code, Build AI agents and workflows in Microsoft Foundry, experiment with open or proprietary models. ... ... You can also install using the VS Code --install-extension command-line switch providing",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-03-26T00:00:00Z",
+          "time_last_crawled": "2026-04-24T01:22:43Z",
+          "favicon": ""
+        },
+        {
+          "title": "GHU: Building AI Agents with VS Code and GitHub",
+          "url": "https://www.youtube.com/watch?v=OE8waNlgeAk",
+          "highlight": "In this interactive session, you\u2019ll build and deploy an AI agent using the latest AI Toolkit and GitHub Copilot features inside VS Code. ... {ts:162} Starting off over in the extensions, there's going to be two extensions\u00a0 that you're going to need. {ts:167} First is going to be the AI toolkit for Visual Studio Code. {ts:173} That's the\u00a0 fabulous extension I mentioned in the beginning. ... Once you have\u00a0 that project created, we're going to head over into Visual Studio Code. ... Migrating to Code: Generating Agent Code from Agent Builder 21:19 \u2013 Enabling Tracing with GitHub Copilot & Viewing Traces 23:02 \u2013 Adding Evaluations: Automated Workflow & Reports 24:17 \u2013 Workshop Resources & Wrap-Up: AI Toolkit Samples Repo {ts:5} Hello everyone.",
+          "full_content": "",
+          "authors": "Microsoft Developer",
+          "time_published": "2025-12-10T00:00:00Z",
+          "time_last_crawled": "2026-07-18T03:27:49Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft's AI Toolkit for VS Code: This FREE Extension BEATS CURSOR! (w/ FREE GPT-4O!)",
+          "url": "https://www.youtube.com/watch?v=Z8pCrC-NQ0U",
+          "highlight": "the latest version generally it happens automatically but just hit check for {ts:128} updates and make sure that you are updated now go to the extensions Tab and here just search for AI toolkit for visual studio {ts:138} code I know it's a long name ... \ud83d\udee0\ufe0f Multi-File Editing and AI Chat Inside VS Code - The AI Toolkit now offers multi-file edits, a full chat interface, and support for custom API keys, giving developers everything they need for seamless AI interactions in Visual Studio Code. ... ---- Resources:  AI Toolkit for VS Code : https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio  ---- Key Takeaways:  \ud83c\udf89 Microsoft's Big Push in AI - With tools like VS Code AI Toolkit,",
+          "full_content": "",
+          "authors": "AICodeKing",
+          "time_published": "2024-11-09T00:00:00Z",
+          "time_last_crawled": "2026-07-30T03:09:47Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115010373NESBPKKLRC",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 106,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

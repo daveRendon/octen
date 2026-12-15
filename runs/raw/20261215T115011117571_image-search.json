@@ -1,0 +1,16 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "AI Toolkit for Visual Studio Code logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "code": 403,
+    "msg": "{\"code\":403,\"msg\":\"Payment method required. Please add one to use the API. Billing page: https://octen.ai/platform/billing\",\"request_id\":\"202612151150110989RWQYSCTWA\"}"
+  }
+}

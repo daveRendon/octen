@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Foundry Agent Service logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Foundry Agent Service + Microsoft Agent Framework Explained",
+          "url": "https://i.ytimg.com/vi/iR7_57lJOz8/maxresdefault.jpg",
+          "source_page": "https://www.youtube.com/watch?v=iR7_57lJOz8",
+          "description": "",
+          "width": 1280,
+          "height": 720,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/1aa0/1aa0877c3e27b2c65b0a752303f0eb75b2a550d25639a191c60fd8bc62eda931.jpg?sdd=1&se=2026-12-15T14%3A08%3A23Z&sig=mq%2F%2Bmq%2BX4yOwCID3QGKLWi82uFXVsvMtx3H%2FjXInaDE%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A58%3A23Z&sv=2026-04-06"
+        },
+        {
+          "title": "Expand Azure AI Foundry Agent Service with More Knowledge and Action Tools  | Microsoft Community Hub | Woody Mo",
+          "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQHrYc5bGLwQkA/articleshare-shrink_800/B4EZbqhapxGUAI-/0/1747691351507?e=2147483647&v=beta&t=2kYI-EFxRvO_7AmwPXpbZRh5ensj2ltCkS-l-ZVm72Q",
+          "source_page": "https://www.linkedin.com/posts/woody-mo-9865335_expand-azure-ai-foundry-agent-service-with-activity-7330595036700508161-0U4p",
+          "description": "",
+          "width": 800,
+          "height": 416,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/265f/265f6308351f3a8d14c6a770ce7db5508b33f7e0b714283197ce9a5147a9b0cc.jpg?sdd=1&se=2026-12-15T14%3A08%3A23Z&sig=mq%2F%2Bmq%2BX4yOwCID3QGKLWi82uFXVsvMtx3H%2FjXInaDE%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A58%3A23Z&sv=2026-04-06"
+        },
+        {
+          "title": "Foundry Agent Service is now GA \u00b7 microsoft-foundry \u00b7 Discussion #343 \u00b7  GitHub",
+          "url": "https://opengraph.githubassets.com/780326d6d8b1e5c46630509b71cbcbeb0ad35dd901e44a0e79664997e65aab62/orgs/microsoft-foundry/discussions/343",
+          "source_page": "https://github.com/orgs/microsoft-foundry/discussions/343",
+          "description": "",
+          "width": 1200,
+          "height": 600,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/34c6/34c6f853f3f4ad53c75bf714ffb87b4b44113e881485f404c78b59a015431b7a.png?sdd=1&se=2026-12-15T14%3A08%3A23Z&sig=mq%2F%2Bmq%2BX4yOwCID3QGKLWi82uFXVsvMtx3H%2FjXInaDE%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A58%3A23Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "202612151317012047NR5YUF9JQ",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 489,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "VS Code extensions for Azure AI development",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "VS Code extensions for Azure AI development",
+      "results": [
+        {
+          "title": "Azure Machine Learning - Visual Studio Marketplace",
+          "url": "https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai",
+          "highlight": "Earlier versions of this extension were released under the name Visual Studio Code Tools for AI. With Azure Machine Learning service, you can: With this extension installed, you can accomplish much of this workflow directly from Visual Studio Code. ... | Azure Machine Learning for Visual Studio CodeWith the Azure Machine Learning for Visual Studio Code extension you can easily build, train, and deploy machine learning models to the cloud or the edge with Azure Machine Learning service from the Visual Studio Code interface. ... You can submit a bug report, a feature suggestion or participate in discussions. Code of ConductThis project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact [pyaiteam@microsoft.com] with any additional questions or comments. ... Supported Operating SystemsCurrently this extension supports the following 64-bit operating systems: Learn more**",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-11T22:14:56Z",
+          "time_last_crawled": "2026-12-11T22:14:57Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - microsoft/GitHub-Copilot-for-Azure: GitHub Copilot for Azure \u00b7 GitHub",
+          "url": "https://github.com/microsoft/github-copilot-for-azure",
+          "highlight": "GitHub Copilot for Azure is a set of extensions for Visual Studio, VS Code, and Claude Code designed to streamline the process of developing for Azure. ... Learn more about GitHub Copilot for Azure, and get the extension: - VS Code - Visual Studio 2022 - Visual Studio 2026 - included \"in the box\" as part of the \"Azure & AI\" workload - Claude Code Before installing the plugin, ensure the following tools are installed: Git is required to add the marketplace plugin. ... You can ask it questions about your Azure services or get help with tasks related to Azure management and development, all from within your IDE. ... \u2705 ( hooks/claude-hooks.json) | .claude-plugin/marketplace.json(exists only in azure-skills repo) | \u2705 plugin/.claude-plugin/plugin.json | \u2705 Onboarded | |",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2024-10-28T13:46:49Z",
+          "time_last_crawled": "2026-09-18T13:29:53Z",
+          "favicon": "https://github.githubassets.com/assets/apple-touch-icon-92bd46d04241.png"
+        },
+        {
+          "title": "Get Started with GitHub Copilot for Azure - GitHub Copilot for Azure | Microsoft Learn",
+          "url": "https://aka.ms/ghcp4a/vs2026",
+          "highlight": "The response provides a good overview of the kinds of functionality now available to you:  I'll ask the Azure development helper to recommend custom modes relevant to listing and explaining the GitHub Copilot for Azure tools in VS Code; ... Project creation & workspace setup     Capabilities: create new workspaces, scaffold projects (templates), install VS Code extensions, create notebooks. Example prompts:       \"Generate a Node.js express app scaffold in a new folder.\"       \"Add recommended extensions for Python development.\"    When to use: bootstrapping projects or adding project-level config. ... You can also set the default tenant in the extension settings:  In Visual Studio Code, on the Activity Bar, select Extensions . Then scroll down to GitHub Copilot for Azure . ... Access can also be optionally granted to specific Microsoft Entra users or groups.",
+          "full_content": "",
+          "authors": "diberry",
+          "time_published": "2026-06-02T23:03:00Z",
+          "time_last_crawled": "2026-08-18T04:28:37Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure AI developer tools overview - AI Developer Tools | Microsoft Learn",
+          "url": "https://learn.microsoft.com/et-ee/azure/developer/ai-developer-tools/overview",
+          "highlight": "Environment  GitHub Copilot for Azure  Azure MCP Server  Azure Skills  VS Code  \u2705 Extension + MCP Server  \u2705  \u2705 Visual Studio 2022  \u2705 Built-in starting with v17.14.30+ (Azure development workload); ... Deployments follow organizational standards without manual review checklists. Work where you already are - Whether you use VS Code, Visual Studio, Cursor, IntelliJ, or a CLI, the Azure AI developer tools meet you in your existing environment. ... No \u2192 Continue to step 3. Want end-to-end workflows with guardrails? Yes \u2192 Azure Skills \u2014 Available across multiple hosts including GitHub Copilot CLI, Claude Code, and VS Code. ... Supported development environments  Note  Azure AI developer tools are disabled by default and require a GitHub Copilot subscription and an Azure sign-in. Tool availability reflects your Azure subscription permissions (RBAC).",
+          "full_content": "",
+          "authors": "diberry",
+          "time_published": "2026-06-23T23:04:00Z",
+          "time_last_crawled": "2026-10-11T04:08:50Z",
+          "favicon": ""
+        },
+        {
+          "title": "Visual Studio Code \u2013 Code Editor | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/products/visual-studio-code/",
+          "highlight": "Visual Studio Code Create, run, and debug your cloud projects locally to prototype quickly. Optimize costs by testing whether new features run efficiently in the cloud before deploying. Azure extensions include emulators for Azure Storage, Azure Cosmos DB, and Azure Functions. ... Build in the cloud with an Azure account Pay as you go or try Azure free for up to 30 days. There's no upfront commitment\u2014cancel anytime. Visual Studio Code Extensions Containers Build, manage, and deploy containerized applications using the Docker extension. ... Or collaborate on editing, debugging, and app sharing in real time for pair programming or code reviews with the Live Share Extension. One editor, from code to cloud Key features Local emulators and extensions ... Provides local emulators and extensions to build, run, and debug cloud apps directly from the editor.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-10-30T07:22:41Z",
+          "time_last_crawled": "2026-12-10T09:09:49Z",
+          "favicon": "https://azure.microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "AI Toolkit for Visual Studio Code",
+          "url": "https://code.visualstudio.com/docs/intelligentapps/overview?WT.mc_id=EM-MVP-5002871",
+          "highlight": "From model discovery and experimentation to prompt engineering and deployment, AI Toolkit streamlines your AI development workflow within VS Code. ... Manual installation You can also install the AI Toolkit extension manually from the Visual Studio Code Marketplace. Follow the steps detailed in Install an extension. Alternatively, select the Extensions icon in the Activity Bar. ... Whether you're working locally or in the cloud, AI Toolkit provides an integrated development environment for the complete AI application lifecycle. ... AI Toolkit for Visual Studio Code AI Toolkit for Visual Studio Code is a comprehensive extension that empowers developers and AI engineers to build, test, and deploy intelligent applications using generative AI models. ... - Search for AI Toolkit for Visual Studio Code and select Install from search results. Check the What's New page after installation to see detailed features for each version.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2021-11-03T00:00:00Z",
+          "time_last_crawled": "2025-10-08T22:24:08Z",
+          "favicon": ""
+        },
+        {
+          "title": "Build with AI in VS Code",
+          "url": "https://code.visualstudio.com/docs/agents/overview",
+          "highlight": "Build with AI in VS Code Use as much or as little AI as your task needs in Visual Studio Code. ... Not sure which AI feature to use: Check the AI features cheat sheet to match a task to its feature and first action. New to VS Code: First install the editor and open a workspace . Choose how you work ... New to AI coding? Build and validate a small app with recommended defaults, then review the changes. Bring your AI workflow to VS Code Already use AI coding tools? Connect your account or model, choose an agent harness, and work in your own repository. ... to register your development machine and continue its agent sessions from VS Code, the GitHub Copilot app, Copilot CLI, GitHub.com, or GitHub Mobile. Available actions vary by client. On managed cloud compute  Use cloud sessionsCloud sessions is experimental and might change or be removed.",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "2021-11-03T00:00:00Z",
+          "time_last_crawled": "2026-12-14T15:32:14Z",
+          "favicon": "https://code.visualstudio.com/assets/apple-touch-icon.png"
+        },
+        {
+          "title": "AI extensibility in VS Code | Visual Studio Code Extension API",
+          "url": "https://code.visualstudio.com/api/extension-guides/ai/ai-extensibility-overview",
+          "highlight": "Why extend AI in VS Code? ... Build your own AI-powered features VS Code gives you direct programmatic access to AI models for creating custom AI-powered features in your extensions. This approach enables you to build editor-specific interactions that use AI capabilities without relying on the chat interface. ... VS Code includes powerful AI features that enhance the coding experience: - Code completion: Offers inline code suggestions as you type - Agent mode: Enables AI to autonomously plan and execute development tasks with specialized tools - Chat: Lets developers use natural language to ask ... AI extensibility in VS Code This article provides an overview of AI extensibility options in Visual Studio Code, helping you choose the right approach for your extension. ... As MCP tools run outside of VS Code, they do not have access to the VS Code extension APIs.",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "2021-11-03T00:00:00Z",
+          "time_last_crawled": "2026-11-25T20:20:33Z",
+          "favicon": "https://code.visualstudio.com/assets/apple-touch-icon.png"
+        },
+        {
+          "title": "Azure AI Foundry extension for Visual Studio Code | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/shows/ai-show/azure-ai-foundry-extension-for-visual-studio-code",
+          "highlight": "Whether you're brand new to agentic workflows or looking to bring retrieval into your apps, this session will give you a hands-on look at what's possible with Azure AI in VS Code. ... Whether you're brand new to agentic workflows or looking to bring retrieval into your apps, this session will give you a hands-on look at what's possible with Azure AI in VS Code. ... Episode Azure AI Foundry extension for Visual Studio Code with Seth Juarez, April Speight Curious about building AI agents that can actually pull fresh information from the web? ... In this episode, April Speight will introduce you to the Azure AI Foundry extension for Visual Studio Code-a powerful new tool that makes it easier than ever to create, test, and deploy intelligent agents right from your developer environment.",
+          "full_content": "",
+          "authors": "v-trmyl",
+          "time_published": "2025-12-05T00:00:00Z",
+          "time_last_crawled": "2026-11-29T12:20:16Z",
+          "favicon": ""
+        },
+        {
+          "title": "Codex Azure OpenAI Integration: Fast & Secure Code Development | All things Azure",
+          "url": "https://translate.google.com/translate?client=srp&hl=es&sl=en&tl=es&u=https://devblogs.microsoft.com/all-things-azure/codex-azure-openai-integration-fast-secure-code-development/",
+          "highlight": "June 17th, 2025     3 reactions Codex Azure OpenAI Integration: Fast & Secure Code Development     Govind Kamtamneni  Principal Research Engineer, Applied AI Introduction  You can now enjoy the same Codex experience in CLI or VS Code with Azure OpenAI support. ... Codex Azure OpenAI Integration: Fast & Secure Code Development  Watch on YouTube Prerequisites  An active Azure subscription with access to Azure OpenAI . Contributor permissions in Azure AI Foundry . homebrew or npm for installing the CLI or VS Code with Codex extension . ... Install the extension from the VS Code Marketplace: OpenAI Codex . When using Azure OpenAI (not ChatGPT), you must use this temporary workaround. ... First, ensure your configuration file has this entry: ~/.codex/config.toml preferred_auth_method = \"apikey\"  Export both API keys in your terminal, then launch VS Code from the same terminal (VS",
+          "full_content": "",
+          "authors": "Govind Kamtamneni",
+          "time_published": "2025-06-17T22:54:11Z",
+          "time_last_crawled": "2026-09-15T10:51:51Z",
+          "favicon": "https://devblogs.microsoft.com/all-things-azure/wp-content/uploads/sites/83/2024/10/Microsoft-favicon-300x300.jpg"
+        }
+      ]
+    },
+    "request_id": "202612151149414289TTO5MG1LE",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 184,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

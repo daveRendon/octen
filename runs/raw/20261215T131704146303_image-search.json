@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Azure AI Search logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Azure AI Search: Intelligent Cloud Search Service",
+          "url": "https://thirdeyedata.ai/wp-content/uploads/2025/10/azure-ai-search-logo.png",
+          "source_page": "https://thirdeyedata.ai/technologies/azure-ai-search",
+          "description": "",
+          "width": 900,
+          "height": 690,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/2c66/2c665b97f83c440ce75221d6f84621fda9b77c9341b325446ab39b826dce5296.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Azure AI Search",
+          "url": "https://media.licdn.com/dms/image/v2/D4D12AQG-IOK5pE8VtA/article-cover_image-shrink_423_752/B4DZnmc1IUIAAU-/0/1760507941995?e=2147483647&v=beta&t=kqsFaStKHHAZOORzULo4GbTliKUhykBzBAHxoBDVlOg",
+          "source_page": "https://www.linkedin.com/pulse/azure-ai-search-manish-choudhari-rpryf",
+          "description": "",
+          "width": 561,
+          "height": 315,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/e4b6/e4b645ee15d43c039a9ddd0e8de15c011d1834ca621490167ee6cbe762eeb94e.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Azure AI Search\uff08\u65e7Azure Cognitive Search\uff09\u3068\u306f\uff1f\u9ad8\u6027\u80fd\u306aAI\u691c\u7d22\u6a5f\u80fd\u3084\u6d3b\u7528\u65b9\u6cd5\u3092\u89e3\u8aac\uff01 - AI Market",
+          "url": "https://ai-market.jp/wp-content/uploads/2024/03/f81fd2e4c52864042852c112ce927ae2.png",
+          "source_page": "https://ai-market.jp/technology/azure-ai-search/",
+          "description": "",
+          "width": 600,
+          "height": 315,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/2b3d/2b3d8f05cb51145afdd7618fd009fbd67a277b502fbf78ced03fe7cebc130f62.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131703823N9QZOKYTUP",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 337,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

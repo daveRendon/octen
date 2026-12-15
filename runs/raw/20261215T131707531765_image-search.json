@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "AI Toolkit for Visual Studio Code logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Announcing the AI Toolkit for Visual Studio Code",
+          "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTQ2NDczLTU4MzcwNWlGMkMxNzVEQzIwMkQ2RDcz?image-dimensions=999x999&revision=11",
+          "source_page": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/announcing-the-ai-toolkit-for-visual-studio-code/4146473",
+          "description": "",
+          "width": 999,
+          "height": 603,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/7ac4/7ac451dbe520b7a2d6e83c3ee657970363d907eb62daca6156f68d3f691530fb.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "AI Toolkit for VS Code Now Lets You 'Bring Your Own Model' -- Visual Studio  Magazine",
+          "url": "https://visualstudiomagazine.com/articles/2025/01/27/~/media/ECG/visualstudiomagazine/Images/2025/01/ai_toolkit_jan25.ashx",
+          "source_page": "https://visualstudiomagazine.com/articles/2025/01/27/ai-toolkit-for-vs-code-now-lets-you-bring-your-own-model.aspx",
+          "description": "",
+          "width": 1148,
+          "height": 748,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/0f39/0f39a99b580bac19d7ee48acff8e68a5563606488d77ad500358277cac5d4075.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "VS Code\u4e2dAI Toolkit\u6269\u5c55\u7684\u4f7f\u7528_ai toolkit for visual studio code-CSDN\u535a\u5ba2",
+          "url": "https://i-blog.csdnimg.cn/direct/16ab84ec1f0c48a592fa9ac8f65cd3a6.png",
+          "source_page": "https://blog.csdn.net/fengbingchun/article/details/145944034",
+          "description": "",
+          "width": 640,
+          "height": 458,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/5b2c/5b2c07da3443db3df7949a68064c34ce21b23d495ba883bd6ac0c73ce773ef1b.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "202612151317072218BVMAHATYI",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 281,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

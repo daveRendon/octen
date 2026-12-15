@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "open source frameworks for building AI agents on Azure",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "open source frameworks for building AI agents on Azure",
+      "results": [
+        {
+          "title": "Introducing Microsoft Agent Framework | Microsoft Azure Blog",
+          "url": "https://azure.microsoft.com/en-us/blog/introducing-microsoft-agent-framework/",
+          "highlight": "Whether you\u2019re a CIO looking to scale AI responsibly, a security architect focused on governance, or a developer building the next generation of intelligent agents, Azure AI Foundry provides the tools, frameworks, and trust you need. ... With the above enhancements, Azure AI Foundry now provides unified observability for agents built with multiple frameworks, including Microsoft Agent Framework and others like LangChain, LangGraph, and OpenAI Agents SDK. ... The framework\u2019s open-source connectors allow agents in KPMG Clara AI to interoperate not only with Azure AI Foundry, but also with external systems and language models, making it possible to scale multi-agent collaboration across a global, regulated enterprise. ... Microsoft\u2019s Agent Framework brings a modern, developer-first approach to building agents. With support for key APIs and languages, and native adoption of emerging protocols for tool calling",
+          "full_content": "",
+          "authors": "Yina Arenas",
+          "time_published": "2025-10-01T14:00:00Z",
+          "time_last_crawled": "2026-12-04T10:15:05Z",
+          "favicon": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/06/microsoft_logo-300x300.webp"
+        },
+        {
+          "title": "Foundry Agent Service | Microsoft Azure",
+          "url": "https://azure.microsoft.com/en-us/products/ai-foundry/agent-service/",
+          "highlight": "RELATED PRODUCTS Azure products work better together Build comprehensive solutions using Foundry Agent Service and other Azure AI products. Find your AI models and tools Discover Microsoft Foundry\u2014your all-in-one platform for building transformative AI apps and agents. CUSTOMER STORIES ... Hosted agents provide a managed runtime for running agent code in Azure. They help teams deploy agents without managing infrastructure and support running custom-code agents built with frameworks like Microsoft Agent Framework and LangGraph. ... Pay as you go or try Azure free for up to 30 days. AI development tools Design and manage AI applications Create, customize, and scale AI apps and agents efficiently. Products Find the right AI products for your needs ... Shift from ideas to outcomes faster with role-based AI tools and training, deep expertise, and a single plan.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-26T11:01:22Z",
+          "time_last_crawled": "2026-12-13T16:33:55Z",
+          "favicon": "https://azure.microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "Microsoft Agent Framework Overview | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+          "highlight": "project_endpoint=\"https://your-foundry-service.services.ai.azure.com/api/projects/your-foundry-project\", model=\"gpt-5.4-mini\", credential=AzureCliCredential(), ), name=\"HelloAgent\", ... dotnet add package Microsoft.Agents.AI.Foundry --prerelease using System; using Azure.AI.Projects; using Azure.Identity; using Microsoft.Agents.AI; AIAgent agent = new AIProjectClient( new Uri(\"https://your-foundry-service.services.ai.azure.com/api/projects/your-foundry-project\"), new AzureCliCredential()) .AsAIAgent( model: \"gpt-5.4-mini\", instructions: \"You are a",
+          "full_content": "",
+          "authors": "eavanvalkenburg",
+          "time_published": "",
+          "time_last_crawled": "2026-12-14T17:31:53Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - microsoft/agent-framework: A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET. \u00b7 GitHub",
+          "url": "https://aka.ms/AgentFramework",
+          "highlight": "using Azure.AI.Projects; using Azure.Identity; using Microsoft.Agents.AI; string endpoint = Environment.GetEnvironmentVariable(\"AZURE_AI_PROJECT_ENDPOINT\") ?? throw new InvalidOperationException(\"AZURE_AI_PROJECT_ENDPOINT is not set.\"); string deploymentName = Environment.GetEnvironmentVariable(\"AZURE_AI_MODEL_DEPLOYMENT_NAME\") ?? \"gpt-5.4-mini\"; ... Welcome to Microsoft Agent Framework! Microsoft Agent Framework (MAF) is an open, multi-language framework for building production-grade AI agents and multi-agent workflows in.NET and Python. Microsoft Agent Framework is built for teams taking agents from prototype to production. ... .NET dotnet add package Microsoft.Agents.AI For Foundry integration (used in the .NET quickstart below): dotnet add package Microsoft.Agents.AI.Foundry dotnet",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-08-17T05:20:37Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Step 1: Your First Agent | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/get-started/your-first-agent",
+          "highlight": "dotnet add package Microsoft.Agents.AI.Foundry --prerelease Create the agent: using System; using Azure.AI.Projects; using Azure.Identity; using Microsoft.Agents.AI; var endpoint = Environment.GetEnvironmentVariable(\"AZURE_OPENAI_ENDPOINT\")     ?? throw new InvalidOperationException(\"Set AZURE_OPENAI_ENDPOINT\"); var deploymentName = Environment.GetEnvironmentVariable(\"AZURE_OPENAI_DEPLOYMENT_NAME\") ?? \"gpt-4o-mini\"; ... - A Microsoft Foundry project with a model deployment. - An Azure credential supported by DefaultAzureCredential, such as an Azure CLI sign-in withaz login. Set FOUNDRY_PROJECT_ENDPOINT to your project endpoint and FOUNDRY_MODEL to your deployment name before running the example. ... go get github.com/microsoft/agent-framework-go Create the agent: package main import (     \"context\"",
+          "full_content": "",
+          "authors": "eavanvalkenburg",
+          "time_published": "2026-10-28T22:11:00Z",
+          "time_last_crawled": "2026-11-29T11:11:32Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Agent Framework: Features, Status & Gaps in 2026",
+          "url": "https://atlan.com/know/ai-agent/microsoft/agent-framework",
+          "highlight": "Microsoft Agent Framework is an open-source SDK and runtime for building, orchestrating, and deploying AI agents and multi-agent workflows in .NET and Python. ... Source: Microsoft .NET Blog Microsoft shipped version 1.0 on April 3, 2026, positioning MAF as its primary path for developers building AI agents, with deep hooks into Azure, Microsoft Foundry, and broad model support. ... Sources - Introducing Microsoft Agent Framework, Microsoft Azure Blog - Introducing Microsoft Agent Framework (Preview): Making AI Agents Simple for Every Developer, Microsoft .NET Blog - Agent Harness, Microsoft Learn - Workflows, Microsoft Learn - Introducing Microsoft Agent Framework: The Open-Source Engine for Agentic AI ... -  Cross-runtime agent fleets, where A2A messaging lets MAF agents coordinate with agents built on other frameworks, vital for heterogeneous AI estates that",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-08-31T04:30:00Z",
+          "time_last_crawled": "2026-11-21T20:43:24Z",
+          "favicon": "https://atlan.com/favicon-96x96.png"
+        },
+        {
+          "title": "Build your code-first agent with Azure AI Foundry",
+          "url": "https://microsoft.github.io/build-your-first-agent-with-azure-ai-agent-service-workshop",
+          "highlight": "Introduction to the Azure AI Foundry \u00b6  Azure AI Foundry is Microsoft\u2019s secure, flexible platform for designing, customizing, and managing AI apps and agents. ... Info  Function calling allows you to connect LLMs to external tools and systems. This is useful for many things such as empowering AI agents with capabilities, or building deep integrations between your applications and LLMs. ... Conversation State Management : Maintains context across multiple interactions. AI Model Compatibility : Works with various AI models. Learn more about the Foundry Agent Service in the Foundry Agent Service documentation. AI Agent Frameworks \u00b6  Popular agent frameworks include LangChain, Semantic Kernel, and CrewAI. ... Build your code-first agent with Azure AI Foundry \u00b6 A 75-minute interactive workshop \u00b6  Imagine you are a sales manager at Contoso, a multinational retail company that sells outdoor equipment.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-08-18T05:18:38Z",
+          "favicon": "https://microsoft.github.io/media/favicon.png"
+        },
+        {
+          "title": "GitHub - microsoft/agent-framework: A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET. \u00b7 GitHub",
+          "url": "https://aka.ms/ai-agents-beginners/agent-framewrok",
+          "highlight": "using Azure.AI.Projects; using Azure.Identity; using Microsoft.Agents.AI; string endpoint = Environment.GetEnvironmentVariable(\"AZURE_AI_PROJECT_ENDPOINT\") ?? throw new InvalidOperationException(\"AZURE_AI_PROJECT_ENDPOINT is not set.\"); string deploymentName = Environment.GetEnvironmentVariable(\"AZURE_AI_MODEL_DEPLOYMENT_NAME\") ?? \"gpt-5.4-mini\"; ... Microsoft Agent Framework (MAF) is an open, multi-language framework for building production-grade AI agents and multi-agent workflows in .NET and Python. Microsoft Agent Framework is built for teams taking agents from prototype to production. ... # It may take a minute on first install on Windows..NET dotnet add package Microsoft.Agents.AI # For Foundry integration (used in the .NET quickstart below): dotnet add package",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-08-21T03:02:37Z",
+          "favicon": "https://github.githubassets.com/assets/apple-touch-icon-92bd46d04241.png"
+        },
+        {
+          "title": "ai-agents-for-beginners | 18 Lessons to Get Started Building AI Agents",
+          "url": "https://microsoft.github.io/ai-agents-for-beginners/02-explore-agentic-frameworks",
+          "highlight": "It enables developers to create agents that leverage Azure OpenAI models with built-in tool calling, conversation management, and enterprise-grade security through Azure identity. Use Cases: Building production-ready AI agents with tool use, multi-step workflows, and enterprise integration scenarios. ... Sample Codes  Python: Agent Framework (Microsoft Foundry) Python: Agent Framework (Azure OpenAI Responses API) .NET: Agent Framework Got More Questions about AI Agent Frameworks? Join the Microsoft Foundry Discord to meet with other learners, attend office hours and get your AI Agents questions answered. ... AI Agent frameworks represent something more than just AI frameworks. They are designed to enable the creation of intelligent agents that can interact with users, other agents, and the environment to achieve specific goals.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-07-23T12:45:55Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft Announces Open-Source Agent Framework to Simplify AI Agent Development - InfoQ",
+          "url": "https://infoq.com/news/2025/10/microsoft-agent-framework",
+          "highlight": "To get started developers can use following commands: pip install agent-framework dotnet add package Microsoft.Agents.AI Microsoft has positioned the framework as part of its broader Azure AI ecosystem, as reported in the Foundry blog. ... The company demonstrated this simplicity with examples showing functional agents created in fewer than twenty lines of code. \"Building AI agents shouldn't be rocket science,\" as stated in the .NET blog announcement, emphasizing the framework's focus on accessibility for developers without specialized AI expertise. ... Microsoft has announced the preview release of Microsoft Agent Framework, an open-source software development kit designed to simplify the creation and deployment of artificial intelligence agents for developers across all skill levels, as reported in official blog posts from the company's development teams.",
+          "full_content": "",
+          "authors": "Almir Vuk",
+          "time_published": "2025-10-02T08:33:00Z",
+          "time_last_crawled": "2026-04-08T23:08:38Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215114940425XOM3GK4QLA",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 103,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

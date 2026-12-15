@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "SigNoz Azure OpenAI monitoring logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "GitHub - SigNoz/signoz: SigNoz is an open-source, OpenTelemetry-native  observability platform for your team and their AI agents. Get logs,  metrics, and traces in one tool with features like APM, distributed  tracing, log",
+          "url": "https://avatars.githubusercontent.com/u/76905799?v=4",
+          "source_page": "https://github.com/signoz/signoz",
+          "description": "",
+          "width": 460,
+          "height": 460,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/55a5/55a5ef83971aaf2140edf87d4c271c858ad8d77d3dd2128859e1410f59309628.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "GitHub - SigNoz/signoz: SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distr",
+          "url": "https://repository-images.githubusercontent.com/326404870/be11cc36-4411-414c-a823-18689d8a84eb",
+          "source_page": "https://github.com/SigNoz/signoz",
+          "description": "",
+          "width": 1280,
+          "height": 640,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/f70f/f70fe4b1115cce380ec8395c4e5c8d2e66b8beba2f74e0dc94ba81942b15c295.webp?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "SigNoz (@SignozHQ) / X",
+          "url": "https://pbs.twimg.com/profile_images/2084351154562236416/KCwaG0hb_400x400.jpg",
+          "source_page": "https://x.com/SignozHQ",
+          "description": "",
+          "width": 400,
+          "height": 400,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/72cf/72cfbec14cacfce2a6bed898ece662b2954d6760b1637d5320bcc38218013da6.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131709659MJF9P2O3PF",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 250,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

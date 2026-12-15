@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Remote MCP servers on Azure Functions official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Remote MCP servers on Azure Functions official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Tutorial: Host an MCP server on Azure Functions | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-tutorial",
+          "highlight": "Ask Copilot chat about any errors that occur. Next steps Learn how to register Azure Functions-hosted MCP servers on Azure API Center. ... There are two ways to host a remote MCP server in Azure Functions: MCP server option  Description  Best for... MCP extension server  Uses the Azure Functions MCP extension to create custom MCP servers, where the extension trigger lets you define your tool endpoints. ... Consider registering your MCP server in Azure API Center to maintain a private inventory of remote MCP servers that are easily discoverable across your organization. For step-by-step instructions, see Register MCP servers hosted in Azure Functions in Azure API Center. Alternative: Manually configure built-in authentication ... When you've already built your server using the official MCP SDKs and are looking for event-driven, serverless, and scalable hosting in Azure.",
+          "full_content": "",
+          "authors": "nzthiago",
+          "time_published": "2026-08-19T08:00:00Z",
+          "time_last_crawled": "2026-12-10T13:13:20Z",
+          "favicon": ""
+        },
+        {
+          "title": "Remote MCP with Azure Functions (Python) - Code Samples | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/samples/azure-samples/remote-mcp-functions-python/remote-mcp-functions-python/",
+          "highlight": "Remote MCP with Azure Functions (Python) This repo has a collection of samples to help you easily build and deploy a custom remote MCP server to the cloud using Azure Functions. ... the Remote MCP Server using Azure Functions: Samples in this repo Each project README has instructions for running locally, connecting to the MCP server, deploying to the cloud, and more. ... MCP Prompts \u2014 code review checklist, summarize content, generate docs | README | | McpWeatherApp | Weather App \u2014 MCP App demo with interactive UI | README | Next Steps - Learn more about the Azure Functions MCP extension - Learn more about built-in MCP ... You can clone/restore/run on your local machine with debugging, and azd up to have a server in the cloud in a couple minutes. All sample MCP servers are configured with built-in authentication using Microsoft Entra as the identity provider.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-01-06T00:00:00Z",
+          "time_last_crawled": "2026-12-06T19:22:18Z",
+          "favicon": ""
+        },
+        {
+          "title": "Announcing Azure MCP Server 2.0 Stable Release for Self-Hosted Agentic Cloud Automation - Azure SDK Blog",
+          "url": "https://devblogs.microsoft.com/azure-sdk/announcing-azure-mcp-server-2-0-stable-release/",
+          "highlight": "Azure MCP server can now run as a remote MCP server, so you can deploy it exactly where your team builds and operates. What is Azure MCP Server? ... We\u2019re excited to announce the stable release of Azure MCP Server 2.0, a significant milestone for building secure and flexible agentic workflows on Azure. ... Azure MCP Server 2.0 represents a focused set of improvements that make the platform more suitable for shared deployments, stronger governance, and daily engineering workflows. Self-hosted remote MCP server Azure MCP Server 2.0 is designed for remote hosting. ... Azure MCP currently contains 276 MCP tools across 57 Azure services, enabling end-to-end scenarios that span provisioning, deployment, monitoring, and operational diagnostics within AI-assisted experiences. The defining advancement in 2.0 is the self-hosted, remote MCP server support.",
+          "full_content": "",
+          "authors": "Sandeep Sen",
+          "time_published": "2026-04-10T17:16:10Z",
+          "time_last_crawled": "2026-12-11T07:11:05Z",
+          "favicon": "https://devblogs.microsoft.com/azure-sdk/wp-content/themes/devblogs-evo/images/favicon/apple-touch-icon-180.png?ver=1789493481"
+        },
+        {
+          "title": "GitHub - Azure-Samples/remote-mcp-functions: Landing page for Remote MCP Server efforts in Azure Functions with links to all language stack specific repos. \u00b7 GitHub",
+          "url": "https://github.com/Azure-Samples/remote-mcp-functions",
+          "highlight": "This document contains quickstart templates and additional resources to easily build and deploy a custom remote MCP server to the cloud using Azure functions. ... The MCP server is secured by design using keys and HTTPs, and allows more options for OAuth using EasyAuth and/or API Management as well as network isolation using VNET. You get a native Azure Functions experience turning code into MCP servers using the MCPTrigger. ... | Language (Stack) | Repo Location | |---|---| | Python | remote-mcp-functions-python | | TypeScript (Node.js) | remote-mcp-functions-typescript | | JavaScript | remote-mcp-functions-javascript | | C# (.NET) | remote-mcp-functions-dotnet | | Java | remote-mcp-functions-java | *Enhanced with",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-04-03T16:10:34Z",
+          "time_last_crawled": "2026-08-22T08:34:03Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "MCP Registry | Azure MCP Server",
+          "url": "https://github.com/mcp/com.microsoft/azure",
+          "highlight": "The server can be self-hosted on [Azure Container Apps](https://learn.microsoft.com/azure/container-apps/overview). See the remote hosting [azd templates](https://github.com/microsoft/mcp/blob/main/servers/Azure.Mcp.Server/azd-templates/README.md) for deployment options. # Usage  ## Getting Started  1. Open GitHub Copilot in [VS Code](https://code.visualstudio.com/docs/copilot/chat/chat-agent-mode) or [IntelliJ](https://github.blog/changelog/2025-05-19-agent-mode-and-mcp-support-for-copilot-in-jetbrains-eclipse-and-xcode-now-in-public-preview/#agent-mode) and switch to Agent mode. 2.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-10-21T23:24:18Z",
+          "time_last_crawled": "2026-10-22T07:35:16Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - Azure-Samples/remote-mcp-functions: Landing page for Remote MCP Server efforts in Azure Functions with links to all language stack specific repos. \u00b7 GitHub",
+          "url": "https://aka.ms/remote-mcp",
+          "highlight": "| Repo Location | |---|---| | Python | remote-mcp-apim-functions-python | You have the flexibility to host MCP SDK based servers on Azure Functions serverless compute platform. ... This document contains quickstart templates and additional resources to easily build and deploy a custom remote MCP server to the cloud using Azure functions. ... | Language (Stack) | Repo Location | |---|---| | Python | remote-mcp-functions-python | | TypeScript (Node.js) | remote-mcp-functions-typescript | | JavaScript | remote-mcp-functions-javascript | | C# (.NET) | remote-mcp-functions-dotnet | | Java | remote-mcp-functions-java | *Enhanced with APIM Serverless Gateway (+Entra, OAuth) | Language (Stack)",
+          "full_content": "",
+          "authors": "Azure-Samples",
+          "time_published": "2025-04-03T00:00:00Z",
+          "time_last_crawled": "2026-05-03T19:52:01Z",
+          "favicon": ""
+        },
+        {
+          "title": "Build a custom remote MCP server using Azure Functions | Microsoft Learn",
+          "url": "https://learn.microsoft.com/bg-bg/azure/azure-functions/scenario-custom-remote-mcp-server",
+          "highlight": "the Azure Functions Python MCP Server GitHub repository. ... You can view the complete project template in the Azure Functions TypeScript MCP Server GitHub repository. After verifying the MCP server tools locally, you can publish the project to Azure. ... You can view the complete project template in the Azure Functions Java MCP Server GitHub repository. The function code for the MCP server tools is defined in the src/function_app.py file. ... In this quickstart, you create a custom remote Model Context Protocol (MCP) server from a template project by using the Azure Developer CLI (azd). This MCP server uses the Azure Functions MCP server extension to provide tools for AI models, agents, and assistants. ... Connect to your remote MCP server Your MCP server is now running in Azure. The project template includes a remote-mcp-function entry in",
+          "full_content": "",
+          "authors": "ggailey777",
+          "time_published": "2026-05-28T05:20:00Z",
+          "time_last_crawled": "2026-08-26T23:01:51Z",
+          "favicon": ""
+        },
+        {
+          "title": "Host remote MCP servers on Azure Functions",
+          "url": "https://www.youtube.com/watch?v=4Nc0q0mRK1c",
+          "highlight": "Azure Functions provides remote hosting for two flavors of MCP servers - those built with the Functions MCP extension or with the official MCP SDKs. In this week's Azure Friday, Lily talks about how to host the SDK flavor with Scott. ... Learn how to host secure and scalable remote MCP servers on Azure Functions! Hosting MCP servers remotely allows others to access tools in your servers, not just agents running on your local machine. ... {ts:37} I've run a couple of local MCP servers, but then I heard about remote MCP for Azure Functions and I knew I had to talk to you. {ts:47} >> Yep. Um, so that's what we're going to kind of talk to you about today. ... \ud83c\udf2e Chapter Markers: 00:00 - Introduction 02:51 - Server project walk through 06:12 - Server deployment",
+          "full_content": "",
+          "authors": "Microsoft Azure Developers",
+          "time_published": "2025-12-05T00:00:00Z",
+          "time_last_crawled": "2026-07-06T09:49:47Z",
+          "favicon": ""
+        },
+        {
+          "title": "Bring Your Own Remote Python MCP Server to Azure Functions",
+          "url": "https://www.youtube.com/watch?v=PAxBlQ9mFv8",
+          "highlight": "If you\u2019ve already built MCP servers with the MCP SDKs and wished you could host them remotely on a hyperscale, serverless platform, then this video is for you! In this video, you\u2019ll learn how to host bring\u2011your-own remote MCP servers on Azure Functions. ... \ud83d\udd17 Links:  Repo: https://aka.ms/mcp-remote Docs: https://aka.ms/MCP/Auth/DynamicClientRegistration Blog: https://aka.ms/MCP/Blog  \ud83c\udf99\ufe0f Featuring: Pamela Fox (@pamelafox)  Follow us on social: Blog - https://aka.ms/azuredevelopers/blog Twitter - https://aka.ms/azuredevelopers/twitter LinkedIn - https://aka.ms/azuredevelopers/linkedin Twitch -",
+          "full_content": "",
+          "authors": "Microsoft Azure Developers",
+          "time_published": "2025-08-22T19:00:20Z",
+          "time_last_crawled": "2026-08-03T03:34:20Z",
+          "favicon": ""
+        },
+        {
+          "title": "Build a custom remote MCP server using Azure Functions | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/azure-functions/scenario-custom-remote-mcp-server?pivots=programming-language-python",
+          "highlight": "} You can view the complete project template in the Azure Functions TypeScript MCP Server GitHub repository. After verifying the MCP server tools locally, you can publish the project to Azure. ... } } You can view the complete project template in the Azure Functions .NET MCP Server GitHub repository. The function code for the MCP server tools is defined in the src/main/java/com/function/ folder. ... return \"No snippet name provided\" if not snippet: return \"No snippet content provided\" file.set(snippet) logging.info(f\"Saved snippet: {snippet}\") You can view the complete project template in the Azure Functions Python MCP Server GitHub repository. ... In this quickstart, you create a custom remote Model Context Protocol (MCP) server from a template project by using the Azure Developer CLI (azd ).",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-02-23T00:00:00Z",
+          "time_last_crawled": "2026-03-02T00:13:21Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115003135EET4KVCZ7P",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 180,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

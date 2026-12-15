@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "LangChain4j logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "LangChain4j",
+          "url": "http://www.logicbig.com/tutorials/ai-tutorials/lang-chain-4j/images/langChain4j.png",
+          "source_page": "http://www.logicbig.com/tutorials/ai-tutorials/lang-chain-4j.html",
+          "description": "",
+          "width": 315,
+          "height": 290,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/5e6c/5e6c34c3cf15822ee3608a44c80c2924d1be45af8631a0098f73d90b1e77cc15.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "LangChain4j Java integration for LLMs | by Angelo Ferreira | Towards Dev",
+          "url": "https://miro.medium.com/1*4AyYmQm6AKV-5kqxd_sZxQ.png",
+          "source_page": "https://medium.com/towardsdev/langchain4j-java-integration-for-llms-4c13d68810a3",
+          "description": "",
+          "width": 1024,
+          "height": 458,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/117e/117e1a931ffc2cc86f2a37085ac07886efc87ef244996b939d4160d922a6669b.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "Java library for LLM-powered applications and agents | LangChain4j",
+          "url": "https://docs.langchain4j.dev/img/langchain4j-social-card.png",
+          "source_page": "https://docs.langchain4j.dev",
+          "description": "",
+          "width": 1200,
+          "height": 630,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/1d1e/1d1eec5fac578abad247ac481c8a0d8093d14fd6cbcade45cfdf33cd5a839c88.webp?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "202612151317051965PFM2A0G00",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 475,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

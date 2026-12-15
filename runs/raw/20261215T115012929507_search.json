@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "SigNoz Azure OpenAI monitoring official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "SigNoz Azure OpenAI monitoring official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Azure OpenAI Monitoring & Observability with OpenTelemetry | SigNoz Docs",
+          "url": "https://signoz.io/docs/azure-openai-monitoring/",
+          "highlight": "Overview This guide walks you through setting up monitoring and observability for Azure OpenAi API using OpenTelemetry and exporting logs, traces, and metrics to SigNoz. ... View Traces, Logs, and Metrics in SigNoz Your Azure OpenAI commands should now automatically emit traces, logs, and metrics. ... errors of your Azure OpenAI API calls. ... the name of your service - OTEL_EXPORTER_TRACES_ENDPOINT\u2192 SigNoz Cloud trace endpoint with appropriate region:- https://ingest.<region>.signoz.cloud:443/v1/traces - SIGNOZ_INGESTION_KEY\u2192 Your SigNoz ingestion key Step 4: Instrument Azure OpenAI using OpenAIInstrumentation and the configured Tracer Provider const { registerInstrumentations } = require('@opentelemetry/instrumentation') const { OpenAIInstrumentation } = require('@arizeai/openinference-instrumentation-openai')",
+          "full_content": "",
+          "authors": "SigNoz",
+          "time_published": "2026-11-04T00:00:00Z",
+          "time_last_crawled": "2026-12-04T13:34:21Z",
+          "favicon": "https://signoz.io/static/favicons/apple-touch-icon.png"
+        },
+        {
+          "title": "SigNoz \u00b7 GitHub",
+          "url": "https://github.com/SigNoz",
+          "highlight": "Use the SigNoz MCP server to bring telemetry into coding agents, or use Noz inside SigNoz to investigate incidents, tune alerts, and build dashboards with production context. Noz is available only on SigNoz Cloud. Learn more: SigNoz MCP server docs \u00b7 Agent skills docs ... SigNoz is an open-source observability platform built on OpenTelemetry. We\u2019re building an enterprise-grade alternative to fragmented monitoring stacks, with logs, metrics, traces, alerts, and dashboards in one place. ... Fully managed SigNoz with a 30-day free trial, no credit card required, usage-based pricing that starts at $49, and regional data hosting. Enterprise Cloud, BYOC, or Enterprise Self-Hosted with compliance, support, custom retention, RBAC, ingestion controls, data residency, and region selection.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-11T07:25:30Z",
+          "time_last_crawled": "2026-12-12T03:31:45Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "GitHub - SigNoz/signoz: SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distr",
+          "url": "https://github.com/SigNoz/signoz",
+          "highlight": "Use the SigNoz MCP server to bring telemetry into coding agents, or use Noz inside SigNoz to investigate incidents, tune alerts, and build dashboards with production context. Noz is available only on SigNoz Cloud. Learn more: SigNoz MCP server docs \u00b7 Agent skills docs ... SigNoz is an open-source observability platform built on OpenTelemetry. We\u2019re building an enterprise-grade alternative to fragmented monitoring stacks, with logs, metrics, traces, alerts, and dashboards in one place. ... Fully managed SigNoz with a 30-day free trial, no credit card required, usage-based pricing that starts at $49, and regional data hosting. Enterprise Cloud, BYOC, or Enterprise Self-Hosted with compliance, support, custom retention, RBAC, ingestion controls, data residency, and region selection.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-10T04:30:02Z",
+          "time_last_crawled": "2026-12-13T06:02:25Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "SigNoz Cloud | SigNoz Docs",
+          "url": "https://signoz.io/docs/cloud/",
+          "highlight": "- Render - Semantic Kernel - SGLang - SigNoz Ingestion Analysis - SigNoz MCP Server - SLURM - Snowflake - Supabase - Temporal Agents - Temporal.io - Uptime Monitoring - Vercel AI SDK - vLLM ... We have guides to help you migrate your data and dashboards to SigNoz. Infrastructure Monitoring Monitor your infrastructure components with ease. Monitor CPU, memory, disk, and network usage of your VMs and physical hosts. Cluster-level insights with pod, node, and container metrics. Cloud Integrations ... - AWS ElastiCache Redis - AWS RDS - AWS SQS Prometheus - Azure OpenAI API - Baseten - Bun and ElysiaJS - Caddy - Cert-Manager - CI/CD - Claude Code - Claude Agent SDK - ClickHouse - CloudNativePG - Cline - Codex (OpenAI) - Cohere ... Spin up the OpenTelemetry Demo App and send data to SigNoz Cloud in minutes.",
+          "full_content": "",
+          "authors": "SigNoz",
+          "time_published": "2026-08-03T00:00:00Z",
+          "time_last_crawled": "2026-12-12T03:10:36Z",
+          "favicon": "https://signoz.io/static/favicons/apple-touch-icon.png"
+        },
+        {
+          "title": "2026-06-18 - v0.129.0 | SigNoz",
+          "url": "https://signoz.io/changelog/2026-06-18-noz-signozs-ai-teammate-now-available-to-all-cloud-users-df6noereaben2w8ov498srbe/",
+          "highlight": "Changelog Noz: SigNoz's AI Teammate, Now Available to All Cloud Users   Noz is SigNoz's built-in AI teammate, and it's now available to all Cloud users. ... Azure Database Services Support You can now monitor Azure Database services out of the box, including Azure SQL Database, Azure Cosmos DB, Azure Database for PostgreSQL, and Azure Database for MySQL. ... You can open Noz as a side panel alongside your current view from the top right corner of any SigNoz page. Once it has answered your query, it suggests follow-up actions, such as saving the current view, setting up an alert, or creating a dashboard. ... Combined with the VM, App Services, Container Apps, and AKS support added in v0.128.0, Azure-heavy teams can now observe a much broader slice of their infrastructure without additional setup.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-06-18T00:00:00Z",
+          "time_last_crawled": "2026-07-23T12:56:33Z",
+          "favicon": "https://signoz.io/static/favicons/apple-touch-icon.png"
+        },
+        {
+          "title": "2026-05-15 - v0.124.0 | SigNoz",
+          "url": "https://signoz.io/changelog/2026-05-15-more-prominent-ingestion-limit-alerts-ru9wtpb7qx6g11cad8sfihgo/",
+          "highlight": "Azure Monitoring Native support for monitoring Azure workloads including VMs, App Service, AKS, Container Apps, Functions, SQL Database, and Blob Storage. Refer setup guides here. Bug Fixes - Query results with ragged label sets across series now render correctly in scalar table conversions. ... - Continued internal UI consolidation onto the @signozhq/ui design system with icons migrated off lucide-react and Ant Design,LoadingOutlined replaced with the SigNoz loader, and typography aligned to the shared library. ... Changelog v0.124.0May 15, 2026 More prominent ingestion limit alerts Setting an alert on your ingestion limit is now a more visible, one-step action with a sensible default alert name. This makes it easier to catch ingestion spikes before they bite into your billing or quota.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-05-15T00:00:00Z",
+          "time_last_crawled": "2026-05-22T22:11:51Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub Copilot OpenTelemetry Monitoring | SigNoz Docs",
+          "url": "https://signoz.io/docs/github-copilot-monitoring/",
+          "highlight": "\"github.copilot.chat.otel.protocol\": \"http/protobuf\", \"github.copilot.chat.otel.otlpEndpoint\": \"https://ingest.<region>.signoz.cloud:443\", \"github.copilot.chat.otel.serviceName\": \"<service_name>\", \"github.copilot.chat.otel.headers\": { \"signoz-ingestion-key\": \"<your-ingestion-key>\" }, \"github.copilot.chat.otel.captureContent\": false }Verify these values: - <region>: Your SigNoz Cloud region. - <your-ingestion-key>: Your SigNoz ingestion key. - <service_name>: The name Copilot appears under in SigNoz, for example- copilot-chat.",
+          "full_content": "",
+          "authors": "SigNoz",
+          "time_published": "2026-11-27T00:00:00Z",
+          "time_last_crawled": "2026-12-04T13:33:54Z",
+          "favicon": "https://signoz.io/static/favicons/apple-touch-icon.png"
+        },
+        {
+          "title": "Langtrace LLM Monitoring and Observability - Setup Guide | SigNoz Docs",
+          "url": "https://signoz.io/docs/langtrace/",
+          "highlight": "You can get it from OpenAI platform Integrate SigNoz with Langtrace For more information on getting started with Langtrace in your Python environment, refer to the Langtrace Quickstart Guide. For more information on integrating SigNoz with Langtrace, refer to the Langtrace SigNoz Guide. ... - A SigNoz Cloud account with an active ingestion key or Self-Hosted SigNoz instance - Internet access to send telemetry data to SigNoz Cloud - Python 3.10+ with langtrace-python-sdkinstalled - For Python: pipinstalled for managing Python packages - For this example: An OpenAI API key. ... OTEL_EXPORTER_OTLP_ENDPOINT=\"https://ingest.<region>.signoz.cloud:443\" \\ OTEL_EXPORTER_OTLP_HEADERS=\"signoz-ingestion-key=<your-ingestion-key>\" \\",
+          "full_content": "",
+          "authors": "SigNoz",
+          "time_published": "2026-11-04T00:00:00Z",
+          "time_last_crawled": "2026-12-07T09:15:35Z",
+          "favicon": "https://signoz.io/static/favicons/apple-touch-icon.png"
+        },
+        {
+          "title": "Azure One-Click Integrations | SigNoz Docs",
+          "url": "https://signoz.io/docs/integrations/azure/one-click-azure-integrations/",
+          "highlight": "SigNoz deletes the signoz-integration-telemetry stack within ~15 minutes. ... - Update only the version tag in the Image and tag field to the latest version shown in the SigNoz Azure Integration control panel, then save. ... SigNoz One-Click Azure Integration monitors your Azure services without manual setup. Connect your Azure subscription from the SigNoz UI, and SigNoz deploys an agent that provisions Event Hubs, diagnostic settings, and an OpenTelemetry Collector via Azure Deployment Stacks. ... After that, manually delete the signoz-integration stack (~20 minutes to complete): az stack sub delete \\ --name signoz-integration \\ --action-on-unmanage deleteAll \\ --yesRemove-AzSubscriptionDeploymentStack ` -Name \"signoz-integration\" ` -ActionOnUnmanage \"deleteAll\" ` -ForceLimitations - Supported Azure services: Azure CDN FrontDoor, Azure Blob Storage, Azure Virtual Machines, Azure",
+          "full_content": "",
+          "authors": "SigNoz",
+          "time_published": "2026-06-18T00:00:00Z",
+          "time_last_crawled": "2026-08-21T11:47:26Z",
+          "favicon": "https://signoz.io/static/favicons/apple-touch-icon.png"
+        },
+        {
+          "title": "SigNoz",
+          "url": "https://www.linkedin.com/company/signozio",
+          "highlight": "https://lnkd.in/dx4-fk_p \ud83d\udd39 SigNoz \u2014 Not an agent, but the observability platform many of these workflows depend on. github.com/SigNoz/signoz The biggest takeaway? The tools that impressed me most weren't necessarily the smartest. They were the ones that integrated cleanly with existing observability, monitoring, and alerting stacks. ... [2026-08-12] We just shipped SigNoz x Temporal Cloud Metrics, and it's live on Temporal's integrations docs \ud83c\udf89  If your workflows run on Temporal Cloud, you can now bring its OpenMetrics data into SigNoz with an OpenTelemetry Collector. ... The agent read them alongside her. Her take is worth the swipe \ud83d\udc49  40. [2026-07-24] We just crossed 30,000 GitHub stars for SigNoz \ud83d\ude80   When we started, a repo with 30K+ stars felt like a distant dream.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-07T08:27:07Z",
+          "time_last_crawled": "2026-12-07T08:27:17Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115012798UNS1EGPGG7",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 101,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

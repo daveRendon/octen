@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "AI Agents for Beginners official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "AI Agents for Beginners official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "GitHub - microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents \u00b7 GitHub",
+          "url": "https://github.com/microsoft/ai-agents-for-beginners",
+          "highlight": "git clone --filter=blob:none --sparse https://github.com/microsoft/ai-agents-for-beginners.git cd ai-agents-for-beginners git sparse-checkout set --no-cone \"/*\" \"!translations\" \"!translated_images\"This gives you everything you need to complete the course with a much faster download. For additional language options, see Co-op Translator's supported languages. ... Prefer to Clone Locally? This repository includes 50+ language translations which significantly increases the download size. To clone without translations, use sparse checkout: Bash / macOS / Linux: git clone --filter=blob:none --sparse https://github.com/microsoft/ai-agents-for-beginners.git cd",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-07T00:00:00Z",
+          "time_last_crawled": "2026-12-13T00:57:29Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "microsoft/ai-agents-for-beginners | AIMap",
+          "url": "https://aimap.page/en/software/github/r/microsoft--ai-agents-for-beginners/",
+          "highlight": "// Learning & awesome lists microsoft/ai-agents-for-beginners 18 Lessons to Get Started Building AI Agents Official \u00b7 MicrosoftMITActive 01Overview ... microsoft/ML-For-Beginners 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all Learning & awesome lists \u00b7 official\u2605 92.5k datawhalechina/hello-agents \u300a\u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u667a\u80fd\u4f53\u300b\u2014\u2014\u4ece\u96f6\u5f00\u59cb\u7684\u667a\u80fd\u4f53\u539f\u7406\u4e0e\u5b9e\u8df5\u6559\u7a0b Learning & awesome lists\u2605 88.2k FAQ What licence does ai-agents-for-beginners use? MIT, as shown on GitHub. ... microsoft/ai-agents-for-beginners is an official Microsoft repository in our \u201cLearning & awesome lists\u201d category, written mainly in Jupyter Notebook and licensed under MIT. ... Check the LICENSE file in microsoft/ai-agents-for-beginners before commercial use.",
+          "full_content": "",
+          "authors": "Microsoft",
+          "time_published": "2026-11-16T00:00:00Z",
+          "time_last_crawled": "2026-12-04T19:07:07Z",
+          "favicon": "https://aimap.page/apple-touch-icon.png"
+        },
+        {
+          "title": "GitHub - microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents \u00b7 GitHub",
+          "url": "https://aka.ms/ai-agents-beginners",
+          "highlight": "To clone without translations, use sparse checkout:  Bash / macOS / Linux:  git clone --filter=blob:none --sparse https://github.com/microsoft/ai-agents-for-beginners.git cd ai-agents-for-beginners git sparse-checkout set --no-cone '/' '!translations' '!translated_images'  CMD (Windows):  git clone --filter=blob:none --sparse https://github.com/microsoft/ai-agents-for-beginners.git cd ai-agents-for-beginners git sparse-checkout set --no-cone \"/\" \"!translations\" \"!translated_images\"  This gives you everything you need to complete the course with a much faster download.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-08-20T13:21:52Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "GitHub - microsoft/ai-agents-for-beginners at leestott-s360-ai-agents-finding \u00b7 GitHub",
+          "url": "https://github.com/microsoft/ai-agents-for-beginners/tree/leestott-s360-ai-agents-finding",
+          "highlight": "git clone --filter=blob:none --sparse https://github.com/microsoft/ai-agents-for-beginners.git cd ai-agents-for-beginners git sparse-checkout set --no-cone \"/*\" \"!translations\" \"!translated_images\" This gives you everything you need to complete the course with a much faster download. For additional language options, see Co-op Translator's supported languages. \ud83c\udf31 Getting Started ... Prefer to Clone Locally? This repository includes 50+ language translations which significantly increases the download size. To clone without translations, use sparse checkout: Bash / macOS / Linux: git clone --filter=blob:none --sparse https://github.com/microsoft/ai-agents-for-beginners.git cd",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-07T00:00:00Z",
+          "time_last_crawled": "2026-12-13T13:22:37Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "ai-agents-for-beginners GitHub project: Practical agent learning materials...",
+          "url": "https://www.toolai.io/ur/v5/github/microsoft/ai-agents-for-beginners",
+          "highlight": "03 \u00b7 \u0627\u0646\u0633\u0679\u0627\u0644\u06cc\u0634\u0646 \u0627\u0646\u0633\u0679\u0627\u0644\u06cc\u0634\u0646 Requirements depend on the current official documentation. Start with the repository's README and pin a reviewed release before production use. git clone https://github.com/microsoft/ai-agents-for-beginners cd ai-agents-for-beginners Use the project's documented environment manager, model weights and optional accelerators. ... \u0644\u0627\u0626\u0633\u0646\u0633 GitHub metadata reports the repository license as MIT. Review the repository LICENSE and any separate model, dataset, weight or third-party dependency terms before redistribution or commercial use. A missing or NOASSERTION license is not a grant of permission. ... 01 \u00b7 \u062c\u0627\u0626\u0632\u06c1 \u062c\u0627\u0626\u0632\u06c1 02 \u00b7 \u0627\u06c1\u0645 \u062e\u0635\u0648\u0635\u06cc\u0627\u062a \u0627\u06c1\u0645 \u062e\u0635\u0648\u0635\u06cc\u0627\u062a - Official repository maintained by microsoft; the repository description identifies it as practical agent learning materials. - Primary language recorded for this editorial entry: Jupyter Notebook.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-08-18T00:00:00Z",
+          "time_last_crawled": "2026-09-24T05:34:52Z",
+          "favicon": "https://www.toolai.io/favicon.ico"
+        },
+        {
+          "title": "microsoft/ai-agents-for-beginners: Microsoft's Open Source AI Agent Beginner's Tutorial - HelloGitHub",
+          "url": "https://hellogithub.com/en/repository/microsoft/ai-agents-for-beginners",
+          "highlight": "Forks MIT License More This project is a tutorial on AI intelligent agents (AI Agents) crafted by Microsoft specifically for beginners, divided into 10 courses, including detailed instructions, videos, and sample code. ... Repository Details Shared by HelloGitHub Rating 0 ratings Microsoft's Open Source AI Agent Beginner's Tutorial Past 7 days Received 439 stars \u2728 Free\u2022MIT Claim Discuss Collect Share 49.2k Stars No Chinese Jupyter Notebook Language Yes Active 66 Contributors 6 Issues Yes Organization None Latest 2w ... Comments Rating: No comments yet",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2024-11-28T00:00:00Z",
+          "time_last_crawled": "2026-01-22T06:46:47Z",
+          "favicon": ""
+        },
+        {
+          "title": "Forks \u00b7 microsoft/ai-agents-for-beginners \u00b7 GitHub",
+          "url": "https://github.com/microsoft/ai-agents-for-beginners/forks",
+          "highlight": "/ ai-agents-for-beginners - glyphsandgryphs / ai-agents-for-beginners - moonbox3 / ai-agents-for-beginners - Hasibur013 / ai-agents-for-beginners - Traveler-Roy / ai-agents-for-beginners - lekhanleku / ai-agents-for-beginners - CrazyAI9 / ai-agents-for-beginners - JasonHaley / ai-agents-for-beginners - Jason-Dalton / ai-agents-for-beginners - Horisky / ai-agents-for-beginners - saytyarnorngloreia / ai-agents-for-beginners ... anshumanjadiya1102 / ai-agents-for-beginners - siddharth277 / ai-agents-for-beginners - koreyspace / ai-agents-for-beginners - WithModulabs / ai-agents-for-beginners - vikramdotcom / ai-agents-for-beginners -",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-02-17T05:52:28Z",
+          "time_last_crawled": "2026-09-23T19:26:34Z",
+          "favicon": "https://github.githubassets.com/assets/apple-touch-icon-92bd46d04241.png"
+        },
+        {
+          "title": "microsoft/ai-agents-for-beginners \u2014 GitHub trending stats & insights | Trendshift",
+          "url": "https://trendshift.io/repositories/13227",
+          "highlight": "Submit repository Discover trends that matter Daily explore Topics GitHub trending Repositories Developers Repository engagements Insights Stats microsoft/ai-agents-for-beginners \u2014 GitHub trending stats & insights | Trendshift Embed Badge Visit GitHub microsoft/ai-agents-for-beginners # AI agent 12 Lessons to Get Started Building AI Agents Data last synced ... issues GitHub trending history Shows when the repository has appeared on GitHub Trending across any language all language ranking ... with GitHub 1 day ago Jupyter Notebook 56.7k 19.6k 73 contributors last commit 5 days ago last user commit 5 days ago MIT License website created over 1 year ago Repository activities repository's daily and monthly activities across stars, forks, merged PRs, issues, and closed",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-04-15T12:55:14Z",
+          "time_last_crawled": "2026-04-16T22:07:10Z",
+          "favicon": ""
+        },
+        {
+          "title": "microsoft/ai-agents-for-beginners | Repositories | There's An AI For That",
+          "url": "https://theresanaiforthat.com/company/microsoft/repository/ai-agents-for-beginners/",
+          "highlight": "microsoft / ai-agents-for-beginners 12 Lessons to Get Started Building AI Agents README AI Agents for Beginners - A Course A course teaching everything you need to know to start building AI Agents \ud83c\udf10 Multi-Language Support Supported via GitHub Action (Automated & Always Up-to-Date) Arabic | ... To clone without translations, use sparse checkout: Bash / macOS / Linux: git clone --filter=blob:none --sparse https://github.com/microsoft/ai-agents-for-beginners.git cd ai-agents-for-beginners git sparse-checkout set --no-cone '/*' '!translations' '!translated_images' CMD (Windows): git clone --filter=blob:none --sparse",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-01-01T00:00:00Z",
+          "time_last_crawled": "2026-03-12T19:23:48Z",
+          "favicon": ""
+        },
+        {
+          "title": "10 GitHub Repositories for Mastering Agents and MCPs - KDnuggets",
+          "url": "https://www.kdnuggets.com/10-github-repositories-for-mastering-agents-and-mcps",
+          "highlight": "Whether you are a beginner or brushing up on the basics, you will find valuable guides and links. 2. Microsoft's AI Agents for Beginners Repo: microsoft/ai-agents-for-beginners Get hands-on with 11 lessons designed to help you build your first AI agents. ... 10 GitHub Repositories for Mastering Agents and MCPs 1. Learn AI and LLMs from Scratch Repo: ashishps1/learn-ai-engineering This repository provides a structured path to understanding AI and large language models (LLMs) from the ground up, using only free resources. ... 10 GitHub Repositories for Mastering Agents and MCPs Learn how to build your own agentic AI application with free tutorials, guides, courses, projects, example code, research papers, and more. Image by Author | ChatGPT Introduction",
+          "full_content": "",
+          "authors": "https://www.facebook.com/kdnuggets",
+          "time_published": "2025-07-07T00:00:00Z",
+          "time_last_crawled": "2026-12-13T02:12:39Z",
+          "favicon": "https://www.kdnuggets.com/wp-content/themes/kdn17/images/favicon.ico"
+        }
+      ]
+    },
+    "request_id": "202612151150064302282MIM63M",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 99,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Microsoft Foundry SDK logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Microsoft Foundry | Microsoft Azure",
+          "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/RF-MicrosoftFoundry-Grok-posterimage?scl=1",
+          "source_page": "https://azure.microsoft.com/en-us/products/ai-foundry",
+          "description": "",
+          "width": 1920,
+          "height": 1080,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/images/azure.microsoft.com/be097c657c4cc104c272dadfb2a1f4aa.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "Getting Started With The Microsoft Foundry SDK",
+          "url": "https://i.ytimg.com/vi/ntaQSONMZpU/sddefault.jpg",
+          "source_page": "https://www.youtube.com/watch?v=ntaQSONMZpU",
+          "description": "",
+          "width": 640,
+          "height": 480,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/12e5/12e5f0d23b5dc2411db07222dac324949c1f6f9fce569b03459d06a5507da2c2.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "Microsoft Foundry Agent Service is Now GA: Everything You Need to Know |  Code To Cloud",
+          "url": "https://codetocloud.io/images/blog/azure-foundry-blueprints/hero.jpg",
+          "source_page": "https://codetocloud.io/blog/foundry-agent-service-ga/",
+          "description": "",
+          "width": 1200,
+          "height": 525,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/f244/f2445677eb3132e308ff377af3a46cbd5b1e9e1209ab4f29ac5465ef7eafa7d7.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131656475NVFFDSDZWN",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 397,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

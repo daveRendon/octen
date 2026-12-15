@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Microsoft Copilot Studio official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Microsoft Copilot Studio official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Get access to Copilot Studio - Microsoft Copilot Studio | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions",
+          "highlight": "Copilot Studio is available in the US Government Community Cloud (GCC) plan. First, sign up for Copilot Studio. For more information and to request assistance, visit the Microsoft Copilot Studio Community. Prerequisites ... This article provides information about Copilot Studio licensing and the free trial. Important - For the most complete and up-to-date Copilot Studio licensing and billing information, refer to the Microsoft Copilot Studio Licensing Guide. ... - For the most complete and up-to-date Copilot Credits licensing and billing information, refer to the Copilot Credits Guide. - Forecast your agent's Copilot Credits volume using the Microsoft Copilot Studio agent usage estimator. ... For more information, see Assign licenses and manage access to Copilot Studio. Copilot Studio for Microsoft Teams plan The Copilot Studio for Teams plan, part of select Microsoft 365 subscriptions, lets you build",
+          "full_content": "",
+          "authors": "mainguy70",
+          "time_published": "2026-10-27T19:04:00Z",
+          "time_last_crawled": "2026-12-11T22:11:34Z",
+          "favicon": ""
+        },
+        {
+          "title": "MCP Registry | Copilot Studio \u00b7 GitHub",
+          "url": "https://github.com/mcp/com.microsoft/copilot-studio",
+          "highlight": "The server itself is published and installed from the npm package @microsoft/copilot-studio-mcp. It's also discoverable through the GitHub MCP Registry and the official MCP Registry. Your client launches this package with npx. ... Copilot Studio By microsoft\u00b717 A single entry point for working across the Copilot Studio agent and automation lifecycle. Copilot Studio MCP Microsoft Copilot Studio MCP brings Copilot Studio tools into Model Context Protocol (MCP)-compatible CLIs, developer tools, and agentic interfaces. ... Prerequisites - Node.js 22.18 or later (Node.js 24 LTS recommended) - A working MCP-compatible client: GitHub Copilot CLI, Visual Studio Code, or  another MCP-compatible host - A Microsoft work account with access to a Copilot Studio environment Install Configure your client to launch the package with: npx -y",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-10-19T16:27:14Z",
+          "time_last_crawled": "2026-11-19T01:25:17Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Copilot Studio | Tarification du paiement \u00e0 l\u2019utilisation",
+          "url": "https://azure.microsoft.com/fr-ca/pricing/details/copilot-studio/",
+          "highlight": "-              Suivez le blog Microsoft Copilot Studio pour conna\u00eetre les annonces et mises \u00e0 jour concernant les produits. ... Calculatrice de prix Estimez vos co\u00fbts mensuels pour l\u2019utilisation des diff\u00e9rentes combinaisons de produits Azure. Documentation Consulter les didacticiels et vid\u00e9os techniques, et d\u2019autres ressources Microsoft Copilot Studio. T\u00e9l\u00e9charger Guide de licences de Microsoft Copilot Studio. ... Discuter avec un sp\u00e9cialiste des ventesD\u00e9couvrez les modalit\u00e9s d'achat Achetez des services Azure via le site web Azure, un repr\u00e9sentant Azure ou un partenaire Azure. Explorez vos optionsRessources suppl\u00e9mentaires Microsoft Copilot Studio En savoir plus sur les fonctionnalit\u00e9s et capacit\u00e9s Microsoft Copilot Studio. ... Forum Aux Questions -              Microsoft Copilot Studio est factur\u00e9 en tant que service de Paiement \u00e0 l\u2019utilisation. Le Paiement \u00e0 l\u2019utilisation vous permet de payer les ressources que vous consommez, ce qui le rend flexible pour les charges de travail variables.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-04T08:42:35Z",
+          "favicon": "https://azure.microsoft.com/cdn-classic/cvt-84e41f55fd2ba8ec81af83a067a2e21bf8b6834feee59c1fcf7e34936d29c024/images/icon/apple-touch/57x57.png"
+        },
+        {
+          "title": "Released Versions Microsoft Copilot Studio - Release Notes | Microsoft Learn",
+          "url": "https://learn.microsoft.com/pt-br/power-platform/released-versions/copilotstudio",
+          "highlight": "You can find additional documentation at following pages: Latest version availability Microsoft Copilot Studio versions are not available in all regions at once. Instead, each version is made available incrementally in different regions of the world. ... | United States | 2026.6.1 | 26.06.07-10 | | US Government (GCC) | 2026.6.1 | 26.06.07-10 | All Microsoft Copilot Studio Platform versions | Version | First available | Worldwide availability | |---|---|---| | 2026.6.3 | June 30, 2026 | - | | 2026.6.2 | ... 18, 2026 | All Microsoft Copilot Studio UX versions | Version | First available | Worldwide availability | |---|---|---| |",
+          "full_content": "",
+          "authors": "smfpride",
+          "time_published": "",
+          "time_last_crawled": "2026-08-11T15:18:59Z",
+          "favicon": ""
+        },
+        {
+          "title": "Microsoft 365 Copilot Plans and Pricing\u2014AI for Business | Microsoft 365",
+          "url": "https://www.microsoft.com/en-my/microsoft-365-copilot/pricing",
+          "highlight": "creation using Agent Builder and Copilot Studio (Copilot Chat or Standard harness) App Builder and Workflows agents Available via Frontier program, pricing final upon GA. ... Individual plans Business plans Enterprise plans Copilot Studio plans    Microsoft 365 Copilot plans for business  Select a plan to help seamlessly increase productivity and value across your business. ... Grounding Web data, referenced files, uploaded files Use Copilot connectors for external data sources Work IQ Models Latest OpenAI models: GPT-5.X Model Choice Microsoft 365 Copilot App Chat Copilot Cowork Search Notebooks Create Memory and personalization Voice on mobile, desktop, and web Copilot Mode in ... Microsoft 365 Copilot Chat is a web-grounded AI assistant available, at no additional cost, with eligible Microsoft 365 plans. It also includes Copilot in Outlook and the Microsoft 365 Copilot app.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-10-10T13:11:10Z",
+          "favicon": "https://www.microsoft.com/favicon.ico?v2"
+        },
+        {
+          "title": "Overview of the Microsoft Copilot Studio extension for Microsoft Visual Studio Code - Microsoft Copilot Studio | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/visual-studio-code-extension-overview",
+          "highlight": "The Microsoft Copilot Studio extension for Microsoft Visual Studio Code enhances your development workflow in Copilot Studio by bringing enterprise agent authoring capabilities directly into the code editor. This extension bridges the gap between cloud-based Copilot Studio and local development. ... Challenge: You want to use AI to work with Copilot Studio agents and rapidly iterate Solution: Use Visual Studio Code with GitHub Copilot, Claude Code, or your favorite agent to create and update Copilot Studio agent definition components. Getting Started Ready to begin? ... - Clone agents from Copilot Studio to your local machine, and gain access to the Copilot Studio agent definition directly on your machine ... Challenge: Building complex agents with dozens of topics and tools through the Copilot Studio web UI can take time navigating back and forth.",
+          "full_content": "",
+          "authors": "scritchley",
+          "time_published": "2026-08-03T14:59:00Z",
+          "time_last_crawled": "2026-12-10T22:11:39Z",
+          "favicon": ""
+        },
+        {
+          "title": "Copilot Studio | \u5f93\u91cf\u8ab2\u91d1\u5236\u306e\u4fa1\u683c",
+          "url": "https://azure.microsoft.com/ja-jp/pricing/details/copilot-studio/",
+          "highlight": "\u3088\u304f\u5bc4\u305b\u3089\u308c\u308b\u8cea\u554f -              Microsoft Copilot Studio \u306f\u5f93\u91cf\u8ab2\u91d1\u5236\u30b5\u30fc\u30d3\u30b9\u3068\u3057\u3066\u63d0\u4f9b\u3055\u308c\u3066\u3044\u307e\u3059\u3002\u5f93\u91cf\u8ab2\u91d1\u5236\u3067\u306f\u3001\u6d88\u8cbb\u3057\u305f\u30ea\u30bd\u30fc\u30b9\u306b\u5bfe\u3057\u3066\u652f\u6255\u3046\u3053\u3068\u304c\u3067\u304d\u308b\u305f\u3081\u3001\u5909\u52d5\u3059\u308b\u30ef\u30fc\u30af\u30ed\u30fc\u30c9\u306b\u67d4\u8edf\u306b\u5bfe\u5fdc\u3067\u304d\u307e\u3059\u3002\u6d88\u8cbb\u306e\u5358\u4f4d\u306f \"Copilot \u30af\u30ec\u30b8\u30c3\u30c8\" \u3067\u3042\u308a\u3001\u6d88\u8cbb\u3055\u308c\u308b Copilot \u30af\u30ec\u30b8\u30c3\u30c8\u306e\u6570\u306f\u3001\u69cb\u7bc9\u3055\u308c\u305f\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u7a2e\u985e\u3001\u305d\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u304c\u5229\u7528\u3059\u308b\u30ca\u30ec\u30c3\u30b8 \u30bd\u30fc\u30b9\u3001\u306a\u3089\u3073\u306b\u30d7\u30ed\u30f3\u30d7\u30c8\u3078\u306e\u5fdc\u7b54\u3068\u3057\u3066\u751f\u6210\u3055\u308c\u308b\u56de\u7b54\u307e\u305f\u306f\u30a2\u30af\u30b7\u30e7\u30f3\u306e\u8907\u96d1\u3055\u306b\u4f9d\u5b58\u3057\u307e\u3059\u3002 -              \u88fd\u54c1\u306e\u304a\u77e5\u3089\u305b\u3068\u66f4\u65b0\u30d7\u30ed\u30b0\u30e9\u30e0\u306b\u3064\u3044\u3066\u306f\u3001\u300cMicrosoft Copilot Studio \u30d6\u30ed\u30b0\u300d\u3092\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002 -              Copilot Studio \u306f\u3001\u4e2d\u56fd\u8a9e",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-02T17:16:31Z",
+          "favicon": "https://azure.microsoft.com/cdn-classic/cvt-84e41f55fd2ba8ec81af83a067a2e21bf8b6834feee59c1fcf7e34936d29c024/images/icon/apple-touch/57x57.png"
+        },
+        {
+          "title": "Microsoft Copilot Studio Resources",
+          "url": "https://aka.ms/CopilotStudio/resources",
+          "highlight": "| roadmap - What's new in Copilot Studio \u2014 latest Learn roundup covering the GitHub Copilot harness, Microsoft IQ, reusable skills, memory, Windows 365 for Agents, condition groups, agent delegation, Foundry IQ, and model selection - What's new in the Copilot Studio guidance hub \u2014 ... modules on Learn | Agent in a Day - YouTube channels \u2014 Microsoft Copilot Studio | Copilot Studio tutorials | Copilot Studio Dude (Dewain Robinson) | DamoBird365 | Power CAT Live - Latest news \u2014 blog - Latest features \u2014 What's new in Copilot Studio ... Get informed - Copilot Studio \u2014 product information - What's new in Copilot Studio \u2014 official Learn release notes and monthly feature summaries Learn - Sign up for a trial - Create your first agent - Try the demo - Browse product documentation \u2014 Copilot",
+          "full_content": "",
+          "authors": "Robert Standefer",
+          "time_published": "2026-03-13T00:00:00Z",
+          "time_last_crawled": "2026-08-20T20:28:39Z",
+          "favicon": "https://aka.ms/CopilotStudio/favicon.ico"
+        },
+        {
+          "title": "GitHub - microsoft/skills-for-copilot-studio: A skill for AI-coding tools to build and edit Microsoft Copilot Studio agents as YAML \u2014 with schema validation, templates, and AI-powered skills. Suited f",
+          "url": "https://github.com/microsoft/skills-for-copilot-studio",
+          "highlight": "See the New Microsoft Copilot Studio Plugin. - Claude Code, GitHub Copilot CLI, or VS Code - Node.js 18+ - VS Code with the Copilot Studio Extension (required for push/pull/clone operations) /plugin marketplace add microsoft/skills-for-copilot-studio ... /plugin install copilot-studio@skills-for-copilot-studioSearch for Skills for Copilot Studio in the VS Code Extensions using the @agentPlugins filter to view and click Install. git clone https://github.com/microsoft/skills-for-copilot-studio.git # Load for a single session claude --plugin-dir /path/to/skills-for-copilot-studio # Or install persistently (user-wide) claude plugin install /path/to/skills-for-copilot-studio --scope user",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-05-13T05:34:00Z",
+          "time_last_crawled": "2026-12-13T01:37:49Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Install the Microsoft Copilot Studio extension for Microsoft Visual Studio Code - Microsoft Copilot Studio | Microsoft Learn",
+          "url": "https://learn.microsoft.com/sk-sk/microsoft-copilot-studio/visual-studio-code-extension-install-configure",
+          "highlight": "The Extensions pane opens in Visual Studio Code. - In the search bar, enter \"Copilot Studio.\" Look for the official Copilot Studio extension in the results list. ... (x64 architecture) - Visual Studio Code: Version 1.80 or later (latest stable version recommended) - Internet connection: Required for installation and authentication Account requirements - Microsoft account: Active Microsoft account with Copilot Studio license or access - Copilot Studio license: Appropriate license assigned to your ... Next steps After installing the extension and authenticating with Copilot Studio, you're ready to: ... Prerequisites Before installing the Microsoft Copilot Studio extension for Microsoft Visual Studio Code, make sure you meet the following requirements: System requirements - Operating system: - Windows (x64 architecture) - Windows 10 version 1809 or later - Windows 11 (any version) - macOS - Windows",
+          "full_content": "",
+          "authors": "scritchley",
+          "time_published": "2026-08-03T14:59:00Z",
+          "time_last_crawled": "2026-09-29T14:31:22Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115005744Y6EUZJJLUO",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 138,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

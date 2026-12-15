@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Datadog LLM Observability logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "GitHub - DataDog/llm-observability: Learn by example how to instrument Datadog's LLM Observability product \u00b7 GitHub",
+          "url": "https://opengraph.githubassets.com/b22c73b57ca8e0e20aa647a5eac9fabbc7fe6be9034e8fa9602653647e7068de/DataDog/llm-observability",
+          "source_page": "https://github.com/DataDog/llm-observability",
+          "description": "",
+          "width": 1200,
+          "height": 600,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/68b6/68b6875bb2e1e6fd5c785cdefe178f4019e7c69fe1217bd308a6f46b50f68609.webp?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Agent Observability | LLM Observability | Datadog",
+          "url": "https://web-assets.dd-static.net/42588/1779225946-social-card-generic.png",
+          "source_page": "https://www.datadoghq.com/products/ai/agent-observability/",
+          "description": "",
+          "width": 2500,
+          "height": 1313,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/9f6c/9f6cb346765be6f2df8a11cb64017ad4ef4b15c0f9fcf26b8eb9b7ec0bf58c73.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Datadog Developers (@datadogdevs) / X",
+          "url": "https://pbs.twimg.com/profile_images/2044155582861488128/sAtujwEZ_400x400.jpg",
+          "source_page": "https://x.com/datadogdevs",
+          "description": "",
+          "width": 400,
+          "height": 400,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/30f9/30f948412515b7c9b0049aaf7a8a35b1385cc7b001557a546920359550890ffa.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131710366E7CAD771Y5",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 266,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

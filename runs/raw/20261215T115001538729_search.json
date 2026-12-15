@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Azure MCP Server official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Azure MCP Server official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "MCP Registry | Azure MCP Server",
+          "url": "https://github.com/mcp/com.microsoft/azure",
+          "highlight": "## Prerequisites  1. **GitHub Copilot CLI** - Install from [GitHub Copilot CLI](https://docs.github.com/en/copilot/github-copilot-in-the-cli) 2. **Azure MCP Server** - Available via npm: `@azure/mcp` 3. **Azure CLI** - Authenticated via `az login` 4. ... Check out the [documentation](https://learn.microsoft.com/azure/developer/azure-mcp-server/) and review the [troubleshooting guide](https://github.com/microsoft/mcp/blob/main/servers/Azure.Mcp.Server/TROUBLESHOOTING.md) for commonly asked questions 5. We're building this in the open.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-10-21T23:24:18Z",
+          "time_last_crawled": "2026-10-22T07:35:16Z",
+          "favicon": ""
+        },
+        {
+          "title": "mcp/servers/Azure.Mcp.Server at main \u00b7 microsoft/mcp \u00b7 GitHub",
+          "url": "https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server",
+          "highlight": "\u2728 The Azure MCP Server supercharges your agents with Azure context. ... - GitHub Copilot CLI - Install from GitHub Copilot CLI - Azure MCP Server - Available via npm: @azure/mcp - Azure CLI - Authenticated via az login - Valid GitHub Copilot subscription # Option 1: Use npx (downloads on demand) npx -y @azure/mcp@latest server start ... MCPB installation instructions Download the .mcpb file for your platform/architecture from Assets section of the latest release in our GitHub Releases page: | Windows | macOS | Linux | | |---|---|---|---| | x64 | Azure.Mcp.Server-win-x64.mcpb | Azure.Mcp.Server-osx-x64.mcpb |",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-04-09T04:12:30Z",
+          "time_last_crawled": "2026-11-11T01:20:48Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "What Is the Azure MCP Server? - Azure MCP Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview",
+          "highlight": "To use Azure MCP Server, you need: An MCP-compatible client and the account or subscription required by that client. A GitHub Copilot subscription is required for GitHub Copilot-based integrations, not for other assistants. ... MCP support : The Azure MCP Server implements the Model Context Protocol, so you can connect it to clients such as GitHub Copilot agent mode, Claude Code, and Google Antigravity. ... AI agents and other types of clients use these tools to interact with Azure resources. How-to guides You can find step-by-step instructions for common tasks, including: Connect GitHub Copilot cloud agent to Azure MCP Server Deploy a self-hosted Azure MCP Server (Microsoft Foundry) ... The most common scenario is connecting to the Azure MCP Server from an existing client, such as GitHub Copilot agent mode in Visual Studio Code or Visual Studio 2026, or a custom intelligent app.",
+          "full_content": "",
+          "authors": "sandeep-sen",
+          "time_published": "2026-12-08T00:05:00Z",
+          "time_last_crawled": "2026-12-15T06:40:00Z",
+          "favicon": ""
+        },
+        {
+          "title": "GitHub - Azure/azure-mcp: The Azure MCP Server, bringing the power of Azure to your agents. \u00b7 GitHub",
+          "url": "https://github.com/Azure/azure-mcp",
+          "highlight": "https://github.com/microsoft/mcp/blob/main/servers/Azure.Mcp.Server/README.md ... This repository is archived as of August 25, 2025. Going forward, the Azure MCP team is using https://github.com/microsoft/mcp to develop the code and issues formerly in this repository. Please see the following for more context:",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-04-16T06:54:00Z",
+          "time_last_crawled": "2026-12-12T03:00:15Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Get Started with the Azure MCP Server - Azure MCP Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/get-started",
+          "highlight": "Use it to manage Azure resources through natural language conversations, build automation scripts, or integrate Azure operations into your applications. Explore and contribute to the Azure MCP Server on GitHub. ... Get started with the Azure MCP Server  The Azure MCP Server enables AI-powered development tools to interact with Azure cloud services through the Model Context Protocol (MCP). ... Learn how to get started:  GitHub Copilot CLI GitHub Copilot SDK GitHub Copilot cloud agent Use a Docker container  For easy deployment and isolation, you can run the Azure MCP server as a Docker container. ... Learn how to get started:  Cline Cursor Google Antigravity IntelliJ Visual Studio Visual Studio Code Windsurf Use GitHub Copilot tools  Connect to Azure MCP Server using other tools and services, such as GitHub Copilot cloud agent and Docker.",
+          "full_content": "",
+          "authors": "sandeep-sen",
+          "time_published": "2026-06-29T23:04:00Z",
+          "time_last_crawled": "2026-12-04T06:11:24Z",
+          "favicon": ""
+        },
+        {
+          "title": "Get Started Using the Azure MCP Server with Visual Studio Code - Azure MCP Server | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/get-started/tools/visual-studio-code",
+          "highlight": "Get started with the Azure MCP Server using Visual Studio Code ... Refresh the tools list to see Azure MCP Server as an available option: Tip For an optimal Azure MCP Server experience, install GitHub Copilot for Azure , which includes and uses the Azure MCP Server extension. ... Run prompts to test Azure MCP Server operations and interact with Azure resources Prerequisites An Azure account with an active subscription Visual Studio Code GitHub Copilot Visual Studio Code extension Install the Azure MCP Server ... In this article, you learn how to complete the following tasks: Install and authenticate to the Azure MCP Server Connect to Azure MCP Server using GitHub Copilot agent mode in Visual Studio Code ... Contributor - General resource management across your subscription. Reader - Read-only access to Azure resources. Use prompts to test the Azure MCP Server Open GitHub Copilot and select Agent Mode.",
+          "full_content": "",
+          "authors": "sandeep-sen",
+          "time_published": "2026-02-27T08:00:00Z",
+          "time_last_crawled": "2026-12-08T22:12:37Z",
+          "favicon": ""
+        },
+        {
+          "title": "mcp/servers/Azure.Mcp.Server at main \u00b7 microsoft/mcp \u00b7 GitHub",
+          "url": "https://aka.ms/azmcp",
+          "highlight": "\u2728 The Azure MCP Server supercharges your agents with Azure context. ... - GitHub Copilot CLI - Install from GitHub Copilot CLI - Azure MCP Server - Available via npm: @azure/mcp - Azure CLI - Authenticated via az login - Valid GitHub Copilot subscription # Option 1: Use npx (downloads on demand) npx -y @azure/mcp@latest server start ... MCPB installation instructions Download the .mcpb file for your platform/architecture from Assets section of the latest release in our GitHub Releases page: | Windows | macOS | Linux | | |---|---|---|---| | x64 | Azure.Mcp.Server-win-x64.mcpb | Azure.Mcp.Server-osx-x64.mcpb |",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-07-23T00:41:08Z",
+          "favicon": "https://github.com/fluidicon.png"
+        },
+        {
+          "title": "Azure MCP Server - Visual Studio Marketplace",
+          "url": "https://aka.ms/azmcp/download/vscode",
+          "highlight": "What can you do with the Azure MCP Server? \u2728 The Azure MCP Server supercharges your agents with Azure context. ... Azure MCP Server can be used alone or with the GitHub Copilot for Azure extension in VS Code. Table of Contents  Overview  Local Setup  Remote Setup  Usage  Getting Started  Sovereign Cloud Support  What can you do with the Azure MCP Server? ... Azure MCP Server Extension for Visual Studio Code  All Azure MCP tools in a single server. The Azure MCP Server implements the MCP specification to create a seamless connection between AI agents and Azure services. ... Your feedback is much appreciated, and will help us shape the future of the Azure MCP server. \ud83d\udc49 Open an issue  in the public GitHub repository \u2014 we\u2019d love to hear from you! ... (Step 2) You\u2019re all set! Azure MCP Server is now ready to help you work smarter with Azure resources in VS Code.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-08-17T05:20:46Z",
+          "favicon": ""
+        },
+        {
+          "title": "Get started with the Azure MCP Server - Azure MCP Server",
+          "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/get-started?tabs=one-click%2Cazure-cli&pivots=mcp-github-copilot",
+          "highlight": "Connect to Azure MCP Server using various tools, languages, and frameworks. Use it to manage Azure resources through natural language conversations, build automation scripts, or integrate Azure operations into your applications. Explore and contribute to the Azure MCP Server on GitHub. ... Python Get started with Azure MCP Server and Python to enhance your apps and workflows. - Use Python MCP client libraries to connect directly to Azure MCP Server. - Build automation scripts that manage Azure resources. ... Connect using code editors and tools Azure MCP Server works with AI-powered code editors and tools that support the Model Context Protocol. ... The Azure MCP Server enables AI-powered development tools to interact with Azure cloud services through the Model Context Protocol (MCP). It provides a unified way to manage Azure resources, deploy applications, and query cloud services directly from your development environment.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2025-10-28T00:00:00Z",
+          "time_last_crawled": "2025-11-17T04:43:11Z",
+          "favicon": ""
+        },
+        {
+          "title": "msmcp-azure \u00b7 PyPI",
+          "url": "https://pypi.org/project/msmcp-azure/2.0.0b14/",
+          "highlight": "GitHub Copilot CLI setup instructions Add Azure MCP Server - In a Copilot CLI session, run /mcp add to open the MCP server configuration form. ... { \"mcpServers\": { \"Azure MCP Server\": { \"command\": \"docker\", \"args\": [ \"run\", \"-i\", \"--rm\", \"--env-file\", \"/full/path/to/.env\", \"mcr.microsoft.com/azure-sdk/azure-mcp:latest\" ] } } } To use Azure Entra ID, review the troubleshooting guide. GitHub Copilot CLI Configuration GitHub Copilot CLI supports MCP servers via the /mcp command. ... The Azure MCP Server implements the MCP specification to create a seamless connection between AI agents and Azure services. Azure MCP Server can be used alone or with the GitHub Copilot for Azure extension in VS Code.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-01-28T00:44:07Z",
+          "time_last_crawled": "2026-03-26T22:37:46Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115001411FCK6HZTVL3",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 99,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

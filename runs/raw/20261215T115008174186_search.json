@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "LangChain Azure AI Search integration official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "LangChain Azure AI Search integration official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "Azure AI Search integration - Docs by LangChain",
+          "url": "https://docs.langchain.com/oss/python/integrations/vectorstores/azuresearch",
+          "highlight": "The AzureSearch vector store ships in the langchain-azure-ai package, which installs the Azure AI Search SDK (azure-search-documents) and azure-identity as dependencies. Install the package Import required libraries OpenAIEmbeddings is assumed, but if you\u2019re using Azure OpenAI, import AzureOpenAIEmbeddings instead. Configure OpenAI settings ... Here\u2019s another custom schema that includes a scoring profile definition. A scoring profile is used for relevance tuning of nonvector content, which is helpful in hybrid search scenarios.API reference For allAzureSearch features and configurations, see the langchain-azure-ai API reference. ... When you complete this step, you should have an empty search index on your Azure AI Search resource. The integration module provides a default schema. Create vector store instance",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-12T15:11:57Z",
+          "favicon": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/apple-touch-icon.png"
+        },
+        {
+          "title": "Azure AI search integration - Docs by LangChain",
+          "url": "https://docs.langchain.com/oss/python/integrations/retrievers/azure_ai_search",
+          "highlight": "Integration details Setup To use this module, you need:- An Azure AI Search service. You can create one for free if you sign up for the Azure trial. A free service has lower quotas, but it\u2019s sufficient for running the code in this notebook. ... This example assumes Azure OpenAI with a deployment of text-embedding-ada-002. Because this step creates an index, be sure to use an admin API key for your search service.langchain-vector-demo . This will create a new vector store associated with that index name. state_of_the_union.txt file. ... It\u2019s based on the BaseRetriever class and it targets the 2023-11-01 stable REST API version of Azure AI Search, which means it supports vector indexing and queries. This guide will help you get started with the Azure AI Search retriever.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-03-03T00:00:00Z",
+          "time_last_crawled": "2026-03-15T21:59:24Z",
+          "favicon": ""
+        },
+        {
+          "title": "Get started with LangChain and LangGraph with Foundry - Microsoft Foundry | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain",
+          "highlight": "Vector stores  langchain_azure_ai.vectorstores  Use Foundry IQ (Azure AI Search) and Cosmos DB vector integrations. Retrievers  langchain_azure_ai.retrievers  Run retrieval over Azure-backed indexes and stores. Chat history stores  langchain_azure_ai.chat_history  Persist and replay chat history across sessions. Use memory-powered histories to retrieve consolidated past chat history. ... pip install -U \"langchain-azure-ai[opentelemetry]\" pip install -U \"langchain-azure-ai[hosting]\" Use [tools] if your app uses tools from the namespace langchain_azure_ai.tools.* , like Document Intelligence. Use [opentelemetry] if you want tracing integration via OpenTelemetry. Use [hosting] to host LangGraph agents on Foundry Agent Service. ... Decision models  langchain_azure_ai.decisions  Classify structured state with Microsoft Decision and Azure OpenAI Decisions models.",
+          "full_content": "",
+          "authors": "qubitron",
+          "time_published": "2026-12-12T18:07:00Z",
+          "time_last_crawled": "2026-12-13T14:13:00Z",
+          "favicon": ""
+        },
+        {
+          "title": "langchain \u00b7 PyPI",
+          "url": "https://pypi.org/project/langchain/",
+          "highlight": "# langchain 1.7.0 Latest version: 1.7.0 Released: 2026-12-15 Summary: Building applications with LLMs through composability pip install: langchain Requires Python: <4.0.0,>=3.11.0 License: MIT ## Project links - Changelog: https://github.com/langchain-ai/langchain/releases?q=tag%3A%22langchain%3D%3D1%22 - Documentation: https://reference.langchain.com/python/langchain/langchain/ - Homepage: https://docs.langchain.com/ - Issues: https://github.com/langchain-ai/langchain/issues - Reddit: https://www.reddit.com/r/LangChain/ - Repository: https://github.com/langchain-ai/langchain",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-15T00:00:00Z",
+          "time_last_crawled": "2026-12-15T04:59:57Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure AI Search | \ud83e\udd9c\ufe0f\ud83d\udd17 LangChain",
+          "url": "https://python.langchain.com/v0.1/docs/integrations/vectorstores/azuresearch/",
+          "highlight": "the embeddings from above index_name: str = \"langchain-vector-demo\" vector_store: AzureSearch = AzureSearch( azure_search_endpoint=vector_store_address, azure_search_key=vector_store_password, index_name=index_name, embedding_function=embeddings.embed_query, ) Insert text and embeddings into vector store This step loads, chunks, and vectorizes the sample document, and then indexes the content into a search index on Azure AI ... OPENAI ENDPOINT\" azure_openai_api_key: str = \"PLACEHOLDER FOR YOUR AZURE OPENAI KEY\" azure_openai_api_version: str = \"2023-05-15\" azure_deployment: str = \"text-embedding-ada-002\" Configure vector store settings You need an Azure subscription and Azure AI Search service to use this vector store integration.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2024-01-24T00:00:00Z",
+          "time_last_crawled": "2024-11-07T20:35:28Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure AI Search | \ud83e\udd9c\ufe0f\ud83d\udd17 LangChain",
+          "url": "https://python.langchain.com/v0.1/docs/integrations/retrievers/azure_ai_search/",
+          "highlight": "import os from langchain.document_loaders import DirectoryLoader, TextLoader from langchain.text_splitter import TokenTextSplitter from langchain.vectorstores import AzureSearch from langchain_community.retrievers import AzureAISearchRetriever from langchain_openai import AzureOpenAIEmbeddings, OpenAIEmbeddings os.environ[\"AZURE_AI_SEARCH_SERVICE_NAME\"] = \"<YOUR_SEARCH_SERVICE_NAME>\" os.environ[\"AZURE_AI_SEARCH_INDEX_NAME\"] = \"langchain-vector-demo\" os.environ[\"AZURE_AI_SEARCH_API_KEY\"] = \"<YOUR_SEARCH_SERVICE_ADMIN_API_KEY>\" azure_endpoint: str = \"<YOUR_AZURE_OPENAI_ENDPOINT>\" azure_openai_api_key: str = \"<YOUR_AZURE_OPENAI_API_KEY>\" azure_openai_api_version: str = \"2023-05-15\" ... embeddings = AzureOpenAIEmbeddings( model=azure_deployment, azure_endpoint=azure_endpoint,",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2023-05-15T00:00:00Z",
+          "time_last_crawled": "2024-11-07T20:09:52Z",
+          "favicon": ""
+        },
+        {
+          "title": "LangChain Python integrations - Docs by LangChain",
+          "url": "https://docs.langchain.com/oss/python/integrations/providers/overview",
+          "highlight": "Cohere  langchain-cohere      \u2705 Tavily  langchain-tavily      \u2705 Huggingface  langchain-huggingface      \u2705 OpenRouter  langchain-openrouter      \u274c Chroma  langchain-chroma      \u2705 DeepSeek  langchain-deepseek      \u2705 Azure AI  langchain-azure-ai      \u2705 Nvidia AI Endpoints  langchain-nvidia-ai-endpoints      \u274c Pinecone  langchain-pinecone      \u2705 Databricks  databricks-langchain      \u2705 Perplexity  langchain-perplexity      \u2705 IBM  langchain-ibm      \u2705 Milvus  langchain-milvus      \u2705 ... Neo4J  langchain-neo4j      \u2705 Graph RAG  langchain-graph-retriever      \u274c Oracle AI Vector Search  langchain-oracledb      \u2705 Cerebras  langchain-cerebras      \u2705 Unstructured  langchain-unstructured      \u2705 Exa  langchain-exa      \u2705 OpenVikingStore  langchain-openviking      N/A All providers See all providers or search for a provider using the search field. ... If you\u2019d like to contribute an integration, see the contributing guide.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-12-14T19:48:52Z",
+          "time_last_crawled": "2026-12-15T05:31:50Z",
+          "favicon": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/apple-touch-icon.png"
+        },
+        {
+          "title": "AzureAISearchRetriever | \ud83e\udd9c\ufe0f\ud83d\udd17 LangChain",
+          "url": "https://python.langchain.com/v0.2/docs/integrations/retrievers/azure_ai_search/",
+          "highlight": "import os from langchain_community.document_loaders import DirectoryLoader, TextLoader from langchain_community.retrievers import AzureAISearchRetriever from langchain_community.vectorstores import AzureSearch from langchain_openai import AzureOpenAIEmbeddings, OpenAIEmbeddings from langchain_text_splitters import TokenTextSplitter os.environ[\"AZURE_AI_SEARCH_SERVICE_NAME\"] = \"<YOUR_SEARCH_SERVICE_NAME>\" os.environ[\"AZURE_AI_SEARCH_INDEX_NAME\"] = \"langchain-vector-demo\" os.environ[\"AZURE_AI_SEARCH_API_KEY\"] = \"<YOUR_SEARCH_SERVICE_ADMIN_API_KEY>\" azure_endpoint: str = \"<YOUR_AZURE_OPENAI_ENDPOINT>\" azure_openai_api_key: str = \"<YOUR_AZURE_OPENAI_API_KEY>\" azure_openai_api_version: str = \"2023-05-15\" ... Integration details | Retriever | Self-host | Cloud offering | Package |",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2023-05-15T00:00:00Z",
+          "time_last_crawled": "2025-03-18T16:36:43Z",
+          "favicon": ""
+        },
+        {
+          "title": "rag-azure-search | \ud83e\udd9c\ufe0f\ud83d\udd17 LangChain",
+          "url": "https://python.langchain.com/v0.1/docs/templates/rag-azure-search/",
+          "highlight": "to an existing project, you can just run: langchain app add rag-azure-search And add the following code to your server.py file: from rag_azure_search import chain as rag_azure_search_chain add_routes(app, rag_azure_search_chain, path=\"/rag-azure-search\") (Optional) Let's now configure LangSmith. ... Usage To use this package, you should first have the LangChain CLI installed: pip install -U langchain-cli To create a new LangChain project and install this as the only package, you can do: langchain app new my-app --package rag-azure-search If you want to add this ... Environment Variables: To run this template, you'll need to set the following environment variables: Required: - AZURE_SEARCH_ENDPOINT - The endpoint of the Azure AI Search service.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2024-01-01T00:00:00Z",
+          "time_last_crawled": "2024-10-06T17:40:41Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure AI Search client library for Python | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/python/api/overview/azure/search-documents-readme?view=azure-python",
+          "highlight": "enabled for the client: result = client.search(search_text=\"spa\", logging_enable=True) Next steps - Go further with Azure.Search.Documents and our https://github.com/Azure/azure-sdk-for-python/blob/azure-search-documents_12.1.0/sdk/search/azure-search-documents/samples - Read more about the Azure AI Search service Contributing See our Search CONTRIBUTING.md for details on building, testing, and contributing to this library. ... Azure AI Search (formerly known as \"Azure Cognitive Search\") is an AI-powered information retrieval platform that helps developers build rich search experiences and generative AI apps that combine large language models with enterprise data. ... - You need an Azure subscription and an Azure AI Search service to use this package.",
+          "full_content": "",
+          "authors": "azure-sdk",
+          "time_published": "",
+          "time_last_crawled": "2026-11-29T05:12:38Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115007946G9WDE6B41M",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 177,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

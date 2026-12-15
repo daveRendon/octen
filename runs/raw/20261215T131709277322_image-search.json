@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Microsoft Foundry Observability logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Achieve End-to-End Observability in Azure AI Foundry | Microsoft Foundry  Blog",
+          "url": "https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2025/05/E2E.jpg",
+          "source_page": "https://devblogs.microsoft.com/foundry/achieve-end-to-end-observability-in-azure-ai-foundry/",
+          "description": "",
+          "width": 1429,
+          "height": 798,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/8586/8586278f58bc849eed8aff0db74ca4e8c639002074f0fda2cceab0a0600701a6.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "Observability in Foundry Control Plane: Empowering Developers to Evaluate  and Optimize AI Agents | Microsoft Community Hub | Sebastian Kohlmeier",
+          "url": "https://media.licdn.com/dms/image/sync/v2/D5627AQHvnJecPJ3rTg/articleshare-shrink_800/B56Zq3E4_UKsAM-/0/1764255447027?e=2147483647&v=beta&t=7KMvqLXon9VFlm5AEW-1PB6jXkoJlXN2HS9QPIjyqV4",
+          "source_page": "https://www.linkedin.com/posts/sebastiankohlmeier_observability-in-foundry-control-plane-empowering-activity-7398787904946397184-JaN4",
+          "description": "",
+          "width": 800,
+          "height": 385,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/aef9/aef9f4aefe043f130cc6ece530b224a63fdfa1dc5392138e2adc7988a1d8dd88.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        },
+        {
+          "title": "Microsoft Foundry Observability: Trace AI Agents in Production",
+          "url": "https://jannikreinhard.com/media/2026/10/graphics/foundry-continuous-evaluation-loop-jr-20261022-en-desktop.webp",
+          "source_page": "https://jannikreinhard.com/microsoft-foundry-observability/",
+          "description": "",
+          "width": 1600,
+          "height": 1278,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/3e2d/3e2d60968d96ee9271a3059a3ff2e7c80ed7c313f6dbdf225a7fc220921a564a.jpg?sdd=1&se=2026-12-15T14%3A09%3A28Z&sig=ThZI1uvTK2nR7xOqzWxUC5ACv8uZNXLLJMfZ5tw5%2FV0%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A59%3A28Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "202612151317087685ZNTPGA8G2",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 481,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Azure MCP Server logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "GitHub - Azure/azure-mcp: The Azure MCP Server, bringing the power of Azure to your agents. \u00b7 GitHub",
+          "url": "https://opengraph.githubassets.com/dcc912dca35572f74460269359183080b5b0f6a622655701da4070a5a928c83d/Azure/azure-mcp",
+          "source_page": "https://github.com/Azure/azure-mcp",
+          "description": "",
+          "width": 1200,
+          "height": 600,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/f329/f3299760d9171655408518ba45a4c793d8191d7d8a2ede97e1c8f043e4faf56b.webp?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        },
+        {
+          "title": "Introducing the Azure MCP Server - Azure SDK Blog",
+          "url": "https://devblogs.microsoft.com/azure-sdk/wp-content/uploads/sites/58/2025/04/azure-mcp-blog.png",
+          "source_page": "https://devblogs.microsoft.com/azure-sdk/introducing-the-azure-mcp-server/",
+          "description": "",
+          "width": 2400,
+          "height": 1256,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/95b1/95b10976e60e24e7aa23ca8ca6c8056c2a9c5527cfa8ab851b2a29bbe6b2cb3d.png?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        },
+        {
+          "title": "Azure MCP Server | Awesome MCP Servers",
+          "url": "https://mcpservers.org/api/og?template=item&title=Azure.Mcp.Server&description=Catalog+of+official+Microsoft+MCP+%28Model+Context+Protocol%29+server+implementations+for+AI-powered+data+access+and+tool+integration&label=MCP+Server&logo=https%3A%2F%2Fmcpservers.org%2Fapi%2Flogo%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Fmicrosoft%252Fmcp%252Ftree%252FAzure.Mcp.Server-2.0.5%252Fservers%252FAzure.Mcp.Server%26size%3D64%26v%3D2&author=microsoft&meta=microsoft%2Fmcp",
+          "source_page": "https://mcpservers.org/servers/github-com-microsoft-mcp-tree-azure-mcp-server-2-0-5-servers-azure-mcp-server",
+          "description": "",
+          "width": 1200,
+          "height": 630,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/e360/e36088311a758c7593f6bd6a7ca6b6987c2886f98674077a5decc89fec856f0f.png?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131658132DUSIIGLBBD",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 336,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

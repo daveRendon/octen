@@ -1,0 +1,130 @@
+{
+  "request": {
+    "path": "/search",
+    "query": "Azure AI Search official docs GitHub pricing latest release",
+    "count": 10,
+    "highlight": {
+      "enable": true,
+      "max_tokens": 200
+    }
+  },
+  "response": {
+    "data": {
+      "query": "Azure AI Search official docs GitHub pricing latest release",
+      "results": [
+        {
+          "title": "What's New - Azure AI Search | Microsoft Learn",
+          "url": "https://aka.ms/June23AzureAISearchNew3",
+          "highlight": "|  | Serverless pricing model (preview) | Serverless is a new consumption-based pricing model that Azure AI Search offers alongside the existing Dedicated (provisioned) tiers. ... For migration guidance, see Upgrade to the latest REST API in Azure AI Search. |  | July | General availability | Service upgrade. Now generally available through Upgrade Service (REST API) and the Azure portal. |  | July | General availability | Pricing tier change. ... - Azure Search (March 2015) The original name. Service updates You can find service update announcements for Azure AI Search on the Azure website. ... It also underpins Foundry IQ, the managed knowledge layer that transforms enterprise content into reusable, permission-aware knowledge bases for agents in the Microsoft Foundry portal. Learn about the latest updates to Azure AI Search functionality, documentation, and samples.",
+          "full_content": "",
+          "authors": "haileytap",
+          "time_published": "2026-08-05T08:00:00Z",
+          "time_last_crawled": "2026-08-20T20:28:39Z",
+          "favicon": ""
+        },
+        {
+          "title": "\uac00\uaca9 \ucc45\uc815 - Foundry IQ | Microsoft Azure",
+          "url": "https://azure.microsoft.com/ko-kr/pricing/details/search/",
+          "highlight": "Enterprise search and retrieval for AI applications and agents Foundry IQ (Azure AI Search) indexes and retrieves content for applications and AI agents. Search indexes with keyword (BM25), vector or hybrid queries, refined by semantic ranking, filters and facets. ... -              Foundry IQ(Azure AI Search)\ub294 Microsoft Azure portal \ubc0f Microsoft Foundry \ud3ec\ud138\uc5d0\uc11c \uc0ac\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc790\uc138\ud55c \uc815\ubcf4\ub97c \ud655\uc778\ud558\uc138\uc694. -              \uc5d0\uc774\uc804\ud2b8 \uae30\ubc18 \uac80\uc0c9\uc740 \uc815\ubcf4 \uac80\uc0c9 \uc2dc \ucd5c\uc801\uc758 \ucd9c\ucc98\uc640 \ubc29\ubc95\uc744 \uc790\ub3d9\uc73c\ub85c \uacb0\uc815\ud558\uace0 \ucd94\ub860 \ubc0f \uacc4\ud68d\uc744 \ud1b5\ud574 \uc751\ub2f5 \ud488\uc9c8\uc744 \ud5a5\uc0c1\ud569\ub2c8\ub2e4. ... \ubcc4\ub3c4 \ube44\uc6a9\uc774 \uc5c6\ub294 \ud074\ub77c\uc6b0\ub4dc \uc11c\ube44\uc2a4\uc640 $200 \ud06c\ub808\ub527\uc744 \uc0ac\uc6a9\ud558\uc5ec 30\uc77c\uac04 Azure\ub97c \uccb4\ud5d8\ud574 \ubcf4\uc138\uc694. ... \uac00\uaca9 \ucc45\uc815\uc5d0 \ub300\ud55c \uc790\uc138\ud55c \ub0b4\uc6a9\uc744 \uc54c\uc544\ubcf4\uac70\ub098 \uac00\uaca9 \uacac\uc801\uc744 \uc694\uccad\ud558\ub824\uba74 Azure \uc601\uc5c5 \uc804\ubb38\uac00\uc5d0\uac8c \ubb38\uc758\ud558\uc138\uc694. Azure \uac00\uaca9 \ucc45\uc815\uc5d0 \ub300\ud55c \uc790\uc8fc \ubb3b\ub294 \uc9c8\ubb38\uc744 \ucc38\uc870\ud558\uc138\uc694.",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-04T06:25:31Z",
+          "favicon": "https://azure.microsoft.com/cdn-classic/cvt-84e41f55fd2ba8ec81af83a067a2e21bf8b6834feee59c1fcf7e34936d29c024/images/icon/apple-touch/57x57.png"
+        },
+        {
+          "title": "\u30b3\u30b9\u30c8\u306e\u8a08\u753b\u3068\u7ba1\u7406 - Foundry IQ (Azure AI Search) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/ja-jp/azure/search/search-sku-manage-costs",
+          "highlight": "Foundry IQ (Azure AI \u691c\u7d22) \u30b5\u30fc\u30d3\u30b9\u306e\u30b3\u30b9\u30c8\u3092\u8a08\u753b\u304a\u3088\u3073\u7ba1\u7406\u3059\u308b  \u6ce8  Foundry IQ (Azure AI \u691c\u7d22) \u306f\u3001\u30de\u30cd\u30fc\u30b8\u30c9\u53d6\u5f97\u7528\u306e\u4e0a\u4f4d\u30ec\u30d9\u30eb\u306e\u30ca\u30ec\u30c3\u30b8 \u30bd\u30fc\u30b9\u304a\u3088\u3073\u30ca\u30ec\u30c3\u30b8 \u30d9\u30fc\u30b9 API \u3068\u5171\u306b\u3001\u76f4\u63a5\u30a4\u30f3\u30c7\u30c3\u30af\u30b9\u4f5c\u6210\u304a\u3088\u3073\u30af\u30a8\u30ea API \u3092\u63d0\u4f9b\u3057\u307e\u3059\u3002Azure \u30dd\u30fc\u30bf\u30eb \u3001 REST API \u3001\u307e\u305f\u306f Azure SDK \u3092\u4f7f\u7528\u3057\u3066\u3053\u308c\u3089\u306e\u6a5f\u80fd\u3092\u69cb\u6210\u3059\u308b\u304b\u3001 Microsoft Foundry \u30dd\u30fc\u30bf\u30eb \u3067\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u30ca\u30ec\u30c3\u30b8 \u30d9\u30fc\u30b9\u306b\u63a5\u7d9a\u3057\u307e\u3059\u3002 Foundry IQ (Azure AI \u691c\u7d22) \u306f\u3001\u6b21\u306e 2 \u3064\u306e\u4fa1\u683c\u30e2\u30c7\u30eb\u3067\u5229\u7528\u3067\u304d\u307e\u3059\u3002 \u5c02\u7528 : \u56fa\u5b9a\u4fa1\u683c\u3067\u30d7\u30ed\u30d3\u30b8\u30e7\u30cb\u30f3\u30b0\u3055\u308c\u305f\u5bb9\u91cf\u3002 ... \u4fa1\u683c\u30e2\u30c7\u30eb\u3092\u7406\u89e3\u3059\u308b  Foundry IQ \u306b\u306f\u3001\u5c02\u7528\u3068\u30b5\u30fc\u30d0\u30fc\u30ec\u30b9\u306e 2 \u3064\u306e\u4e3b\u8981\u306a\u4fa1\u683c\u30e2\u30c7\u30eb\u304c\u3042\u308a\u307e\u3059\u3002",
+          "full_content": "",
+          "authors": "mattwojo",
+          "time_published": "2026-11-18T01:51:00Z",
+          "time_last_crawled": "2026-11-28T14:23:26Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure AI Search client library for Python | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/python/api/overview/azure/search-documents-readme?view=azure-python",
+          "highlight": "enabled for the client: result = client.search(search_text=\"spa\", logging_enable=True) Next steps - Go further with Azure.Search.Documents and our https://github.com/Azure/azure-sdk-for-python/blob/azure-search-documents_12.1.0/sdk/search/azure-search-documents/samples - Read more about the Azure AI Search service Contributing See our Search CONTRIBUTING.md for details on building, testing, and contributing to this library. ... Azure AI Search (formerly known as \"Azure Cognitive Search\") is an AI-powered information retrieval platform that helps developers build rich search experiences and generative AI apps that combine large language models with enterprise data. ... - You need an Azure subscription and an Azure AI Search service to use this package.",
+          "full_content": "",
+          "authors": "azure-sdk",
+          "time_published": "",
+          "time_last_crawled": "2026-11-29T05:12:38Z",
+          "favicon": ""
+        },
+        {
+          "title": "azure-search-documents \u00b7 PyPI",
+          "url": "https://pypi.org/project/azure-search-documents/",
+          "highlight": "## Related projects  * [Microsoft Azure SDK for Python](https://github.com/Azure/azure-sdk-for-python)  <!-- LINKS -->    [azure_cli]: https://learn.microsoft.com/cli/azure [azure_core]: https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/core/azure-core/README.md [azure_sub]: https://azure.microsoft.com/free/ [search_resource]: https://learn.microsoft.com/azure/search/search-create-service-portal [azure_portal]: https://portal.azure.com  [create_search_service_docs]:",
+          "full_content": "",
+          "authors": "",
+          "time_published": "2026-11-11T00:00:00Z",
+          "time_last_crawled": "2026-12-10T05:34:56Z",
+          "favicon": ""
+        },
+        {
+          "title": "@azure/search-documents - npm",
+          "url": "https://www.npmjs.com/package/@azure/search-documents",
+          "highlight": "Azure AI Search (formerly known as \"Azure Cognitive Search\") is an AI-powered information retrieval platform that helps developers build rich search experiences and generative AI apps that combine large language models with enterprise data. ... To create a new search service, you can use the Azure portal, Azure PowerShell, or the Azure CLI. ... The Azure AI Search service is well suited for the following application scenarios: - Consolidate varied content types into a single searchable index. ... import { SearchIndexClient } from \"@azure/search-documents\"; import { DefaultAzureCredential } from \"@azure/identity\"; const client = new SearchIndexClient(\"<endpoint>\", new DefaultAzureCredential()); ... Here's an example using the Azure CLI to create a free instance for getting started: az search service create --name <mysearch>",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-11-27T22:17:34Z",
+          "favicon": "https://static-production.npmjs.com/d4d7dce991bc8e2c02b0571ac98d0a38.png"
+        },
+        {
+          "title": "Azure AI Search client library for .NET - Azure for .NET Developers | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dotnet/api/overview/azure/search.documents-readme?view=azure-dotnet",
+          "highlight": "Install the package Install the Azure AI Search client library for .NET with NuGet: dotnet add package Azure.Search.Documents Prerequisites You need an Azure subscription and a search service to use this package. ... Azure AI Search (formerly known as \"Azure Cognitive Search\") is an AI-powered information retrieval platform that helps developers build rich search experiences and generative AI apps that combine large language models with enterprise data. ... To create a new search service, you can use the Azure portal, Azure PowerShell, or the Azure CLI. ... The Azure AI Search service is well suited for the following application scenarios: - Consolidate varied content types into a single searchable index. ... ASP.NET Core To inject Azure AI Search clients as dependencies in an ASP.NET Core app, first install the package Microsoft.Extensions.Azure.",
+          "full_content": "",
+          "authors": "azure-sdk",
+          "time_published": "",
+          "time_last_crawled": "2026-12-07T19:17:05Z",
+          "favicon": ""
+        },
+        {
+          "title": "API Versions - Azure AI Search | Microsoft Learn",
+          "url": "https://learn.microsoft.com/hr-hr/azure/search/search-api-versions",
+          "highlight": "API versions in Azure AI Search  Note  Azure AI Search is available through the Azure portal, REST APIs, and Azure SDKs. ... Azure SDK for JavaScript  SDK version  Status  Changelog  Description  @azure/search-documents 13  Active  Changelog  Use the@azure/search-documents client library for data plane operations. @azure/arm-search 4  Active  Changelog  Use the@azure/arm-search package for control plane operations. ... If a REST API version is discontinued, the SDK packages based on it are also discontinued. All Azure AI Search .NET SDKs older than 3.0.0-rc are now obsolete. ... Azure SDK for Python  SDK version  Status  Changelog  Description  azure-search-documents 12  Active  Changelog  Use theazure-search-documents client library for data plane operations.",
+          "full_content": "",
+          "authors": "haileytap",
+          "time_published": "",
+          "time_last_crawled": "2026-10-09T22:10:30Z",
+          "favicon": ""
+        },
+        {
+          "title": "Azure AI Search integration - Docs by LangChain",
+          "url": "https://docs.langchain.com/oss/python/integrations/vectorstores/azuresearch",
+          "highlight": "The AzureSearch vector store ships in the langchain-azure-ai package, which installs the Azure AI Search SDK (azure-search-documents) and azure-identity as dependencies. Install the package Import required libraries OpenAIEmbeddings is assumed, but if you\u2019re using Azure OpenAI, import AzureOpenAIEmbeddings instead. Configure OpenAI settings ... When you complete this step, you should have an empty search index on your Azure AI Search resource. The integration module provides a default schema. Create vector store instance ... Set variables for your OpenAI provider. You need either an OpenAI account or an Azure OpenAI account to generate the embeddings.Configure vector store settings You need an Azure subscription and Azure AI Search service to use this vector store integration. ... Azure Search and Azure Cognitive Search) is a cloud search service that gives developers infrastructure, APIs, and tools for information retrieval of",
+          "full_content": "",
+          "authors": "",
+          "time_published": "",
+          "time_last_crawled": "2026-12-12T15:11:57Z",
+          "favicon": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/apple-touch-icon.png"
+        },
+        {
+          "title": "Introduction to Azure AI Search - Azure AI Search | Microsoft Learn",
+          "url": "https://aka.ms/AAtnfqo",
+          "highlight": "to get started You can access Azure AI Search through the Azure portal, REST APIs, and Azure SDKs for .NET, Java, JavaScript, and Python. ... The service unifies access to enterprise and web content so agents and LLMs can use context, chat history, and multi-source signals to produce reliable, grounded answers. Azure AI Search is available in two pricing models: - Dedicated: Provisioned capacity with fixed pricing. ... Why use Azure AI Search? - Ground agents and chatbots in proprietary, enterprise, or web data for accurate, context-aware responses. - Access data from Azure Blob Storage, Azure Cosmos DB, Microsoft SharePoint, Microsoft OneLake, and other supported data sources. ... Only use them if you need similarity search or if you have content that can be homogenized into vectors. Azure AI Search offers integrated vectorization for this task.",
+          "full_content": "",
+          "authors": "haileytap",
+          "time_published": "2026-06-02T19:00:00Z",
+          "time_last_crawled": "2026-07-25T05:14:27Z",
+          "favicon": ""
+        }
+      ]
+    },
+    "request_id": "20261215115007172TEJVYQJDTT",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "latency": 182,
+      "result_type": "standard",
+      "warning": ""
+    },
+    "code": 0,
+    "msg": "success"
+  }
+}

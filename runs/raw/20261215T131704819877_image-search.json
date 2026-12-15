@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "LangChain Azure AI Search integration logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Azure AI Search integration - Docs by LangChain",
+          "url": "https://langchain-5e9cc07a.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=Azure+AI+Search+integration&description=Integrate+with+the+Azure+AI+Search+vector+store+using+LangChain+Python.&theme=f35197f94eda06999e44c5f5&signature=35df1980af82c949e54ae74e602822bb94b7697e111330c94012fce9a43e0a73",
+          "source_page": "https://docs.langchain.com/oss/python/integrations/vectorstores/azuresearch",
+          "description": "",
+          "width": 1200,
+          "height": 630,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/8690/8690295e13dd8d36dad63c778ea5d72a6a4652a3d60740a36cd7791d4fae0e60.webp?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        },
+        {
+          "title": "azure_ai_search | langchain_community | LangChain Reference",
+          "url": "https://reference.langchain.com/og/python/langchain-community/retrievers/azure_ai_search",
+          "source_page": "https://reference.langchain.com/python/langchain-community/retrievers/azure_ai_search",
+          "description": "",
+          "width": 1200,
+          "height": 630,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/847e/847e03b6eb30672014d690e0103a5a5d85475b461d8190007a25a43256eeada5.png?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        },
+        {
+          "title": "AI-Powered Confluence Search: Using LangChain, Azure OpenAI and Azure  Cognitive Search | by Ahmed Mohiuddin | Medium",
+          "url": "https://miro.medium.com/v2/resize:fit:1400/1*rz0qI2KgbOAcpqbXizH9VA.png",
+          "source_page": "https://medium.com/@ahmed.mohiuddin.architecture/ai-powered-confluence-search-using-langchain-azure-openai-and-azure-cognitive-search-f9765c625b70",
+          "description": "",
+          "width": 1093,
+          "height": 748,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/55ee/55eed589bf10b5217dd2fe969a3f092e4cb816d38ccec5e75c65c7f89ebe0e23.png?sdd=1&se=2026-12-15T14%3A07%3A15Z&sig=ZIjP2RsVlc82JUNdYr8AUc1dNGYncf%2B1KqBwIz1SmKo%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A57%3A15Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "202612151317045070GKSE8Z5ZI",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 285,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "request": {
+    "path": "/image-search",
+    "inputs": [
+      {
+        "type": "text",
+        "data": "Elastic LLM Observability logo"
+      }
+    ],
+    "count": 3
+  },
+  "response": {
+    "data": {
+      "results": [
+        {
+          "title": "Elastic Announces General Availability of LLM Observability for Google  Cloud's Vertex AI",
+          "url": "https://mms.businesswire.com/media/20250409678945/en/712541/22/elastic-logo-V-full_color.jpg",
+          "source_page": "https://www.businesswire.com/news/home/20250409678945/en/Elastic-Announces-General-Availability-of-LLM-Observability-for-Google-Clouds-Vertex-AI",
+          "description": "",
+          "width": 1024,
+          "height": 512,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/8211/82114dc118c5f661af43950c4b7000c234e29c11f89f0356632ed56d5df212d7.png?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "ELASTIC AI ASSISTANT FOR OBSERVABILITY",
+          "url": "https://elk-factory.com/dam/jcr:b123a047-41d4-4618-9cf9-5550ed5df95b/Scherm%C2%ADafbeelding%202024-06-12%20om%2015.21.49.png",
+          "source_page": "https://elk-factory.com/en/blog-overview/elastic-ai-assistant-for-observability",
+          "description": "",
+          "width": 2452,
+          "height": 1134,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/572a/572a493f4e9581a8feb989de4f4e772405f86698e701df75b21220ffeafe7aa8.jpg?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        },
+        {
+          "title": "Elastic Observability \u5b9e\u6218\uff1aLLM \u5e94\u7528\u4e0a\u7ebf\u62a5\u9519\uff0c\u4eceSLO \u544a\u8b66\u5230\u6839\u56e0\u53ea\u7528\u4e86- \u817e\u8baf\u4e91\u5f00\u53d1\u8005\u793e\u533a-\u817e\u8baf\u4e91",
+          "url": "https://developer.qcloudimg.com/http-save/yehe-admin/7b9da96804f53bc5a0ca8f6e5659c89c.png",
+          "source_page": "https://cloud.tencent.com/developer/video/87517",
+          "description": "",
+          "width": 1600,
+          "height": 900,
+          "thumbnail": "https://cdn.octen.ai/octen-public-resource/data/img/8dcc/8dcc83942490d35dca89c9b4cf9ae7f53fe2e142b81c5cf97883c68644a330c3.png?sdd=1&se=2026-12-15T13%3A53%3A12Z&sig=2qMJO2V16OOIYK73akKeqcTAyUMSQ7IUBeUm7jBV9xM%3D&sp=r&spr=https&sr=d&st=2026-12-15T12%3A43%3A12Z&sv=2026-04-06"
+        }
+      ]
+    },
+    "request_id": "20261215131710994XG6TJRRQHR",
+    "meta": {
+      "usage": {
+        "num_search_queries": 1
+      },
+      "latency": 324,
+      "warning": ""
+    },
+    "code": 0,
+    "msg": ""
+  }
+}
