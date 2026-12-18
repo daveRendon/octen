@@ -293,7 +293,7 @@ footer{{padding:28px 20px;text-align:center;font-size:14px;color:var(--mute)}}
 <button class="chip on" data-c="">All</button>{chips}</div>
 <p id="n" class="meta"></p><main>{''.join(cards)}</main></div>
 {ex_html}
-<footer>Built by <a href="{BLOG}">{AUTHOR}</a> &middot; Disclosure: I got early access to Octen as part of their champions program.
+<footer>Built by <a href="{BLOG}">{AUTHOR}</a> &middot; Disclosure: I got access to Octen as part of their champions program.
 &middot; The <a href="{PLAN}">Octen Search Plan</a> includes unlimited Web Search.</footer>
 <script>{{
 const q=document.getElementById('q'),n=document.getElementById('n');let cat='';

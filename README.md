@@ -6,7 +6,7 @@ This is a searchable directory of 20 Azure and AI developer tools: Microsoft Fou
 
 Built by Dave Rendon, https://blog.azinsider.net
 
-> Disclosure: I got early access to Octen as part of their champions program. These are my own views.
+> Disclosure: I got access to Octen as part of their champions program. These are my own views.
 
 ## Why it needs search
 
