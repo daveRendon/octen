@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Screenshots</title><style>
+html,body{margin:0;height:100%;cursor:none}body{display:flex;gap:28px;align-items:center;justify-content:center;box-sizing:border-box;padding:28px;overflow:hidden}
+img{display:block;min-width:0;max-height:calc(100vh - 56px);object-fit:contain;border-radius:6px}
+</style></head><body><script>
+const q=new URLSearchParams(location.search);document.body.style.background=q.get('bg')||'#101318';
+const f=(q.get('f')||'').split(',').filter(Boolean);
+for(const n of f){const i=new Image();i.src=n;i.style.maxWidth=(100/f.length)+'%';document.body.appendChild(i)}
+</script></body></html>
